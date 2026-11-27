@@ -58,7 +58,7 @@ def project_root() -> Path:
 
 
 def skill_root() -> Path:
-    candidate = project_root() / "skills" / "hf-daily-paper"
+    candidate = project_root() / "skills" / "adong-daily-paper"
     return candidate if candidate.exists() else project_root()
 
 

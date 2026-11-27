@@ -51,7 +51,7 @@ hf-daily-papers/
 │   ├── send_email.py                # Optional slim email notification linking to Pages
 │   └── validate.py                  # Schema and build integrity check
 └── skills/
-    └── hf-daily-paper/              # Agent skill definition (Codex / Claude Code / Antigravity)
+    └── adong-daily-paper/           # Agent skill definition (Codex / Claude Code / Antigravity)
         ├── SKILL.md
         ├── prompts/summarize_paper.md
         └── references/topic_taxonomy.md
@@ -92,11 +92,11 @@ python -m http.server 8080 --directory site
 
 ## Using as an Agent Skill
 
-Symlink `skills/hf-daily-paper` into your local agent skill directory:
+Symlink `skills/adong-daily-paper` into your local agent skill directory:
 
 ```bash
-ln -s "$(pwd)/skills/hf-daily-paper" ~/.codex/skills/hf-daily-paper
-ln -s "$(pwd)/skills/hf-daily-paper" ~/.gemini/config/skills/hf-daily-paper
+ln -s "$(pwd)/skills/adong-daily-paper" ~/.codex/skills/adong-daily-paper
+ln -s "$(pwd)/skills/adong-daily-paper" ~/.gemini/config/skills/adong-daily-paper
 ```
 
 ---

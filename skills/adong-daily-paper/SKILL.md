@@ -1,9 +1,9 @@
 ---
-name: hf-daily-paper
-description: 抓取 HuggingFace Daily Papers，生成去套话的结构化中文论文账本数据，构建静态站点并支持同步推送到 GitHub Pages。当用户要求「HF 今日论文」「跑一份 HF 日报」「更新论文站」「总结 huggingface.co/papers/date/YYYY-MM-DD」时触发。
+name: adong-daily-paper
+description: 阿东的 HuggingFace 每日论文账本与站点更新 Skill。抓取 HF Daily Papers，生成去套话的结构化中文要点，同步输出干净的 Markdown 归档文档并更新静态网页（支持一键推送 GitHub Pages）。当用户要求「HF 今日论文」「跑一份 HF 日报」「更新论文站」「adong-daily-paper」或总结某日 HF papers 页面时触发。
 ---
 
-# HuggingFace Daily Paper (v2 · Static Ledger Edition)
+# Adong Daily Paper (Markdown + Static Ledger)
 
 ## 目录约定
 
@@ -31,7 +31,7 @@ python "{REPO_ROOT}/scripts/run_daily.py" --date YYYY-MM-DD
    python "{REPO_ROOT}/scripts/fetch_papers.py" --date {DATE} --out "{REPO_ROOT}/out/{DATE}/papers.json"
    ```
 2. **分批生成结构化要点**：
-   - 读取 `skills/hf-daily-paper/prompts/summarize_paper.md` 与 `skills/hf-daily-paper/references/topic_taxonomy.md`。
+   - 读取 `skills/adong-daily-paper/prompts/summarize_paper.md` 与 `skills/adong-daily-paper/references/topic_taxonomy.md`。
    - 若当日论文超过 10 篇，按每批 6–8 篇并行派发子 Agent（Subagents）生成条目，避免单次输出过长导致截断或后半程质量下降。
    - 汇总写入 `{REPO_ROOT}/out/{DATE}/summaries.json`，**顶层结构必须严格符合以下契约**：
      ```json
