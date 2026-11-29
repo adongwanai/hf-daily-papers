@@ -1,9 +1,9 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-28T10:32:55Z",
+  "generated_at": "2026-11-29T03:47:49Z",
   "model": "gemini-curated",
   "count": 22,
-  "total_upvotes": 491,
+  "total_upvotes": 513,
   "code_count": 14,
   "high_signal_count": 14,
   "daily_brief": "当日收录集中于数据 · 评测 · 综述（7 篇）、视觉与生成（5 篇）、多模态理解（3 篇）。代表工作包括：稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性；OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准。",
@@ -28,7 +28,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30494.png",
       "submitter": "Junrui",
       "org": "National University of Singapore",
-      "upvotes": 5,
+      "upvotes": 6,
       "n_authors": 10,
       "authors_preview": [
         "Junrui",
@@ -74,7 +74,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34813.png",
       "submitter": "Hokin Deng",
       "org": "Carnegie Mellon University",
-      "upvotes": 61,
+      "upvotes": 63,
       "n_authors": 14,
       "authors_preview": [
         "Dezhi Luo",
@@ -125,7 +125,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28849.png",
       "submitter": "Devinhe",
       "org": "Renmin University of China",
-      "upvotes": 2,
+      "upvotes": 3,
       "n_authors": 7,
       "authors_preview": [
         "Jipei He",
@@ -171,7 +171,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32993.png",
       "submitter": "Gavin Jiang",
       "org": "Zhejiang University",
-      "upvotes": 1,
+      "upvotes": 2,
       "n_authors": 14,
       "authors_preview": [
         "Gavin Jiang",
@@ -214,12 +214,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34290",
       "pdf_url": "https://arxiv.org/pdf/2611.34290",
       "github_url": "https://github.com/ghost233lism/StateWeaver",
-      "github_stars": 49,
+      "github_stars": 51,
       "project_url": "https://ghost233lism.github.io/StateWeaver-page/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34290.png",
       "submitter": "Modi Jin",
       "org": null,
-      "upvotes": 27,
+      "upvotes": 28,
       "n_authors": 9,
       "authors_preview": [
         "Modi Jin",
@@ -314,7 +314,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34782.png",
       "submitter": "chengshi",
       "org": null,
-      "upvotes": 2,
+      "upvotes": 3,
       "n_authors": 6,
       "authors_preview": [
         "Cheng Shi",
@@ -452,7 +452,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png",
       "submitter": "Xichong Zhang",
       "org": "MemTensor",
-      "upvotes": 132,
+      "upvotes": 135,
       "n_authors": 14,
       "authors_preview": [
         "Xichong Zhang",
@@ -500,7 +500,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34693.png",
       "submitter": "Guian Fang",
       "org": "Show Lab",
-      "upvotes": 21,
+      "upvotes": 22,
       "n_authors": 3,
       "authors_preview": [
         "Yiren Song",
@@ -588,7 +588,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32238.png",
       "submitter": "Yunsong Zhou",
       "org": "Sage Physical AI",
-      "upvotes": 7,
+      "upvotes": 8,
       "n_authors": 6,
       "authors_preview": [
         "kaipengfang",
@@ -631,12 +631,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34232",
       "pdf_url": "https://arxiv.org/pdf/2611.34232",
       "github_url": "https://github.com/OS-Copilot/OS-Omni",
-      "github_stars": 106,
+      "github_stars": 108,
       "project_url": "https://os-copilot.github.io/OS-Omni-Home/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34232.png",
       "submitter": "Hui Shen",
       "org": "Touchstone AI",
-      "upvotes": 109,
+      "upvotes": 114,
       "n_authors": 76,
       "authors_preview": [
         "Hui Shen",
@@ -686,7 +686,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
       "submitter": "Arya Sikder",
       "org": null,
-      "upvotes": 58,
+      "upvotes": 59,
       "n_authors": 2,
       "authors_preview": [
         "Arya Sikder",
@@ -722,12 +722,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34457",
       "pdf_url": "https://arxiv.org/pdf/2611.34457",
       "github_url": "https://github.com/2kxx/ProxyGenBench",
-      "github_stars": 8,
+      "github_stars": 9,
       "project_url": "https://2kxx.github.io/ProxyGenBench/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34457.png",
       "submitter": "Eddie",
       "org": "Tencent",
-      "upvotes": 36,
+      "upvotes": 37,
       "n_authors": 15,
       "authors_preview": [
         "Zhenchen Tang",
@@ -776,7 +776,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34852.png",
       "submitter": "Han Huang",
       "org": "Zhejiang University",
-      "upvotes": 17,
+      "upvotes": 18,
       "n_authors": 8,
       "authors_preview": [
         "Han Huang",
@@ -873,7 +873,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
       "submitter": "Sandeep Dhuri",
       "org": null,
-      "upvotes": 0,
+      "upvotes": 1,
       "n_authors": 1,
       "authors_preview": [
         "Sandeep Dhuri"
@@ -954,7 +954,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30723.png",
       "submitter": "Yixian Lu",
       "org": "SeekMind Lab",
-      "upvotes": 1,
+      "upvotes": 2,
       "n_authors": 3,
       "authors_preview": [
         "Yixian Lu",

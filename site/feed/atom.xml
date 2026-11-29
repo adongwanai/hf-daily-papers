@@ -3,7 +3,7 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-11-28T10:32:56Z</updated>
+  <updated>2026-11-29T03:47:49Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
@@ -12,8 +12,8 @@
     <title>HF Papers · 2026-11-27 (22 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-27" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-27</id>
-    <updated>2026-11-28T10:32:55Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（7 篇）、视觉与生成（5 篇）、多模态理解（3 篇）。代表工作包括：稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性；OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性&lt;/strong&gt; (▲132 · 2611.34051) — 针对 Gated DeltaNet-2 长上下文训练失败问题,提出对称擦除和衰减调控残差写入,实现稳定训练并提升检索性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准&lt;/strong&gt; (▲109 · 2611.34232) — 提出跨 Windows、Ubuntu、macOS、iOS、Android 和 Web 的计算机使用代理基准 OS-Omni，评估长任务、多平台和持久状态下的代理能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;用代码解决视觉:编码智能体是比视频模型更强的视觉推理者&lt;/strong&gt; (▲61 · 2611.34813) — 在 VBVR-Pro-Bench 的 500 项、可由首帧和提示求解的符号视觉任务上，编码智能体通过编程渲染答案视频，在相同输入、单次尝试和同一评测器条件下优于所测视频生成模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vernier：零样本时序预测榜单究竟能分辨多大差距？&lt;/strong&gt; (▲58 · 2611.31619) — 提出榜单最小可分辨差距指标与诊断工具 Vernier，发现主流时序预测榜单在 Top 10 内几乎无法可靠区分相邻名次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ProxyGenBench:面向代理引导视频生成的基准评测&lt;/strong&gt; (▲36 · 2611.34457) — 提出 ProxyGenBench 基准,系统评测视频生成器在代理引导下如何平衡结构保留、内容补全与多模态绑定三种能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StateWeaver:面向长时视频生成的故事状态转换多智能体协调&lt;/strong&gt; (▲27 · 2611.34290) — 通过 Active States 与分层协作连接视觉参考更新与跨镜头状态继承,解决长视频一致性与事件驱动变化问题。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ShowNow：面向响应式世界模型的细粒度投机流式框架&lt;/strong&gt; (▲21 · 2611.34693) — 利用播放期计算提前准备动作条件化未来，降低交互式世界模型的输入延迟。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DRBench Pro：面向专业深度研究智能体的知识中心基准测试&lt;/strong&gt; (▲17 · 2611.34852) — 提出以结构化知识覆盖为主要评估目标的深度研究智能体基准，度量研究方向的广度与深度。&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-11-29T03:47:49Z</updated>
+    <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（7 篇）、视觉与生成（5 篇）、多模态理解（3 篇）。代表工作包括：稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性；OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性&lt;/strong&gt; (▲135 · 2611.34051) — 针对 Gated DeltaNet-2 长上下文训练失败问题,提出对称擦除和衰减调控残差写入,实现稳定训练并提升检索性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准&lt;/strong&gt; (▲114 · 2611.34232) — 提出跨 Windows、Ubuntu、macOS、iOS、Android 和 Web 的计算机使用代理基准 OS-Omni，评估长任务、多平台和持久状态下的代理能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;用代码解决视觉:编码智能体是比视频模型更强的视觉推理者&lt;/strong&gt; (▲63 · 2611.34813) — 在 VBVR-Pro-Bench 的 500 项、可由首帧和提示求解的符号视觉任务上，编码智能体通过编程渲染答案视频，在相同输入、单次尝试和同一评测器条件下优于所测视频生成模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vernier：零样本时序预测榜单究竟能分辨多大差距？&lt;/strong&gt; (▲59 · 2611.31619) — 提出榜单最小可分辨差距指标与诊断工具 Vernier，发现主流时序预测榜单在 Top 10 内几乎无法可靠区分相邻名次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ProxyGenBench:面向代理引导视频生成的基准评测&lt;/strong&gt; (▲37 · 2611.34457) — 提出 ProxyGenBench 基准,系统评测视频生成器在代理引导下如何平衡结构保留、内容补全与多模态绑定三种能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StateWeaver:面向长时视频生成的故事状态转换多智能体协调&lt;/strong&gt; (▲28 · 2611.34290) — 通过 Active States 与分层协作连接视觉参考更新与跨镜头状态继承,解决长视频一致性与事件驱动变化问题。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ShowNow：面向响应式世界模型的细粒度投机流式框架&lt;/strong&gt; (▲22 · 2611.34693) — 利用播放期计算提前准备动作条件化未来，降低交互式世界模型的输入延迟。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DRBench Pro：面向专业深度研究智能体的知识中心基准测试&lt;/strong&gt; (▲18 · 2611.34852) — 提出以结构化知识覆盖为主要评估目标的深度研究智能体基准，度量研究方向的广度与深度。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>HF Papers · 2026-11-26 (60 篇)</title>
