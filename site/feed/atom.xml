@@ -3,7 +3,7 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-11-30T03:02:40Z</updated>
+  <updated>2026-11-30T03:04:35Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
@@ -40,7 +40,7 @@
     <title>HF Papers · 2026-11-24 (73 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-24" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-24</id>
-    <updated>2026-11-30T03:02:39Z</updated>
+    <updated>2026-11-30T03:04:35Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于多模态理解（17 篇）、具身与机器人（15 篇）、数据 · 评测 · 综述（10 篇）。代表工作包括：Motion Mamba 2.0：用于长时程人形机器人的自回归扩散 Mamba；Embo-Harness：理解前沿多模态模型直接作为机器人策略的 Harness 设计。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Motion Mamba 2.0：用于长时程人形机器人的自回归扩散 Mamba&lt;/strong&gt; (▲231 · 2611.29897) — 提出一种基于Mamba的根-体扩散架构，用可恢复循环状态和持久内容记忆实现长时程可控运动生成，并配套高效计算方案。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Embo-Harness：理解前沿多模态模型直接作为机器人策略的 Harness 设计&lt;/strong&gt; (▲108 · 2611.31201) — 系统拆解前沿模型作闭环机器人策略的 Harness 设计，RoboLab-120 达 83.3%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WorldLeague：面向物理世界自主交互能力的统一评测基准&lt;/strong&gt; (▲87 · 2611.30989) — 跨控制接口统一评测 VLM、VLA 与 WAM 物理自主性，最高仅完成 60 项中的 13 项。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;让修复器决定：基于修复器似然训练代码定位模型&lt;/strong&gt; (▲63 · 2611.12164) — 用冻结修复器产出验证补丁的似然给定位结果打分并做加权 SFT，减少 27.5% 代码阅读量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3AGameFactory-Motion：面向多样化3D资产的智能装配与可靠复杂运动生成&lt;/strong&gt; (▲62 · 2611.30013) — 提出智能体驱动的参数化骨骼与运动程序写法，用确定性执行器完成装配和运动生成，降低开销并提升可靠性与控制精度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WeMM-Ecom：面向微信电商场景的多模态内容理解大模型家族&lt;/strong&gt; (▲56 · 2611.30662) — 开源 0.8B 至 35B-A3B 微信电商多模态模型家族，兼顾电商垂域理解与通用性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;窥见将VLM训练为机器人操作基础模型的一种路径&lt;/strong&gt; (▲47 · 2611.29338) — 提出nanoAstra，将VLM用语义动作建模与能力保持SFT训练为可泛化机器人操作模型，在RoboTwin 2.0零样本上大幅超越基线并实现推理与运动重叠执行。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Innata-0：模型与智能体协同设计的原生具身世界系统&lt;/strong&gt; (▲45 · 2611.30254) — 协同设计三塔 MoT 世界动作模型与具身 Agent，统一世界理解、预测与长程物理控制。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
