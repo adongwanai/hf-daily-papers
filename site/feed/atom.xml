@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-11-30T02:15:55Z</updated>
+  <updated>2026-11-30T02:56:47Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-11-30 (5 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-30" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-30</id>
+    <updated>2026-11-30T02:56:45Z</updated>
+    <content type="html">&lt;p&gt;今日新刊高度聚焦「Harness 内化自进化（BaseRSI）、世界动作模型（LeanWAM / EM-WAM）、可执行代码世界状态（VideoCoS）与具身导航空间记忆（SuperNav-1.5）」，5 篇工作全部命中 Agent / RSI / 具身世界模型核心赛道。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;SuperNav-1.5：面向跨会话具身导航系统的结构化空间记忆&lt;/strong&gt; (▲7 · 2611.29912) — 用带智能体维护记忆节点的区域分割占据地图替代稠密场景图与纯图文记录，兼顾可执行几何路径与跨会话重定位并落地真实四足机器人。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EM-WAM：面向长时程世界动作模型的内源与外源双路无监督记忆机制&lt;/strong&gt; (▲3 · 2611.35690) — 利用视频专家内部门控信号无监督构建目标驱动的内源记忆与突发事件驱动的外源记忆，在长时程双臂基准 RMBench-Dynamic 达 58.8% SOTA，真机 60 次成功 57 次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VideoCoS：可执行代码世界状态何时有助于视频推理与生成？&lt;/strong&gt; (▲1 · 2611.35375) — 将视频推理与生成统一建模为 Blender 可执行场景代码的读写操作，系统界定了代码化世界状态优于像素模型与失效的具体任务边界。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进&lt;/strong&gt; (▲1 · 2611.24578) — 基座模型先优化外部 Harness，再借 ReGap 与 ReKey 免训练把激活增益写回自身神经元权重，在 10 个视觉推理基准持续自进化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LeanWAM：从冻结视频生成模型蒸馏紧凑潜空间世界动作模型&lt;/strong&gt; (▲1 · 2611.31740) — 将未来观测压缩为 32 个预测 token 并从冻结视频模型蒸馏至 1.4B 轻量策略，A100 动作块推理仅需 25.1ms，比主流 WAM 快 12.3–41.5 倍。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-11-27 (22 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-27" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-10</id>
     <updated>2026-11-19T16:28:49Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于大语言模型（10 篇）、数据 · 评测 · 综述（10 篇）、推理与系统效率（6 篇）。高关注度工作包括：学习异构触觉表示以实现通用灵巧操作；Sage-Taiyi:一种面向科学发现的元认知架构。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;学习异构触觉表示以实现通用灵巧操作&lt;/strong&gt; (▲108 · 2611.12806) — 提出 LingBot-Touch 触觉基础模型，将不同物理原理的触觉传感器统一为可插拔 token，提升多种策略模型的灵巧操作能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Taiyi:一种面向科学发现的元认知架构&lt;/strong&gt; (▲60 · 2611.12762) — 提出元认知启发的科学发现架构，通过监控与控制持续修正理解并自适应选择研究方法，在科学构思基准上全面领先。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Infrathon：面向真实长周期 AI 基础设施优化的语言智能体基准&lt;/strong&gt; (▲56 · 2611.11995) — 构建长周期 AI 基础设施优化基准 Infrathon，评估六种模型在 24 小时预算、150 次运行下的持续改进能力，发现短评估会掩盖优化收益和模型排名变化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WorldFoundry:迈向世界智能的统一基础设施&lt;/strong&gt; (▲55 · 2611.10771) — 提出生成式世界模型的形式化定义,并构建统一基础设施以支撑跨模态、可复现的推断与评测。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reframe：面向智能体视觉推理的观测对齐多教师在线蒸馏框架&lt;/strong&gt; (▲41 · 2611.12886) — Reframe 通过将观测状态本身作为对齐对象，结合证据感知奖励与观测修复，提升视觉智能体对工具返回信息的依赖和蒸馏质量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flide：用精确状态分叉加速决策推理&lt;/strong&gt; (▲35 · 2610.42148) — 提出 Flide 推理引擎，将决策请求的逻辑树结构与扁平 token 流上的物理执行解耦，实现精确且高效的 agent 决策推理。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ReproBridge：将可复现性构建进 ML 研究工件中&lt;/strong&gt; (▲33 · 2611.08452) — 通过标准化工件设计与 agent 工作流，精炼工件将平均复现成功率从 76.4% 提升到 92.6%，下游 API 支出平均降低 19.7%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;InfraRSI：利用递归自改进优化训练基础设施&lt;/strong&gt; (▲27 · 2611.11558) — 提出 agentic 运行框架 InfraRSI，将开放命令转化为经过验证的训练优化，通过经验种子、全局模型和跨硬件经验库提升分布式训练效率。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-09 (34 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-09" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-09</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于大语言模型（12 篇）、数据 · 评测 · 综述（8 篇）、推理与系统效率（5 篇）。高关注度工作包括：P^2-MOPD: 通过参数先验加速多教师在线策略蒸馏；Confucius4-R2T2：面向真实实时转录的稳定前缀流式语音识别模型。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;P^2-MOPD: 通过参数先验加速多教师在线策略蒸馏&lt;/strong&gt; (▲71 · 2611.03953) — 将学生与专家参数的线性组合视为可微模型，在在线蒸馏目标下联合优化混合系数与学生权重，加速多教师蒸馏。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Confucius4-R2T2：面向真实实时转录的稳定前缀流式语音识别模型&lt;/strong&gt; (▲70 · 2611.06043) — 通过 Longest Stable Prefix 标签后训练，将全上下文 ASR 模型转成不修改已输出 token 的稳定流式模型，兼顾精度与低延迟。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SplatAnything：面向任意场景的前馈3DGS的高斯间距归一化&lt;/strong&gt; (▲70 · 2611.08264) — 提出GSNorm对高斯间距做场景级归一化，缓解前馈3DGS中尺度不一致导致的监督歧义。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;迈向具身智能体时代&lt;/strong&gt; (▲54 · 2611.09124) — 提出以代码为扩展接口的多智能体具身框架A2-MEAS，通过纠错码和潜在世界模型提升机器人长程任务表现与训练效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PCBRouteAgent：LLM 智能体距离成为 PCB 布线工程师还有多远？&lt;/strong&gt; (▲44 · 2611.08175) — 提出了一种受人类工程师启发、结合全局规划与局部执行的多模态 PCB 布线智能体，并在多个基准上取得显著提升。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OneTrans-GSR:统一重排与混排的生成式板块排序范式——单个自回归Transformer&lt;/strong&gt; (▲39 · 2611.04720) — 用单一自回归Transformer统一重排与混排阶段,端到端生成曝光板块,通过奖励模型与强化学习优化,线上GMV提升2.63%,延迟降低13%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LLM 不知道它们知道什么：面向金融回测的时间性自我知识基准测试&lt;/strong&gt; (▲35 · 2611.06808) — 构建 FinDendro 基准测试，验证 LLM 自我报告、供应商 cutoff 和声明日期能否防止回测数据泄漏，结果表明这些方法均不可靠。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LongBanana：一个面向长上下文多参考图像合成的专家验证基准&lt;/strong&gt; (▲32 · 2611.06856) — 提出专家设计并验证的长上下文多参考图像合成基准，包含90个任务和4670个原子评测项，并配套agent生成框架。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
