@@ -39,6 +39,10 @@ jobs:
           HF_DAILY_LLM_API_KEY: ${{ secrets.HF_DAILY_LLM_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
+          if [ -z "$HF_DAILY_LLM_API_KEY" ] && [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "No LLM API key configured in Secrets; skipping cloud auto-summary to keep archive clean."
+            exit 0
+          fi
           if [ -n "${{ inputs.date }}" ]; then
             TARGET_DATE="${{ inputs.date }}"
           else
