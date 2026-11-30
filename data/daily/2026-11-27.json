@@ -1,9 +1,9 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-29T03:47:49Z",
+  "generated_at": "2026-11-30T02:15:55Z",
   "model": "gemini-curated",
   "count": 22,
-  "total_upvotes": 513,
+  "total_upvotes": 551,
   "code_count": 14,
   "high_signal_count": 14,
   "daily_brief": "当日收录集中于数据 · 评测 · 综述（7 篇）、视觉与生成（5 篇）、多模态理解（3 篇）。代表工作包括：稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性；OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准。",
@@ -28,7 +28,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30494.png",
       "submitter": "Junrui",
       "org": "National University of Singapore",
-      "upvotes": 6,
+      "upvotes": 10,
       "n_authors": 10,
       "authors_preview": [
         "Junrui",
@@ -74,7 +74,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34813.png",
       "submitter": "Hokin Deng",
       "org": "Carnegie Mellon University",
-      "upvotes": 63,
+      "upvotes": 71,
       "n_authors": 14,
       "authors_preview": [
         "Dezhi Luo",
@@ -125,7 +125,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28849.png",
       "submitter": "Devinhe",
       "org": "Renmin University of China",
-      "upvotes": 3,
+      "upvotes": 4,
       "n_authors": 7,
       "authors_preview": [
         "Jipei He",
@@ -166,12 +166,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.32993",
       "pdf_url": "https://arxiv.org/pdf/2611.32993",
       "github_url": "https://github.com/juntaoJianggavin/Radev",
-      "github_stars": 11,
+      "github_stars": 12,
       "project_url": "https://juntaojianggavin.github.io/projects/Radev/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32993.png",
       "submitter": "Gavin Jiang",
       "org": "Zhejiang University",
-      "upvotes": 2,
+      "upvotes": 3,
       "n_authors": 14,
       "authors_preview": [
         "Gavin Jiang",
@@ -214,12 +214,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34290",
       "pdf_url": "https://arxiv.org/pdf/2611.34290",
       "github_url": "https://github.com/ghost233lism/StateWeaver",
-      "github_stars": 51,
+      "github_stars": 63,
       "project_url": "https://ghost233lism.github.io/StateWeaver-page/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34290.png",
       "submitter": "Modi Jin",
       "org": null,
-      "upvotes": 28,
+      "upvotes": 29,
       "n_authors": 9,
       "authors_preview": [
         "Modi Jin",
@@ -248,6 +248,58 @@
         "设计一个针对长视频生成的评测框架,显式度量跨镜头身份保持、属性变化正确性、时序因果一致性和修复效率,弥补现有 benchmark 对状态转换刻画不足的问题。",
         "探索将 StateWeaver 的参考版本管理机制与 diffusion 模型中的自注意力或 KV cache 结合,在不完整重新生成的情况下做局部属性编辑,降低长视频修复成本。",
         "把 Active States 的思想迁移到视频编辑任务中,让多个智能体协同识别用户指令对应的状态变化范围,并维护编辑轨迹以确保多次编辑不冲突、不破坏已正确内容。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2611.34782",
+      "title": "Generation as Reverse Encoding",
+      "title_zh": "生成即反向编码",
+      "topic": "VisionGen",
+      "tags": [
+        "pretrained visual representations",
+        "generative learning",
+        "reverse encoding"
+      ],
+      "hf_url": "https://huggingface.co/papers/2611.34782",
+      "arxiv_url": "https://arxiv.org/abs/2611.34782",
+      "pdf_url": "https://arxiv.org/pdf/2611.34782",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34782.png",
+      "submitter": "chengshi",
+      "org": null,
+      "upvotes": 5,
+      "n_authors": 6,
+      "authors_preview": [
+        "Cheng Shi",
+        "Sibei Yang",
+        "Hanzhong Guo",
+        "Yipeng Qin",
+        "Pietro Lio",
+        "Yizhou Yu"
+      ],
+      "tldr": "提出 RevFlow，将生成视为冻结编码器的反向编码过程，用中间表征作为阶段目标，实现快速学习和少步采样。",
+      "problem": "预训练视觉表征虽能加速生成学习，但其抽象特性加大了从表征回到像素的难度，且现有做法常依赖更大的解码器，未充分利用编码器已有的像素到语义的编码路径。",
+      "method": "RevFlow 将冻结编码器的中间表征作为连续生成目标：先恢复深层语义表征，再生成保留外观和空间细节的浅层表征，最后解码到像素。通过 HyC-DiT 统一模型，在各阶段共享标准 DiT 骨干并注入阶段条件，避免为每个阶段单独训练生成器。还在语义表征空间引入 native matching 以实现少步生成。",
+      "contribution": "提出将生成建模为反向编码的通用原则，并设计 RevFlow 与 HyC-DiT 的层次化生成框架；在语义表征空间的原生匹配机制支持少步采样，同时加速学习和采样过程。",
+      "result": "ImageNet 256×256 上，RevFlow 仅训练 5 个 epoch 后在 690M 参数达到 1.96 FID、1.55B 参数达到 1.74 FID；89M 解码器实现 30.25 dB 重建 PSNR；经过简短 native-matching 适应后，RevFlow-XL 各阶段单步采样达到 2.85 FID。",
+      "insight_score": 4,
+      "focus_match": false,
+      "extra_commentary": "把生成过程与编码器的表征层级直接对齐，利用已有语义路径作为生成监督，提供了一种更结构化的生成范式。其共享骨干加阶段条件注入的设计，也为跨阶段表征转换的高效建模提供了思路。",
+      "plain_explanation": "可以把它理解为让电脑学会如何把一张图片的抽象含义逐步变回清晰的图像。传统方法往往让生成模型从噪声直接猜像素，而这篇论文利用了一个已经能理解图像的编码器所产生的一层层特征，让生成模型逆向走一遍这些特征层，从深层语义到浅层外观细节，最后才画出像素。这样做的好处是每一步都有比较清楚的目标，不需要一个巨大的解码器去独自承担所有恢复工作，而且训练更省时，采样步数也可以很少。",
+      "ideas_and_insights": [
+        "对不同类型的冻结视觉编码器（如 CLIP、DINOv2、MAE）进行 RevFlow 训练，比较它们在语义层和浅层表征上的可逆生成质量，找到最适合作为反向编码目标的编码器特性。",
+        "将 RevFlow 的 native matching 阶段用于图像编辑任务，在语义表征空间中匹配参考图与目标图，再用浅层阶段恢复编辑后的外观和细节，从而避免直接像素级编辑带来的伪影。",
+        "对 HyC-DiT 的阶段条件注入方式进行消融，测试 adaptive layer norm、cross-attention、additive bias 等不同机制对跨阶段表征转换稳定性和收敛速度的影响。",
+        "在视频生成中沿用 reverse encoding 思想，把时间一致性与各帧语义表征对齐，先在语义空间生成关键帧序列，再逐段恢复空间细节，观察训练效率和长时一致性变化。"
+      ],
+      "new_paper_directions": [
+        "探索将冻结编码器的多层级特征直接作为扩散模型训练目标，替代传统噪声预测或 VAE 潜变量训练，建立一套表征对齐驱动的生成训练协议。",
+        "研究不同编码器表征层级之间的最优阶段切分策略，以及阶段数量对生成质量、训练成本和采样步数的权衡，提出自适应阶段划分方法。",
+        "将反向编码生成用于 VLM 或多模态任务，例如从语义表征出发生成与文本条件匹配的图像，或作为多模态模型的图像解码前端，减少高分辨率解码器参数量。",
+        "针对 native matching 在少步生成中的作用做理论分析或系统实验，研究为什么在语义空间匹配比在像素或 VAE 空间匹配更有利于少步去噪和分布对齐。"
       ],
       "summarize_failed": false
     },
@@ -296,58 +348,6 @@
       "summarize_failed": false
     },
     {
-      "arxiv_id": "2611.34782",
-      "title": "Generation as Reverse Encoding",
-      "title_zh": "生成即反向编码",
-      "topic": "VisionGen",
-      "tags": [
-        "pretrained visual representations",
-        "generative learning",
-        "reverse encoding"
-      ],
-      "hf_url": "https://huggingface.co/papers/2611.34782",
-      "arxiv_url": "https://arxiv.org/abs/2611.34782",
-      "pdf_url": "https://arxiv.org/pdf/2611.34782",
-      "github_url": null,
-      "github_stars": null,
-      "project_url": null,
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34782.png",
-      "submitter": "chengshi",
-      "org": null,
-      "upvotes": 3,
-      "n_authors": 6,
-      "authors_preview": [
-        "Cheng Shi",
-        "Sibei Yang",
-        "Hanzhong Guo",
-        "Yipeng Qin",
-        "Pietro Lio",
-        "Yizhou Yu"
-      ],
-      "tldr": "提出 RevFlow，将生成视为冻结编码器的反向编码过程，用中间表征作为阶段目标，实现快速学习和少步采样。",
-      "problem": "预训练视觉表征虽能加速生成学习，但其抽象特性加大了从表征回到像素的难度，且现有做法常依赖更大的解码器，未充分利用编码器已有的像素到语义的编码路径。",
-      "method": "RevFlow 将冻结编码器的中间表征作为连续生成目标：先恢复深层语义表征，再生成保留外观和空间细节的浅层表征，最后解码到像素。通过 HyC-DiT 统一模型，在各阶段共享标准 DiT 骨干并注入阶段条件，避免为每个阶段单独训练生成器。还在语义表征空间引入 native matching 以实现少步生成。",
-      "contribution": "提出将生成建模为反向编码的通用原则，并设计 RevFlow 与 HyC-DiT 的层次化生成框架；在语义表征空间的原生匹配机制支持少步采样，同时加速学习和采样过程。",
-      "result": "ImageNet 256×256 上，RevFlow 仅训练 5 个 epoch 后在 690M 参数达到 1.96 FID、1.55B 参数达到 1.74 FID；89M 解码器实现 30.25 dB 重建 PSNR；经过简短 native-matching 适应后，RevFlow-XL 各阶段单步采样达到 2.85 FID。",
-      "insight_score": 4,
-      "focus_match": false,
-      "extra_commentary": "把生成过程与编码器的表征层级直接对齐，利用已有语义路径作为生成监督，提供了一种更结构化的生成范式。其共享骨干加阶段条件注入的设计，也为跨阶段表征转换的高效建模提供了思路。",
-      "plain_explanation": "可以把它理解为让电脑学会如何把一张图片的抽象含义逐步变回清晰的图像。传统方法往往让生成模型从噪声直接猜像素，而这篇论文利用了一个已经能理解图像的编码器所产生的一层层特征，让生成模型逆向走一遍这些特征层，从深层语义到浅层外观细节，最后才画出像素。这样做的好处是每一步都有比较清楚的目标，不需要一个巨大的解码器去独自承担所有恢复工作，而且训练更省时，采样步数也可以很少。",
-      "ideas_and_insights": [
-        "对不同类型的冻结视觉编码器（如 CLIP、DINOv2、MAE）进行 RevFlow 训练，比较它们在语义层和浅层表征上的可逆生成质量，找到最适合作为反向编码目标的编码器特性。",
-        "将 RevFlow 的 native matching 阶段用于图像编辑任务，在语义表征空间中匹配参考图与目标图，再用浅层阶段恢复编辑后的外观和细节，从而避免直接像素级编辑带来的伪影。",
-        "对 HyC-DiT 的阶段条件注入方式进行消融，测试 adaptive layer norm、cross-attention、additive bias 等不同机制对跨阶段表征转换稳定性和收敛速度的影响。",
-        "在视频生成中沿用 reverse encoding 思想，把时间一致性与各帧语义表征对齐，先在语义空间生成关键帧序列，再逐段恢复空间细节，观察训练效率和长时一致性变化。"
-      ],
-      "new_paper_directions": [
-        "探索将冻结编码器的多层级特征直接作为扩散模型训练目标，替代传统噪声预测或 VAE 潜变量训练，建立一套表征对齐驱动的生成训练协议。",
-        "研究不同编码器表征层级之间的最优阶段切分策略，以及阶段数量对生成质量、训练成本和采样步数的权衡，提出自适应阶段划分方法。",
-        "将反向编码生成用于 VLM 或多模态任务，例如从语义表征出发生成与文本条件匹配的图像，或作为多模态模型的图像解码前端，减少高分辨率解码器参数量。",
-        "针对 native matching 在少步生成中的作用做理论分析或系统实验，研究为什么在语义空间匹配比在像素或 VAE 空间匹配更有利于少步去噪和分布对齐。"
-      ],
-      "summarize_failed": false
-    },
-    {
       "arxiv_id": "2611.34719",
       "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
       "title_zh": "阅读而非适应：解锁冻结视觉知识以检测AI生成图像",
@@ -359,7 +359,7 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34719",
       "pdf_url": "https://arxiv.org/pdf/2611.34719",
       "github_url": "https://github.com/yunncheng/ReMoT",
-      "github_stars": 1,
+      "github_stars": 2,
       "project_url": null,
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34719.png",
       "submitter": "Yuncheng Guo",
@@ -407,12 +407,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.31516",
       "pdf_url": "https://arxiv.org/pdf/2611.31516",
       "github_url": "https://github.com/simonwebertum/initfree-sfm",
-      "github_stars": 3,
+      "github_stars": 4,
       "project_url": null,
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31516.png",
       "submitter": "Simon Weber",
       "org": "University of Oxford",
-      "upvotes": 0,
+      "upvotes": 1,
       "n_authors": 6,
       "authors_preview": [
         "Simon Weber",
@@ -452,7 +452,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png",
       "submitter": "Xichong Zhang",
       "org": "MemTensor",
-      "upvotes": 135,
+      "upvotes": 140,
       "n_authors": 14,
       "authors_preview": [
         "Xichong Zhang",
@@ -500,7 +500,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34693.png",
       "submitter": "Guian Fang",
       "org": "Show Lab",
-      "upvotes": 22,
+      "upvotes": 24,
       "n_authors": 3,
       "authors_preview": [
         "Yiren Song",
@@ -547,7 +547,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30025.png",
       "submitter": "Byunggu Yu",
       "org": null,
-      "upvotes": 1,
+      "upvotes": 2,
       "n_authors": 2,
       "authors_preview": [
         "Byunggu Yu",
@@ -631,12 +631,12 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34232",
       "pdf_url": "https://arxiv.org/pdf/2611.34232",
       "github_url": "https://github.com/OS-Copilot/OS-Omni",
-      "github_stars": 108,
+      "github_stars": 114,
       "project_url": "https://os-copilot.github.io/OS-Omni-Home/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34232.png",
       "submitter": "Hui Shen",
       "org": "Touchstone AI",
-      "upvotes": 114,
+      "upvotes": 116,
       "n_authors": 76,
       "authors_preview": [
         "Hui Shen",
@@ -686,7 +686,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
       "submitter": "Arya Sikder",
       "org": null,
-      "upvotes": 59,
+      "upvotes": 60,
       "n_authors": 2,
       "authors_preview": [
         "Arya Sikder",
@@ -776,7 +776,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34852.png",
       "submitter": "Han Huang",
       "org": "Zhejiang University",
-      "upvotes": 18,
+      "upvotes": 21,
       "n_authors": 8,
       "authors_preview": [
         "Han Huang",
@@ -822,7 +822,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30483.png",
       "submitter": "Abdullah Kaya",
       "org": "LibreDB",
-      "upvotes": 4,
+      "upvotes": 6,
       "n_authors": 3,
       "authors_preview": [
         "Abdullah Kaya",
@@ -873,7 +873,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
       "submitter": "Sandeep Dhuri",
       "org": null,
-      "upvotes": 1,
+      "upvotes": 3,
       "n_authors": 1,
       "authors_preview": [
         "Sandeep Dhuri"
@@ -915,7 +915,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31155.png",
       "submitter": "Perminov Andrew",
       "org": null,
-      "upvotes": 0,
+      "upvotes": 1,
       "n_authors": 1,
       "authors_preview": [
         "Andrew Igorevich Perminov"
@@ -995,7 +995,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31491.png",
       "submitter": "Marcus Gawronsky",
       "org": "University of Cape Town",
-      "upvotes": 1,
+      "upvotes": 2,
       "n_authors": 1,
       "authors_preview": [
         "Marcus Gawronsky"
