@@ -3,17 +3,24 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-11-30T03:04:35Z</updated>
+  <updated>2026-12-01T02:45:05Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
   <entry>
-    <title>HF Papers · 2026-11-30 (5 篇)</title>
+    <title>HF Papers · 2026-12-01 (2 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-01" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-01</id>
+    <updated>2026-12-01T02:45:05Z</updated>
+    <content type="html">&lt;p&gt;当日收录集中于视觉与生成（1 篇）、具身与机器人（1 篇）。代表工作包括：Kiln：面向艺术家风格网格生成、编辑与细化的异步流匹配框架；RoboRecast：通过诊断驱动优化实现意图保持的机器人演示增广。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Kiln：面向艺术家风格网格生成、编辑与细化的异步流匹配框架&lt;/strong&gt; (▲1 · 2611.37349) — 将顶点潜变量绑定至 3D 空间锚点并配合异步流匹配局部更新，在统一架构内支持三角与四边面网格生成、局部编辑与面数精确控制。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RoboRecast：通过诊断驱动优化实现意图保持的机器人演示增广&lt;/strong&gt; (▲1 · 2611.32622) — 利用仿真反馈闭环诊断并联合修正场景与运动参数，把源演示安全迁移到新物体、新布局和新本体上的数据增广框架。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>HF Papers · 2026-11-30 (73 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-30" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-30</id>
-    <updated>2026-11-30T02:56:45Z</updated>
-    <content type="html">&lt;p&gt;今日新刊高度聚焦「Harness 内化自进化（BaseRSI）、世界动作模型（LeanWAM / EM-WAM）、可执行代码世界状态（VideoCoS）与具身导航空间记忆（SuperNav-1.5）」，5 篇工作全部命中 Agent / RSI / 具身世界模型核心赛道。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;SuperNav-1.5：面向跨会话具身导航系统的结构化空间记忆&lt;/strong&gt; (▲7 · 2611.29912) — 用带智能体维护记忆节点的区域分割占据地图替代稠密场景图与纯图文记录，兼顾可执行几何路径与跨会话重定位并落地真实四足机器人。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EM-WAM：面向长时程世界动作模型的内源与外源双路无监督记忆机制&lt;/strong&gt; (▲3 · 2611.35690) — 利用视频专家内部门控信号无监督构建目标驱动的内源记忆与突发事件驱动的外源记忆，在长时程双臂基准 RMBench-Dynamic 达 58.8% SOTA，真机 60 次成功 57 次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VideoCoS：可执行代码世界状态何时有助于视频推理与生成？&lt;/strong&gt; (▲1 · 2611.35375) — 将视频推理与生成统一建模为 Blender 可执行场景代码的读写操作，系统界定了代码化世界状态优于像素模型与失效的具体任务边界。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进&lt;/strong&gt; (▲1 · 2611.24578) — 基座模型先优化外部 Harness，再借 ReGap 与 ReKey 免训练把激活增益写回自身神经元权重，在 10 个视觉推理基准持续自进化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LeanWAM：从冻结视频生成模型蒸馏紧凑潜空间世界动作模型&lt;/strong&gt; (▲1 · 2611.31740) — 将未来观测压缩为 32 个预测 token 并从冻结视频模型蒸馏至 1.4B 轻量策略，A100 动作块推理仅需 25.1ms，比主流 WAM 快 12.3–41.5 倍。&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-01T02:45:04Z</updated>
+    <content type="html">&lt;p&gt;当日收录集中于视觉与生成（20 篇）、具身与机器人（13 篇）、数据 · 评测 · 综述（10 篇）。代表工作包括：EponaX：面向真实世界的世界-动作模型训练与部署方案；BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;EponaX：面向真实世界的世界-动作模型训练与部署方案&lt;/strong&gt; (▲106 · 2611.35081) — 压缩环视表征并解耦训练期世界预测与部署期轨迹通路的实车 World-Action 驾驶模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进&lt;/strong&gt; (▲87 · 2611.24578) — 基座模型先优化外部 Harness，再借 ReGap 与 ReKey 免训练把激活增益写回自身神经元权重，在 10 个视觉推理基准持续自进化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LongWM-Bench：面向长程交互的可持续与可导航世界模型评测基准&lt;/strong&gt; (▲57 · 2611.36088) — 通过 300 个 60-180 秒交互任务评测世界模型长程控制、重访记忆与物理一致性的基准。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MediaStormBench-CameraLog：多模态模型能否识别摄影机的 Log 曲线？&lt;/strong&gt; (▲50 · 2611.32172) — 评测多模态模型在丢失元数据时能否仅凭画面识别专业影视素材摄影机 Log 曲线的基准。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LightDecision-1：开放词汇概率多模态决策模型&lt;/strong&gt; (▲47 · 2611.37375) — 单次前向输出可变自然语言候选项概率分布且严格保持顺序不变的多模态 System-1 决策模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maco-RL：通过混合任务强化学习扩展智能体能力&lt;/strong&gt; (▲39 · 2611.34703) — 通过配额异步 rollout 调度与三缓冲采样稳定扩展混合任务 RL，高效提升通用智能体能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;教师知情越多，监督越不可靠：检索增强生成中特权在线策略蒸馏的实证分析&lt;/strong&gt; (▲30 · 2611.36826) — 实证与梯度分析表明，在 RAG 在线策略蒸馏中给教师提供标准答案反而会劣化学生监督信号。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WISER-RL：面向单次演示机器人强化学习的唤醒-睡眠学习机制&lt;/strong&gt; (▲29 · 2611.34043) — 结合 GPT 按需辅助采集与冲突感知经验重加权，从单次人类演示习得纯自主机器人控制。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>HF Papers · 2026-11-27 (22 篇)</title>
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-11</id>
     <updated>2026-11-19T16:28:49Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于多模态理解（7 篇）、具身与机器人（7 篇）、大语言模型（6 篇）。高关注度工作包括：不要只相信你的记忆：证据链接记忆减少 LLM Agent 的记忆诱导退化；面向智能体机器人操作的世界上下文学习。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;不要只相信你的记忆：证据链接记忆减少 LLM Agent 的记忆诱导退化&lt;/strong&gt; (▲69 · 2611.14320) — 提出证据链接记忆系统 WikiTrace，让 LLM Agent 在应用经验教训前可回溯原始轨迹验证或修正，从而减少错误记忆导致的失败。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;面向智能体机器人操作的世界上下文学习&lt;/strong&gt; (▲55 · 2611.12885) — 提出 WICL 范式：冻结模型从演示出发在仿真器等世界中排练任务，将世界反馈写入上下文而非权重，实现单演示部署到新场景。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;一张表，多种查询：跨生成、插补与预测的通用表格模型基准评测&lt;/strong&gt; (▲38 · 2611.13001) — 构建统一表格任务基准，系统比较生成、插补与预测能力及其训练目标间的相互作用。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;通过条件偏移实现少步流式视频生成&lt;/strong&gt; (▲37 · 2611.14033) — 提出用条件偏移替代独立假分数网络，在生成器内部估计生成分布的速度场，实现少步流式视频生成。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;dNaViT:离散编码作为通用视觉表征&lt;/strong&gt; (▲36 · 2611.12426) — 提出 dNaViT,用有限离散词表统一视觉编码与生成,在多项理解与生成任务上达到或超越专用基线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tree-Ising：用比特级 Ising 编辑修复语言模型&lt;/strong&gt; (▲36 · 2611.14210) — 把权重修复形式化为稀疏离散优化，分解为独立 QUBO 并用 GPU 量子启发求解器求解，以远低于 agent 的资源获得更好数学推理修复。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MACaQ: 适用于低精度权重与激活的快速、模型无关校准量化方法&lt;/strong&gt; (▲31 · 2611.10649) — MACaQ 提出逐层独立、在线块 Hadamard 变换加 Flip-Refinement 的 MXFP4 W4A4 训练后量化,显著加速量化并降低内存。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;具身第一考：编码智能体进入物理世界前的评测&lt;/strong&gt; (▲30 · 2611.12177) — 提出一个面向编码智能体的机器人控制评测框架，覆盖47个机器人、35个套件、1156个任务，并对比8个智能体在标准与特权设置下的表现。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-10 (39 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-10" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-10</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于大语言模型（10 篇）、数据 · 评测 · 综述（10 篇）、推理与系统效率（6 篇）。高关注度工作包括：学习异构触觉表示以实现通用灵巧操作；Sage-Taiyi:一种面向科学发现的元认知架构。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;学习异构触觉表示以实现通用灵巧操作&lt;/strong&gt; (▲108 · 2611.12806) — 提出 LingBot-Touch 触觉基础模型，将不同物理原理的触觉传感器统一为可插拔 token，提升多种策略模型的灵巧操作能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Taiyi:一种面向科学发现的元认知架构&lt;/strong&gt; (▲60 · 2611.12762) — 提出元认知启发的科学发现架构，通过监控与控制持续修正理解并自适应选择研究方法，在科学构思基准上全面领先。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Infrathon：面向真实长周期 AI 基础设施优化的语言智能体基准&lt;/strong&gt; (▲56 · 2611.11995) — 构建长周期 AI 基础设施优化基准 Infrathon，评估六种模型在 24 小时预算、150 次运行下的持续改进能力，发现短评估会掩盖优化收益和模型排名变化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WorldFoundry:迈向世界智能的统一基础设施&lt;/strong&gt; (▲55 · 2611.10771) — 提出生成式世界模型的形式化定义,并构建统一基础设施以支撑跨模态、可复现的推断与评测。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reframe：面向智能体视觉推理的观测对齐多教师在线蒸馏框架&lt;/strong&gt; (▲41 · 2611.12886) — Reframe 通过将观测状态本身作为对齐对象，结合证据感知奖励与观测修复，提升视觉智能体对工具返回信息的依赖和蒸馏质量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flide：用精确状态分叉加速决策推理&lt;/strong&gt; (▲35 · 2610.42148) — 提出 Flide 推理引擎，将决策请求的逻辑树结构与扁平 token 流上的物理执行解耦，实现精确且高效的 agent 决策推理。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ReproBridge：将可复现性构建进 ML 研究工件中&lt;/strong&gt; (▲33 · 2611.08452) — 通过标准化工件设计与 agent 工作流，精炼工件将平均复现成功率从 76.4% 提升到 92.6%，下游 API 支出平均降低 19.7%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;InfraRSI：利用递归自改进优化训练基础设施&lt;/strong&gt; (▲27 · 2611.11558) — 提出 agentic 运行框架 InfraRSI，将开放命令转化为经过验证的训练优化，通过经验种子、全局模型和跨硬件经验库提升分布式训练效率。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
