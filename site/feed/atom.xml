@@ -3,17 +3,24 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-01T02:45:05Z</updated>
+  <updated>2026-12-02T03:17:44Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
   <entry>
-    <title>HF Papers · 2026-12-01 (2 篇)</title>
+    <title>HF Papers · 2026-12-02 (8 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-02" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-02</id>
+    <updated>2026-12-02T03:17:43Z</updated>
+    <content type="html">&lt;p&gt;早盘首批 8 篇论文聚焦零数据自进化与具身仿真规模化：代表工作包括零外部题库自出题自蒸馏让 Qwen3-4B 竞赛数学涨 6.9 分的 OPSE、零真机演示合成 5000 个仿真环境实现 76.7% 真机成功率的 RoMA、引入自进化评测 Harness 的 WorldOlympiad 2.0，以及同策略 RL 内生性遗忘分析与 Hopper GPU 高速 4-bit KV-Cache 解码。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;WorldOlympiad 2.0：结合自进化智能体评测框架与连续动作评估的具身世界模型评测基准&lt;/strong&gt; (▲4 · 2611.41757) — 提出自进化评测 Harness 与连续动作评估 CAE，揭示高视觉评分可掩盖严重轨迹误差。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RoMA：通过仿真环境规模化扩展将 VLM 转化为通用机器人策略&lt;/strong&gt; (▲3 · 2611.41797) — VLM 自动合成 5000 个仿真环境训练 27B 策略，零机器人数据真机成功率 76.7%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OPSE：大模型零外部数据在策略自进化&lt;/strong&gt; (▲2 · 2612.00577) — 模型自合成带隐藏解题策略提示的题目并蒸馏自身轨迹，Qwen3-4B 三轮竞赛数学均值从 55.7% 升至 62.6%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RL 后训练中的内生性遗忘（Endogenous Forgetting）&lt;/strong&gt; (▲2 · 2611.35529) — 分离并验证同策略 RL 后训练中的内生性遗忘现象，通过成功轨迹回放减少遗忘并提升解题覆盖度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;World As a Program（WRAP）：面向多模态大语言模型的可编程空间推理&lt;/strong&gt; (▲1 · 2611.40532) — 将普通视频转为含锚定变量的可执行 3D 场景供 MLLM 编程推理，提升空间与编辑性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GroupRef：面向多人参考图像身份保真视频生成的评测基准与锚点对齐方法&lt;/strong&gt; (▲1 · 2611.41197) — 构建每样本含 3–10 人无外貌文本提示的 GroupRefBench 与 10 万规模数据集，用共享可学习锚点绑定图文人物索引。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;无原生 FP4 硬件条件下 Hopper GPU 上的高速 4-bit KV-Cache 解码&lt;/strong&gt; (▲1 · 2611.30027) — 在 Hopper 上重叠加载与反量化，4-bit KV 解码快于 FP8 达 1.76 倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DiffRAC：利用视频扩散运动先验进行重复动作计数&lt;/strong&gt; (▲0 · 2611.41907) — 利用 Wan 视频扩散跨帧注意力先验做重复动作计数，UCFRep 达 87.6% OBO。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>HF Papers · 2026-12-01 (94 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-01" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-01</id>
-    <updated>2026-12-01T02:45:05Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于视觉与生成（1 篇）、具身与机器人（1 篇）。代表工作包括：Kiln：面向艺术家风格网格生成、编辑与细化的异步流匹配框架；RoboRecast：通过诊断驱动优化实现意图保持的机器人演示增广。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Kiln：面向艺术家风格网格生成、编辑与细化的异步流匹配框架&lt;/strong&gt; (▲1 · 2611.37349) — 将顶点潜变量绑定至 3D 空间锚点并配合异步流匹配局部更新，在统一架构内支持三角与四边面网格生成、局部编辑与面数精确控制。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RoboRecast：通过诊断驱动优化实现意图保持的机器人演示增广&lt;/strong&gt; (▲1 · 2611.32622) — 利用仿真反馈闭环诊断并联合修正场景与运动参数，把源演示安全迁移到新物体、新布局和新本体上的数据增广框架。&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-02T03:16:48Z</updated>
+    <content type="html">&lt;p&gt;本期 94 篇论文聚焦智能体能力演化与底层架构实证审计：涵盖 1001 款游戏人类试玩基准 AAAWorld、按需动态技能检索 Skill-Venus、直接更新随机稀疏权重的持续学习方法 LiT，以及剥离循环 MoE 参数重访混淆增益的 LoopTitan 与概念-感知双流世界模型 PAN 2。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;AAAWorld：单条提示词生成 3A 游戏还有多远？&lt;/strong&gt; (▲105 · 2611.38800) — 提出含1001款游戏的AAAWorld人类评测基准，揭示玩家反馈优于自动报告驱动的RSI。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LoopTitan：参数重访究竟为混合专家模型（MoE）带来了什么？&lt;/strong&gt; (▲94 · 2611.34821) — 严格对照实验表明循环MoE的参数重访本身几乎无增益，收益源于网络形状、优化器与额外算力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EmbodiedExploreGym：通过探索、交互与记忆完成具身任务&lt;/strong&gt; (▲83 · 2611.36464) — 构建307项任务的3D具身规划基准，评测12个MLLM中最高任务完成率为67.43%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skill-Venus：面向智能体的动态技能检索框架&lt;/strong&gt; (▲78 · 2611.38132) — 提出按需动态技能检索框架Skill-Venus，任务均分提升6.3%且检索减少26.4%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;时序定位何时能真正帮助视频推理？&lt;/strong&gt; (▲72 · 2611.37452) — 揭示TGR模型常忽略预测片段，用20k必要证据样本与纯定位RL奖励兼顾依赖度与准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Paintress：具备过目不忘外观记忆的代码条件世界模型（Eidetic Code World Model）&lt;/strong&gt; (▲60 · 2611.28878) — 耦合可执行几何代理与读写分离3D高斯记忆，世界模型重访细节保持率达52.12%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MarrBench：多模态智能体能解决经典计算机视觉任务吗？&lt;/strong&gt; (▲60 · 2611.38006) — 提出无图重执行程序绘图的视觉基准MarrBench，Gemini 4 Argon获65.2分居首。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DriveStreamBench：评测流式驾驶视频中面向用户条件的持续监控与提醒能力&lt;/strong&gt; (▲56 · 2611.40972) — 提出四认知层级流式驾驶视频监控提醒基准DriveStreamBench，现有VLM均未达可用水平。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>HF Papers · 2026-11-30 (73 篇)</title>
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-12</id>
     <updated>2026-11-19T16:28:49Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（8 篇）、推理与系统效率（7 篇）、大语言模型（3 篇）。高关注度工作包括：从结构化教材扩展数学证明监督；SteerDistill:通过闭环教师引导实现 LLM Agent 量化。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;从结构化教材扩展数学证明监督&lt;/strong&gt; (▲48 · 2610.40394) — 将教材的章节组织与证明结构转化为大规模监督语料，提出TOME-Math，并探索课程学习及监督规模与来源广度的扩展规律对数学推理的影响。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SteerDistill:通过闭环教师引导实现 LLM Agent 量化&lt;/strong&gt; (▲36 · 2611.13410) — 提出量化感知蒸馏方法,用全精度教师闭环引导量化学生修正行为偏差,在 W4A16 下接近 BF16 水平。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;通过强化学习激励大语言模型的自学习能力&lt;/strong&gt; (▲34 · 2610.39671) — 用带细粒度奖励的RL训练LLM自主检索、研读并应用长文本教材知识，显著提升数学证明与复杂长上下文任务表现。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;少读多解:面向 AI 智能体的外部内容 token 高效稀疏读取&lt;/strong&gt; (▲23 · 2608.22237) — 提出不修改智能体模型的内容读取控制层 SparseRead,降低 token 与延迟,保持任务质量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;面向提示自适应的成本感知LLM推理的集成路由&lt;/strong&gt; (▲14 · 2611.10193) — 提出PISA和PISA-E方法，通过提示自适应的能力估计实现单模型与集成路由，在成本与质量间灵活权衡。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GTAGym：面向评估与强化学习的AAA游戏任务环境&lt;/strong&gt; (▲14 · 2611.13028) — 提出GTAGym环境与GTAVBench基准，在GTA V中自动评估103个在线任务与47个图像射击任务，并支持RL训练。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;交互式视觉健身房：在可交互世界中用模拟用户评估视觉交互模型&lt;/strong&gt; (▲14 · 2611.08286) — 提出闭环评估框架IVG，通过任务环境与用户联合仿真，暴露VLM在真实交互任务中的局限。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Evolving Infra：面向大规模智能体自适应 LLM 推理服务框架&lt;/strong&gt; (▲12 · 2611.12304) — 提出智能体自适应服务框架,将计算分配与 KV cache 管理解耦,在线匹配 prefill/decode 分工并感知智能体上下文复用做缓存管理,显著降低延迟。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-11 (39 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-11" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-11</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于多模态理解（7 篇）、具身与机器人（7 篇）、大语言模型（6 篇）。高关注度工作包括：不要只相信你的记忆：证据链接记忆减少 LLM Agent 的记忆诱导退化；面向智能体机器人操作的世界上下文学习。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;不要只相信你的记忆：证据链接记忆减少 LLM Agent 的记忆诱导退化&lt;/strong&gt; (▲69 · 2611.14320) — 提出证据链接记忆系统 WikiTrace，让 LLM Agent 在应用经验教训前可回溯原始轨迹验证或修正，从而减少错误记忆导致的失败。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;面向智能体机器人操作的世界上下文学习&lt;/strong&gt; (▲55 · 2611.12885) — 提出 WICL 范式：冻结模型从演示出发在仿真器等世界中排练任务，将世界反馈写入上下文而非权重，实现单演示部署到新场景。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;一张表，多种查询：跨生成、插补与预测的通用表格模型基准评测&lt;/strong&gt; (▲38 · 2611.13001) — 构建统一表格任务基准，系统比较生成、插补与预测能力及其训练目标间的相互作用。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;通过条件偏移实现少步流式视频生成&lt;/strong&gt; (▲37 · 2611.14033) — 提出用条件偏移替代独立假分数网络，在生成器内部估计生成分布的速度场，实现少步流式视频生成。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;dNaViT:离散编码作为通用视觉表征&lt;/strong&gt; (▲36 · 2611.12426) — 提出 dNaViT,用有限离散词表统一视觉编码与生成,在多项理解与生成任务上达到或超越专用基线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tree-Ising：用比特级 Ising 编辑修复语言模型&lt;/strong&gt; (▲36 · 2611.14210) — 把权重修复形式化为稀疏离散优化，分解为独立 QUBO 并用 GPU 量子启发求解器求解，以远低于 agent 的资源获得更好数学推理修复。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MACaQ: 适用于低精度权重与激活的快速、模型无关校准量化方法&lt;/strong&gt; (▲31 · 2611.10649) — MACaQ 提出逐层独立、在线块 Hadamard 变换加 Flip-Refinement 的 MXFP4 W4A4 训练后量化,显著加速量化并降低内存。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;具身第一考：编码智能体进入物理世界前的评测&lt;/strong&gt; (▲30 · 2611.12177) — 提出一个面向编码智能体的机器人控制评测框架，覆盖47个机器人、35个套件、1156个任务，并对比8个智能体在标准与特权设置下的表现。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
