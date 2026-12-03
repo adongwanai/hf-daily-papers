@@ -3,17 +3,17 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-02T03:17:44Z</updated>
+  <updated>2026-12-03T00:47:09Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
   <entry>
-    <title>HF Papers · 2026-12-02 (8 篇)</title>
+    <title>HF Papers · 2026-12-02 (87 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-02" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-02</id>
-    <updated>2026-12-02T03:17:43Z</updated>
-    <content type="html">&lt;p&gt;早盘首批 8 篇论文聚焦零数据自进化与具身仿真规模化：代表工作包括零外部题库自出题自蒸馏让 Qwen3-4B 竞赛数学涨 6.9 分的 OPSE、零真机演示合成 5000 个仿真环境实现 76.7% 真机成功率的 RoMA、引入自进化评测 Harness 的 WorldOlympiad 2.0，以及同策略 RL 内生性遗忘分析与 Hopper GPU 高速 4-bit KV-Cache 解码。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;WorldOlympiad 2.0：结合自进化智能体评测框架与连续动作评估的具身世界模型评测基准&lt;/strong&gt; (▲4 · 2611.41757) — 提出自进化评测 Harness 与连续动作评估 CAE，揭示高视觉评分可掩盖严重轨迹误差。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RoMA：通过仿真环境规模化扩展将 VLM 转化为通用机器人策略&lt;/strong&gt; (▲3 · 2611.41797) — VLM 自动合成 5000 个仿真环境训练 27B 策略，零机器人数据真机成功率 76.7%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OPSE：大模型零外部数据在策略自进化&lt;/strong&gt; (▲2 · 2612.00577) — 模型自合成带隐藏解题策略提示的题目并蒸馏自身轨迹，Qwen3-4B 三轮竞赛数学均值从 55.7% 升至 62.6%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RL 后训练中的内生性遗忘（Endogenous Forgetting）&lt;/strong&gt; (▲2 · 2611.35529) — 分离并验证同策略 RL 后训练中的内生性遗忘现象，通过成功轨迹回放减少遗忘并提升解题覆盖度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;World As a Program（WRAP）：面向多模态大语言模型的可编程空间推理&lt;/strong&gt; (▲1 · 2611.40532) — 将普通视频转为含锚定变量的可执行 3D 场景供 MLLM 编程推理，提升空间与编辑性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GroupRef：面向多人参考图像身份保真视频生成的评测基准与锚点对齐方法&lt;/strong&gt; (▲1 · 2611.41197) — 构建每样本含 3–10 人无外貌文本提示的 GroupRefBench 与 10 万规模数据集，用共享可学习锚点绑定图文人物索引。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;无原生 FP4 硬件条件下 Hopper GPU 上的高速 4-bit KV-Cache 解码&lt;/strong&gt; (▲1 · 2611.30027) — 在 Hopper 上重叠加载与反量化，4-bit KV 解码快于 FP8 达 1.76 倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DiffRAC：利用视频扩散运动先验进行重复动作计数&lt;/strong&gt; (▲0 · 2611.41907) — 利用 Wan 视频扩散跨帧注意力先验做重复动作计数，UCFRep 达 87.6% OBO。&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-03T00:47:08Z</updated>
+    <content type="html">&lt;p&gt;本期全量 87 篇论文高度聚焦 Agent Harness 极简化与数据/验证闭环自进化（RSI）：代表工作包括以‘Shell+自主记忆+计量表’在 11 项评测全胜官方框架且降本 49% 的 Freehand、围绕可追溯目标闭环演化可执行训练环境的 EnvOpt、结合人类反馈演化开放任务裁判的 EvalOpt、生成式视频渲染器万字综述，以及零外部数据自进化 OPSE 与零真机演示机器人策略 RoMA。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Freehand：智能体 Harness 迎来“苦涩的教训”&lt;/strong&gt; (▲140 · 2612.02442) — 极简智能体框架仅提供 Shell、记忆与计量器，在前沿模型上均分高 5.1 且成本降 49%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;作为生成式渲染器的视频模型：基础、接口、系统与展望&lt;/strong&gt; (▲118 · 2612.02428) — 提出“生成式渲染器”视角与四级条件规范阶梯，综述超 340 篇工作并对比 72 个视频生成系统。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EnvOpt：面向智能体后训练的闭环环境优化框架&lt;/strong&gt; (▲86 · 2611.41901) — 围绕可追踪训练目标构建闭环可执行环境演化机制，支撑工具调用智能体的持续自改进。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EvalOpt：利用人类反馈演化开放式任务评测器&lt;/strong&gt; (▲63 · 2612.02431) — 结合分歧偏好挖掘与深度优先演化优化开放任务评测器，19 个领域准确率达 69.6%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Interaction：具备智能体任务委派能力的全模态交互模型&lt;/strong&gt; (▲56 · 2612.02084) — 结合实时全双工音视频前端与异步智能体委派，FD-Bench V1.5 综合分达 80.73。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VideoRSI：面向代码生视频的可验证自改进框架&lt;/strong&gt; (▲49 · 2611.38151) — 通过执行三维场景程序校验统一四维时空状态，驱动代码生视频导演模型的权重与工作流自改进。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Med-Harness：依托共演化组件生态扩展医疗智能体&lt;/strong&gt; (▲49 · 2612.02356) — 用超万个标准化医疗组件与共演化编排器组装智能体，ViroBench 宏 F1 达 85.8%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CohereWorld：强化交互式世界模型的空间与长程一致性&lt;/strong&gt; (▲34 · 2612.02452) — 利用跨动作分支与闭环重访两类奖励对交互式视频世界模型做强化后训练，提升空间与长程一致性。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>HF Papers · 2026-12-01 (94 篇)</title>
