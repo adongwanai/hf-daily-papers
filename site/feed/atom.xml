@@ -3,11 +3,25 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-03T00:47:09Z</updated>
+  <updated>2026-12-04T07:00:26Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-04 (35 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-04" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-04</id>
+    <updated>2026-12-04T07:00:26Z</updated>
+    <content type="html">&lt;p&gt;本期 35 篇论文聚焦城市级/物理类型化世界仿真、循环叠加架构与生产算子形式化验证：代表工作包括从地面到低空全尺度智能体城市仿真 Seoul World Model 2、对齐人类效率的 GUI 定位研究 Time to Ground、跨深度与 Token 超叠加的 Recurloop Transformer、自改进物理类型程序化三维建模 USDCraft v2，以及生产级 GPU 算子 Lean 形式化验证框架 TensorLean。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Seoul World Model 2：从地面到高空的真实城市智能体世界模拟&lt;/strong&gt; (▲52 · 2612.05086) — 结合地理空间Agent规划与跨高度视频世界模型，街景FVD降27.3%、航拍误差降65.9%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Time to Ground：GUI 视觉定位能否匹敌人类效率？&lt;/strong&gt; (▲44 · 2611.41659) — 构建含人类耗时的GUI定位效率基准SS-E，评测38个模型发现扩展推理与缩放常降低效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Recurloop Transformer：跨深度与跨 Token 的权重叠加递归架构&lt;/strong&gt; (▲34 · 2612.03907) — 用非对称双流复用统一纵向层循环与横向跨Token递归，达2.39倍FLOP效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;USDCraft v2：面向物理仿真的自进化物理类型化日常物体程序建模&lt;/strong&gt; (▲33 · 2612.03411) — Coding Agent在自进化Harness中编写多物理部件程序，沉淀修复规则支持真机迁移。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EviPilot：通过基于证据的智能体后训练从视觉问答走向具身执行&lt;/strong&gt; (▲22 · 2612.05163) — 在持久化Python Harness中用视觉问答做RL后训练，免仿真推演迁移至具身任务。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WBench-Long：从分钟级到小时级的交互式世界模型评测基准&lt;/strong&gt; (▲21 · 2612.05396) — 评测17个交互世界模型至1小时，最强模型超10分钟重访率从82.52%跌至19.39%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;重新思考被动 VLM 的主动感知能力&lt;/strong&gt; (▲20 · 2612.03306) — 无需额外训练，冻结VLM经证据预测与推理引导即可逼近Oracle视角准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dream-Folding-Bench：Coding Agent 能否独立完成蛋白质折叠？&lt;/strong&gt; (▲18 · 2612.05675) — 评测12个Coding Agent无辅助神经网络折叠蛋白质，开卷GDT_TS达56.9。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>HF Papers · 2026-12-03 (64 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-03" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-03</id>
+    <updated>2026-12-04T07:00:25Z</updated>
+    <content type="html">&lt;p&gt;本期 64 篇论文集中突破原生像素空间生成、开放世界物理智能与高效推理：代表工作包括高赞开放世界具身物理智能基准 EmbodiVerse、激活预训练 VLM 原生像素空间生成的 Beers 与统一多模态创作模型 WeGen2、少步扩散在线强化学习 DiffusionPOND，以及按请求动态专家稀疏化突破 50% 剪枝墙的 KEEP 与实时宿主运行时编程基准 GameSWE。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;EmbodiVerse：面向开放世界多样化本体的通用物理智能评测基准&lt;/strong&gt; (▲223 · 2612.04362) — 构建含143种本体与1000项任务的开放世界物理智能基准，评测异常工况适应性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Beers：在预训练视觉-语言模型中解锁像素空间图像生成&lt;/strong&gt; (▲106 · 2612.03216) — 在预训练VLM中引入维度瓶颈与渐进训练，无需扩散或VAE直接实现像素级生成与编辑。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WeGen2：面向统一多模态创作的原生像素空间建模&lt;/strong&gt; (▲83 · 2612.01618) — 提出非对称MoT架构与渐进异构训练，以61B/7B参数统一像素空间理解与创作。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Quartet4D：基于问题对齐相对轨迹提升多模态大模型 4D 理解能力&lt;/strong&gt; (▲68 · 2612.04349) — 将3D轨迹转换为与问题视角对齐的相对轨迹，提升MLLM的4D时空问答表现。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DiffusionPOND：面向少步扩散模型的可扩展在线强化学习框架&lt;/strong&gt; (▲63 · 2612.03900) — 基于黑盒奖励分布匹配实现少步生成模型在线RL，14B视频质量较基座提升10.9%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3AGameFactory-GameBench：评估大模型真实世界全流程游戏开发能力的基准&lt;/strong&gt; (▲55 · 2612.01413) — 从白盒构建、资产生成与试玩调优三阶段评测大模型全流程游戏开发能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DriveBlox：基于代码定义积木世界与实例级记忆的驾驶视频生成&lt;/strong&gt; (▲45 · 2612.04169) — 结合代码定义积木世界与实例级KV缓存，提升长序列驾驶视频生成的控制精度与一致性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Neso：通过高效强化学习激发大模型的机器人操控能力&lt;/strong&gt; (▲45 · 2612.02557) — 无需专家演示纯靠RL训练机器人操控模型，LIBERO-Spatial成功率达71.6%。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-02 (87 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-02" />
@@ -98,19 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-16</id>
     <updated>2026-11-19T16:28:49Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（13 篇）、大语言模型（9 篇）、具身与机器人（6 篇）。高关注度工作包括：Gamer：面向长时程实时游戏智能体的通用视觉-语言-动作基础模型；展望智能体机器人:机器人系统的新纪元。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Gamer：面向长时程实时游戏智能体的通用视觉-语言-动作基础模型&lt;/strong&gt; (▲136 · 2611.18397) — 提出一个通用智能体框架，通过键盘鼠标交互轨迹训练，在长时程复杂互动环境中实现高效实时决策。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;展望智能体机器人:机器人系统的新纪元&lt;/strong&gt; (▲129 · 2611.18359) — 主张以基础模型和具身运行框架共同构成 Embodied System 2，作为机器人闭环决策核心，并提出评测框架与持续自主研究路线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VibePrevisBench：评估 Blender 中面向 4D 场景生成的智能体编码能力&lt;/strong&gt; (▲87 · 2611.15789) — 提出一个基准，用 Blender 重建 4D 场景并渲染代理视频，考察编码智能体的场景理解与视觉反馈能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MIRIX-2.0：多智能体记忆系统&lt;/strong&gt; (▲54 · 2611.12068) — 提出一个多智能体记忆系统MIRIX-2.0，兼顾实用性、准确性和效率，在多个QA基准上领先。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MMFlash：面向视觉语言模型的更快速投机解码&lt;/strong&gt; (▲41 · 2611.18482) — 针对视觉语言模型投机解码中视觉依赖词元接受率低的问题，提出自适应加权与稀疏注意力加速框架。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Loopback Transformer:迈向残差循环 Transformer 的统一视图&lt;/strong&gt; (▲26 · 2611.07226) — 提出 Loopback Transformer,在共享 block 循环中分别控制输入强度、总更新权重和更新分配,在 ClimbMix 上部分规模以更少参数取得更低验证损失和更高下游任务平均准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;V-JEPA-LM: 读取超越静态文本对齐表征的动态过程的视频语言模型&lt;/strong&gt; (▲26 · 2611.17831) — 提出反事实监督,迫使视频语言模型读取冻结编码器中未被利用的动态信息,在多个基准上超越开源同尺寸模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;G-CAST:面向电商智能体需求演化的受治理持续自训练系统&lt;/strong&gt; (▲20 · 2611.17814) — 提出G-CAST系统,将生产证据转化为奖励路由、熵优先的训练数据并受治理地更新模型,缓解电商智能体的需求漂移与运行框架演化问题。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-13 (34 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-13" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-13</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于多模态理解（8 篇）、数据 · 评测 · 综述（8 篇）、大语言模型（7 篇）。高关注度工作包括：SO-Arena：评测 System One 模型的能力谱系与决策可靠性；BirdDreams：联合透视视角与鸟瞰视角视频生成，构建合理且可反应式驾驶世界模型。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;SO-Arena：评测 System One 模型的能力谱系与决策可靠性&lt;/strong&gt; (▲71 · 2611.15777) — 提出 SO-Arena 基准，从能力谱系与决策可靠性两个维度系统评测 System One 模型，发现强性能不必然意味着可靠决策。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BirdDreams：联合透视视角与鸟瞰视角视频生成，构建合理且可反应式驾驶世界模型&lt;/strong&gt; (▲56 · 2611.14815) — 提出同时生成透视与BEV视频的驾驶世界模型，用预测的BEV布局提供自车轨迹控制接口，无需HD地图或车辆状态输入。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Duo：用于全双工交互的互惠世界模型&lt;/strong&gt; (▲47 · 2611.15131) — 提出互惠世界模型（RWM），将推理决策与视听生成统一为世界模型的两个基本能力，实现实时全双工交互。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;G-STAR:面向深度压缩自回归生成的组缩放token容量&lt;/strong&gt; (▲46 · 2611.13004) — 提出空间-分组联合缩放框架,在保持固定信息预算下实现32倍甚至64倍压缩,并配套半自回归解码器实现高质量低延迟图像生成。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PhysLoop:利用LLM的物理感知实现视频生成模型的自改进&lt;/strong&gt; (▲42 · 2611.16748) — 提出PhysLoop运行框架,用LLM的物理知识引导视频生成、筛选和修正,蒸馏出物理一致的训练视频并支持推理时修复。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Open Vision Banana:一个完全开放的生成式视觉感知配方&lt;/strong&gt; (▲40 · 2611.15844) — 复现并开源一个把预训练图像生成器转化为统一多任务视觉感知系统的完整配方,并引入基于图例集成的测试时缩放方法。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;行动者、裁判还是教师？理解长程智能体中的决策模型&lt;/strong&gt; (▲38 · 2611.17167) — 决策模型即使行动表现差，仍可能作为裁判或教师有效，因为事后评判能揭示行动需预见的后果。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ropedia Xperience 2：扩展物理AI环境与行为的黄金标准&lt;/strong&gt; (▲35 · 2611.17060) — 发布大规模环境扫描与人类操作行为数据集，并把每次采集转化为机器人可用的交互仿真、全身轨迹与合成行为。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-12 (21 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-12" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-12</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（8 篇）、推理与系统效率（7 篇）、大语言模型（3 篇）。高关注度工作包括：从结构化教材扩展数学证明监督；SteerDistill:通过闭环教师引导实现 LLM Agent 量化。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;从结构化教材扩展数学证明监督&lt;/strong&gt; (▲48 · 2610.40394) — 将教材的章节组织与证明结构转化为大规模监督语料，提出TOME-Math，并探索课程学习及监督规模与来源广度的扩展规律对数学推理的影响。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SteerDistill:通过闭环教师引导实现 LLM Agent 量化&lt;/strong&gt; (▲36 · 2611.13410) — 提出量化感知蒸馏方法,用全精度教师闭环引导量化学生修正行为偏差,在 W4A16 下接近 BF16 水平。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;通过强化学习激励大语言模型的自学习能力&lt;/strong&gt; (▲34 · 2610.39671) — 用带细粒度奖励的RL训练LLM自主检索、研读并应用长文本教材知识，显著提升数学证明与复杂长上下文任务表现。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;少读多解:面向 AI 智能体的外部内容 token 高效稀疏读取&lt;/strong&gt; (▲23 · 2608.22237) — 提出不修改智能体模型的内容读取控制层 SparseRead,降低 token 与延迟,保持任务质量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;面向提示自适应的成本感知LLM推理的集成路由&lt;/strong&gt; (▲14 · 2611.10193) — 提出PISA和PISA-E方法，通过提示自适应的能力估计实现单模型与集成路由，在成本与质量间灵活权衡。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;GTAGym：面向评估与强化学习的AAA游戏任务环境&lt;/strong&gt; (▲14 · 2611.13028) — 提出GTAGym环境与GTAVBench基准，在GTA V中自动评估103个在线任务与47个图像射击任务，并支持RL训练。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;交互式视觉健身房：在可交互世界中用模拟用户评估视觉交互模型&lt;/strong&gt; (▲14 · 2611.08286) — 提出闭环评估框架IVG，通过任务环境与用户联合仿真，暴露VLM在真实交互任务中的局限。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Evolving Infra：面向大规模智能体自适应 LLM 推理服务框架&lt;/strong&gt; (▲12 · 2611.12304) — 提出智能体自适应服务框架,将计算分配与 KV cache 管理解耦,在线匹配 prefill/decode 分工并感知智能体上下文复用做缓存管理,显著降低延迟。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
