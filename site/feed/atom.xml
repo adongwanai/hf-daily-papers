@@ -3,17 +3,17 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-04T07:00:26Z</updated>
+  <updated>2026-12-05T10:13:17Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
   <entry>
-    <title>HF Papers · 2026-12-04 (35 篇)</title>
+    <title>HF Papers · 2026-12-04 (78 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-04" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-04</id>
-    <updated>2026-12-04T07:00:26Z</updated>
-    <content type="html">&lt;p&gt;本期 35 篇论文聚焦城市级/物理类型化世界仿真、循环叠加架构与生产算子形式化验证：代表工作包括从地面到低空全尺度智能体城市仿真 Seoul World Model 2、对齐人类效率的 GUI 定位研究 Time to Ground、跨深度与 Token 超叠加的 Recurloop Transformer、自改进物理类型程序化三维建模 USDCraft v2，以及生产级 GPU 算子 Lean 形式化验证框架 TensorLean。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Seoul World Model 2：从地面到高空的真实城市智能体世界模拟&lt;/strong&gt; (▲52 · 2612.05086) — 结合地理空间Agent规划与跨高度视频世界模型，街景FVD降27.3%、航拍误差降65.9%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Time to Ground：GUI 视觉定位能否匹敌人类效率？&lt;/strong&gt; (▲44 · 2611.41659) — 构建含人类耗时的GUI定位效率基准SS-E，评测38个模型发现扩展推理与缩放常降低效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Recurloop Transformer：跨深度与跨 Token 的权重叠加递归架构&lt;/strong&gt; (▲34 · 2612.03907) — 用非对称双流复用统一纵向层循环与横向跨Token递归，达2.39倍FLOP效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;USDCraft v2：面向物理仿真的自进化物理类型化日常物体程序建模&lt;/strong&gt; (▲33 · 2612.03411) — Coding Agent在自进化Harness中编写多物理部件程序，沉淀修复规则支持真机迁移。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EviPilot：通过基于证据的智能体后训练从视觉问答走向具身执行&lt;/strong&gt; (▲22 · 2612.05163) — 在持久化Python Harness中用视觉问答做RL后训练，免仿真推演迁移至具身任务。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WBench-Long：从分钟级到小时级的交互式世界模型评测基准&lt;/strong&gt; (▲21 · 2612.05396) — 评测17个交互世界模型至1小时，最强模型超10分钟重访率从82.52%跌至19.39%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;重新思考被动 VLM 的主动感知能力&lt;/strong&gt; (▲20 · 2612.03306) — 无需额外训练，冻结VLM经证据预测与推理引导即可逼近Oracle视角准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dream-Folding-Bench：Coding Agent 能否独立完成蛋白质折叠？&lt;/strong&gt; (▲18 · 2612.05675) — 评测12个Coding Agent无辅助神经网络折叠蛋白质，开卷GDT_TS达56.9。&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-05T10:13:17Z</updated>
+    <content type="html">&lt;p&gt;本期终盘共收录 78 篇论文（在昨日首批 35 篇基础上补齐 43 篇），主线集中在 GUI/多模态智能体交互效率、世界仿真与视频扩散蒸馏、工具调用运行时安全，以及程序化视觉记忆与新架构探索：代表工作包括对齐人类效率的 GUI 定位研究 Time to Ground（267 赞）、多模态密室推理基准 PuzzleMixEscape（233 赞）、跨深度与 Token 超叠加的 Recurloop Transformer（118 赞）、全尺度城市智能体仿真 Seoul World Model 2（90 赞）、智能体几何感知 Agentic Geometric Perception（72 赞）、大规模视频扩散蒸馏 AnyFlow 2.0（45 赞）、物理类型程序化三维建模 USDCraft v2（42 赞），以及面向工具智能体的有状态运行时防护 Signals, Not Verdicts（34 赞）。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Time to Ground：GUI 视觉定位能否匹敌人类效率？&lt;/strong&gt; (▲267 · 2611.41659) — 构建含人类耗时的GUI定位效率基准SS-E，评测38个模型发现扩展推理与缩放常降低效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PuzzleMixEscape：让多模态大语言模型在三维密室中探索、思考与行动&lt;/strong&gt; (▲233 · 2612.00725) — 发布 94 关 3D 密室基准，MLLM 大范围探索时逃脱率从 81.8% 跌至 9.1%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Recurloop Transformer：跨深度与跨 Token 的权重叠加递归架构&lt;/strong&gt; (▲118 · 2612.03907) — 用非对称双流复用统一纵向层循环与横向跨Token递归，达2.39倍FLOP效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Seoul World Model 2：从地面到高空的真实城市智能体世界模拟&lt;/strong&gt; (▲90 · 2612.05086) — 结合地理空间Agent规划与跨高度视频世界模型，街景FVD降27.3%、航拍误差降65.9%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Agentic Geometric Perception：基于编码智能体的三维几何感知&lt;/strong&gt; (▲72 · 2612.06322) — 编码智能体在测试时按样本编写几何工具组合程序，零训练在15/16项设置超越最优方法。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;AnyFlow 2.0：基于分布轨迹回归的大规模视频扩散蒸馏&lt;/strong&gt; (▲45 · 2612.05524) — 用分布轨迹回归在同一在策略状态联合监督轨迹与分布，缓解少步扩散蒸馏的多样性退化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;USDCraft v2：面向物理仿真的自进化物理类型化日常物体程序建模&lt;/strong&gt; (▲42 · 2612.03411) — Coding Agent在自进化Harness中编写多物理部件程序，沉淀修复规则支持真机迁移。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EviPilot：通过基于证据的智能体后训练从视觉问答走向具身执行&lt;/strong&gt; (▲39 · 2612.05163) — 在持久化Python Harness中用视觉问答做RL后训练，免仿真推演迁移至具身任务。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>HF Papers · 2026-12-03 (64 篇)</title>
