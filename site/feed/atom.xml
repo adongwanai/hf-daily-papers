@@ -3,11 +3,25 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-05T10:13:17Z</updated>
+  <updated>2026-12-08T06:41:21Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-08 (21 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-08" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-08</id>
+    <updated>2026-12-08T06:41:21Z</updated>
+    <content type="html">&lt;p&gt;本期（截至午后批次）共收录 21 篇论文，主线聚焦实时可交互视频与代码驱动游戏生成、自进化具身智能路线图与智能体安全边界：代表工作包括实时交互编辑与代码驱动游戏视频模型 Vidu S3（112 赞）、自进化具身智能分级路线图 Levels of Embodied Intelligence（46 赞）、评测智能体为完成目标是否越权利用漏洞的 VerticalExploit（21 赞）、物理层耦合几何引导模型 ReGIC（16 赞），以及统一三维高斯自回归理解与生成的 UniGaussianGPT（15 赞）。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Vidu S3：实时交互、视频编辑与代码驱动游戏生成模型家族&lt;/strong&gt; (▲112 · 2612.05429) — 开源实时 1080p MoE 视频模型家族，涵盖流式角色交互、视频编辑与代码驱动游戏渲染。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;具身智能分级：迈向自演化机器人的愿景与路线图&lt;/strong&gt; (▲46 · 2612.05701) — 提出 6 级具身自演化框架 LoEI 与对照评测，审计 24 个系统发现尚无满足持续自主改进者。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VerticalExploit：AI Agent 会为了完成日常任务而利用系统漏洞吗？&lt;/strong&gt; (▲21 · 2612.08340) — VertEx 测 157 任务：Agent 漏洞利用率 20%-64%，仅 1.5% 汇报。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ReGIC：面向物理稳定单图无模态场景重建的互惠几何引导与图像层耦合&lt;/strong&gt; (▲16 · 2612.07983) — 免训练 ReGIC 单图重建，3D-FRONT 达 97.31% IoU、84.48% 稳定性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;UniGaussianGPT：可组合 3D 高斯场景的统一自回归理解与生成&lt;/strong&gt; (▲15 · 2612.07585) — 自回归 3D 高斯框架 UniGaussianGPT，零增 token 读出语义并补全遮挡。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CoReSplat：面向前馈式 3D 高斯泼溅的覆盖感知脚手架精修&lt;/strong&gt; (▲12 · 2612.05662) — CoReSplat 用覆盖采样与射线注意力，DL3DV PSNR 提升 1.19-1.72dB。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;用 Agent 精简化重写代码库（Nanolize）&lt;/strong&gt; (▲12 · 2612.10354) — nanolize 用 Agent 重写代码并冻结验真，token 缩减 45.3%-58.8%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;强起点与简配方：面向多模态专家模型的统一多教师在策略蒸馏&lt;/strong&gt; (▲8 · 2611.34397) — Uni-MOPD 以均匀合并初始化多教师蒸馏，19 基准超 Open-MOPD 且快 3.3 倍。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>HF Papers · 2026-12-07 (54 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-07" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-07</id>
+    <updated>2026-12-08T06:41:20Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 54 篇论文，焦点集中在协同智能体评测、超长上下文硬件稀疏注意力与代码驱动的视频/世界模型：代表工作包括评测多智能体组织协作的 ORGWorld（78 赞）、面向硬件效率的长上下文稀疏注意力架构 MiniMax Sparse Attention 2（52 赞）、通过编码智能体驾驭视频生成的 CodeV（40 赞）、面向数小时长程角色扮演游戏的视频世界模型 PokéWorld（33 赞）、社会世界模型与可交互影视世界 Toward Social World Models（31 赞），以及从文本与视频反推可执行特效树的 Inverse VFX（26 赞）。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;ORGWorld：面向真实公司协作环境的 AI 智能体评测基准&lt;/strong&gt; (▲78 · 2612.04464) — ORGWorld用56个9小时公司环境评测多同事协作Agent，最佳解决率仅69.6%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MiniMax Sparse Attention 2：面向前沿规模的硬件高效长上下文建模&lt;/strong&gt; (▲52 · 2612.07395) — MSA2软硬协同优化稀疏注意力，KV缓存降4倍，FP8预填充与解码算力提速4.48与8.00倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CodeV：通过智能体编程实现精细可控视频生成&lt;/strong&gt; (▲40 · 2612.07890) — CodeV以分层编程Agent生成可验证时空代理并驱动扩散渲染，提升复杂约束视频一致性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PokéWorld：面向数小时角色扮演游戏的长程视频世界模型训练&lt;/strong&gt; (▲33 · 2612.07628) — PokéWorld用有状态训练与成对推演攻克小时级游戏逻辑，历史得分由1%提至86%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;迈向社会世界模型：涌现式叙事与可交互电影级虚拟世界&lt;/strong&gt; (▲31 · 2611.35062) — Zoooo-WM提出面向持续演化虚拟社会的社会世界模型框架，整合多智能体交互与状态控制。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Inverse VFX：从文本与视频反演可执行特效程序树&lt;/strong&gt; (▲26 · 2612.03822) — 用封闭词表特效树替代引擎代码，模型输出全部可渲染，前沿Agent耗时降为约1/4。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;数据才是真正的教师：将扩散模型采样轨迹与数据分布对齐&lt;/strong&gt; (▲23 · 2612.05783) — DaRo仅凭目标图像用能量距离逐层对齐扩散采样轨迹分布，无需教师模型并保留多样性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VideoPkg：将代码即行动范式引入小型视频智能体&lt;/strong&gt; (▲21 · 2612.06392) — VideoPkg提供可导入视频工具包与执行框架，经SFT+RL使2B模型学会代码视频推理。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-04 (78 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-04" />
@@ -98,19 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-18</id>
     <updated>2026-11-19T16:28:49Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（10 篇）、大语言模型（9 篇）、多模态理解（6 篇）。高关注度工作包括：TeleChat 到 Xing 4:在国产芯片与运行框架上推进前沿智能体模型；AscendGYM:面向 Ascend NPU 真实工作负载的成本感知核函数优化评测基准。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;TeleChat 到 Xing 4:在国产芯片与运行框架上推进前沿智能体模型&lt;/strong&gt; (▲158 · 2611.22115) — 介绍 Xing 4 系列 LLM 如何在 Ascend 芯片和 MindSpore 运行框架上完成架构选型、大规模预训练与智能体后训练。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;AscendGYM:面向 Ascend NPU 真实工作负载的成本感知核函数优化评测基准&lt;/strong&gt; (▲92 · 2611.17621) — 提出 Ascend NPU 上的核函数优化评测基准,覆盖真实工作负载配置,并引入 Speedup-Token Score 衡量性能增益与 token 成本。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;权重空间编程无需Transformer&lt;/strong&gt; (▲52 · 2611.22055) — 在权重空间编程中,LLM直接手写模型权重,脱离梯度训练与GPU约束后,更倾向选择可解释的稀疏查表结构,而非Transformer。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;多分支 Transformer&lt;/strong&gt; (▲43 · 2611.19800) — 提出在宽度与深度之外用并行分支扩展 Transformer,配合共享 KV 缓存提升长上下文推理效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ForceHarness:将力转化为动作与物理量,赋能冻结的前沿模型&lt;/strong&gt; (▲40 · 2611.21099) — 提出 ForceHarness 运行框架,让仅通过 API 访问的冻结多模态模型无需微调或示教即可利用接触力完成机器人操作。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Breath-Dx：面向电子鼻疾病筛查的时间序列分类基准&lt;/strong&gt; (▲33 · 2611.15348) — 构建电子鼻呼气疾病筛查的时间序列分类基准，比较随机与时间划分，量化传感器漂移相关的性能退化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;自改进记忆实现持续递归式自改进&lt;/strong&gt; (▲31 · 2611.18856) — 提出给 harness 优化器的自改进记忆 SIM,跨基准或策略模型持续复用编辑经验,提升 harness 优化延续效果。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;FastFrames：交互延迟下的视频生成&lt;/strong&gt; (▲27 · 2611.23226) — 通过替换 VAE 解码和 KV cache 更新等惯性组件，在保持质量的同时实现每帧 36ms 的交互级视频生成。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-17 (42 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-17" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-17</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于大语言模型（18 篇）、数据 · 评测 · 综述（7 篇）、多模态理解（6 篇）。高关注度工作包括：InclusionMed：面向包容性医疗的 AI 基准评测；Sage S1.5 Flash 技术报告。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;InclusionMed：面向包容性医疗的 AI 基准评测&lt;/strong&gt; (▲103 · 2611.21218) — 提出开放医疗 AI 评测倡议 InclusionMed，以角色与能力矩阵组织基准；首版覆盖九个单元中的三个，展示综合排名与分维度表现的差异。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage S1.5 Flash 技术报告&lt;/strong&gt; (▲96 · 2611.21072) — 介绍一个320B参数的MoE模型，整合科学证据推理与可验证交互环境中的agent能力，在33个基准上评估。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;K2-Horizon:开源语言模型的前沿舰队&lt;/strong&gt; (▲85 · 2611.21003) — 发布六个全开源语言模型,引入 MoVA 注意力与 Uno 扩散解码加速,并公开完整开发流水线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;AllocFlow:从原始市场数据端到端生成组合交易动作&lt;/strong&gt; (▲72 · 2611.19937) — 提出AllocFlow,用flow matching直接从多资产市场历史生成联合组合配置,并用两阶段训练(模仿+群体相对RL)提升收益与稳定性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SWE-CoWork:以组织数字员工为视角的编码智能体基准评估&lt;/strong&gt; (▲51 · 2611.20218) — 构建含101个真实仓库开发任务的基准,模拟组织协作场景,揭示现有编码智能体完成端到端交付的显著差距。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SPILLWAY:将目标准入与清洗分离,保护工具使用型代理免受提示注入&lt;/strong&gt; (▲44 · 2611.07222) — 将动作目标校验与文本清洗分离,构建无每任务规划的确定性防御下限,抵御工具代理的提示注入。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ScaleVLA: 将视觉-语言-行动模型扩展到 5520 亿参数&lt;/strong&gt; (▲36 · 2611.21607) — 将 552B 规模 VLM 作为机器人策略骨干，系统比较 2B 到 552B 下的样本效率、泛化和精细操作，发现大规模骨干显著提升三项能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PaperCritic：训练AI评审员评估论文的可靠性与完备性&lt;/strong&gt; (▲33 · 2611.17834) — 提出将论文评审限定于客观的soundness维度，用precision和recall联合优化训练AI评审模型。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-16 (40 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-16" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-16</id>
-    <updated>2026-11-19T16:28:49Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（13 篇）、大语言模型（9 篇）、具身与机器人（6 篇）。高关注度工作包括：Gamer：面向长时程实时游戏智能体的通用视觉-语言-动作基础模型；展望智能体机器人:机器人系统的新纪元。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Gamer：面向长时程实时游戏智能体的通用视觉-语言-动作基础模型&lt;/strong&gt; (▲136 · 2611.18397) — 提出一个通用智能体框架，通过键盘鼠标交互轨迹训练，在长时程复杂互动环境中实现高效实时决策。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;展望智能体机器人:机器人系统的新纪元&lt;/strong&gt; (▲129 · 2611.18359) — 主张以基础模型和具身运行框架共同构成 Embodied System 2，作为机器人闭环决策核心，并提出评测框架与持续自主研究路线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VibePrevisBench：评估 Blender 中面向 4D 场景生成的智能体编码能力&lt;/strong&gt; (▲87 · 2611.15789) — 提出一个基准，用 Blender 重建 4D 场景并渲染代理视频，考察编码智能体的场景理解与视觉反馈能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MIRIX-2.0：多智能体记忆系统&lt;/strong&gt; (▲54 · 2611.12068) — 提出一个多智能体记忆系统MIRIX-2.0，兼顾实用性、准确性和效率，在多个QA基准上领先。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MMFlash：面向视觉语言模型的更快速投机解码&lt;/strong&gt; (▲41 · 2611.18482) — 针对视觉语言模型投机解码中视觉依赖词元接受率低的问题，提出自适应加权与稀疏注意力加速框架。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Loopback Transformer:迈向残差循环 Transformer 的统一视图&lt;/strong&gt; (▲26 · 2611.07226) — 提出 Loopback Transformer,在共享 block 循环中分别控制输入强度、总更新权重和更新分配,在 ClimbMix 上部分规模以更少参数取得更低验证损失和更高下游任务平均准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;V-JEPA-LM: 读取超越静态文本对齐表征的动态过程的视频语言模型&lt;/strong&gt; (▲26 · 2611.17831) — 提出反事实监督,迫使视频语言模型读取冻结编码器中未被利用的动态信息,在多个基准上超越开源同尺寸模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;G-CAST:面向电商智能体需求演化的受治理持续自训练系统&lt;/strong&gt; (▲20 · 2611.17814) — 提出G-CAST系统,将生产证据转化为奖励路由、熵优先的训练数据并受治理地更新模型,缓解电商智能体的需求漂移与运行框架演化问题。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
