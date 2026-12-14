@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-13T02:25:18Z</updated>
+  <updated>2026-12-14T06:01:23Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-14 (15 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-14" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-14</id>
+    <updated>2026-12-14T06:01:22Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 15 篇论文（周一首批），具身机器人与实时多模态交互成为绝对主角：具身方向密集涌现系统级突破，包括以最小完备接口将真机延迟压至 0.89s 的 Lento 1.0（38 赞）、解决非受控伙伴长暂停失效的 Fermata（22 赞）、把动作条件视频世界模型做成可审计机器人数据平台的 Echo-RoboWorld（19 赞）、以及将技能与环境 MCP 解耦实现跨机免重训迁移的 OpenSauce（12 赞）；交互与后训练侧，双工主动视频框架 StreamJIT（20 赞）将及时响应率提至 38.96%，WaveRL（9 赞）以波形为桥用 GRPO 跨词表蒸馏富有表现力的语音，另有 Qwen-Image-2.1、AnyTool-Agent 与 VistaSpec 同步落地。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Lento 1.0：基于最小完备接口解锁实时通用机器人操作智能体&lt;/strong&gt; (▲38 · 2612.18627) — 提出最小完备接口与Lento 1.0，6.6k纯仿真SFT达0.89s实机延迟，快超10倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;非受控协作伙伴时序偏移下的机器人策略基准评测与改进&lt;/strong&gt; (▲22 · 2612.17541) — 揭示动作分块泄漏致协作等待失效，Fermata使π0.5长暂停成功率由10%升至27%-34%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StreamJIT：面向及时主动视频交互的双工推理框架&lt;/strong&gt; (▲20 · 2612.15490) — StreamJIT双工解耦答案预备与播报，主动视频RFR由15.58%升至38.96%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SuperArt：基于一致超二次曲面的铰接物体分解框架&lt;/strong&gt; (▲19 · 2612.10413) — 提出前馈框架SuperArt，交替状态内外注意力联合恢复多状态点云的共享超二次曲面与关节运动。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;将动作条件视频世界模型构建为通用机器人数据平台&lt;/strong&gt; (▲19 · 2612.18985) — Echo-RoboWorld用世界模型产审计数据，ERWBench 75.32，微调Elo+52。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;从我的机器人到你的机器人：将本地经验转化为可迁移机器人技能&lt;/strong&gt; (▲12 · 2612.17072) — OpenSauce解耦技能与环境MCP，免重训跨机迁移，实到实成功率94.4%且降本超百倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WaveRL：面向大音频语言模型富有表现力语音蒸馏的强化学习框架&lt;/strong&gt; (▲9 · 2612.18324) — WaveRL以波形为桥用GRPO跨词表蒸馏TTS表现力，两模型VStyle相对提8.4%与9.1%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vibrics：面向视频生成流水线的评测、诊断与迭代优化框架&lt;/strong&gt; (▲6 · 2612.12662) — Vibrics以冻结细则与裁判Agent诊断视频流水线，排序准度74.7%，优化首胜率54.4%。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-11 (50 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-11" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-24</id>
     <updated>2026-11-30T03:04:35Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于多模态理解（17 篇）、具身与机器人（15 篇）、数据 · 评测 · 综述（10 篇）。代表工作包括：Motion Mamba 2.0：用于长时程人形机器人的自回归扩散 Mamba；Embo-Harness：理解前沿多模态模型直接作为机器人策略的 Harness 设计。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Motion Mamba 2.0：用于长时程人形机器人的自回归扩散 Mamba&lt;/strong&gt; (▲231 · 2611.29897) — 提出一种基于Mamba的根-体扩散架构，用可恢复循环状态和持久内容记忆实现长时程可控运动生成，并配套高效计算方案。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Embo-Harness：理解前沿多模态模型直接作为机器人策略的 Harness 设计&lt;/strong&gt; (▲108 · 2611.31201) — 系统拆解前沿模型作闭环机器人策略的 Harness 设计，RoboLab-120 达 83.3%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WorldLeague：面向物理世界自主交互能力的统一评测基准&lt;/strong&gt; (▲87 · 2611.30989) — 跨控制接口统一评测 VLM、VLA 与 WAM 物理自主性，最高仅完成 60 项中的 13 项。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;让修复器决定：基于修复器似然训练代码定位模型&lt;/strong&gt; (▲63 · 2611.12164) — 用冻结修复器产出验证补丁的似然给定位结果打分并做加权 SFT，减少 27.5% 代码阅读量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3AGameFactory-Motion：面向多样化3D资产的智能装配与可靠复杂运动生成&lt;/strong&gt; (▲62 · 2611.30013) — 提出智能体驱动的参数化骨骼与运动程序写法，用确定性执行器完成装配和运动生成，降低开销并提升可靠性与控制精度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WeMM-Ecom：面向微信电商场景的多模态内容理解大模型家族&lt;/strong&gt; (▲56 · 2611.30662) — 开源 0.8B 至 35B-A3B 微信电商多模态模型家族，兼顾电商垂域理解与通用性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;窥见将VLM训练为机器人操作基础模型的一种路径&lt;/strong&gt; (▲47 · 2611.29338) — 提出nanoAstra，将VLM用语义动作建模与能力保持SFT训练为可泛化机器人操作模型，在RoboTwin 2.0零样本上大幅超越基线并实现推理与运动重叠执行。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Innata-0：模型与智能体协同设计的原生具身世界系统&lt;/strong&gt; (▲45 · 2611.30254) — 协同设计三塔 MoT 世界动作模型与具身 Agent，统一世界理解、预测与长程物理控制。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-23 (26 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-23" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-23</id>
-    <updated>2026-11-24T06:03:12Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于多模态理解（9 篇）、大语言模型（5 篇）、数据 · 评测 · 综述（5 篇）。高关注度工作包括：cmHC：通过几何收缩平衡超连接中的流混合；非穿透世界模型。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;cmHC：通过几何收缩平衡超连接中的流混合&lt;/strong&gt; (▲94 · 2611.27193) — 提出 cmHC 方法，通过几何收缩 Birkhoff 多面体来平衡残差流混合，在无新增参数下提升超大规模模型预训练的稳定性和效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;非穿透世界模型&lt;/strong&gt; (▲55 · 2611.27963) — 提出 NoPeWorld，利用冻结 DiT 隐藏状态检测并防止视频世界模型中的物体穿透，违规率从 74% 降至 16%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;从无标签视频通过在线策略自蒸馏学习视频预见推理&lt;/strong&gt; (▲42 · 2611.26954) — 提出 Future-OPSD 框架，用无标签过去-未来视频对自监督训练视频语言模型进行预见推理，并用对比特权优势聚焦关键未来信息。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clover-35B-A3B-Preview 技术报告&lt;/strong&gt; (▲37 · 2611.24636) — 融合 block diffusion 与 Gated Delta Networks 的 35B 总参、3B 激活 MoE 扩散语言模型,在多个 agent 指标和生成速度上表现突出。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MemOnce：一种面向大语言模型的可扩展记忆架构&lt;/strong&gt; (▲22 · 2611.27973) — MemOnce通过缓存少量末层隐状态并动态解码为KV cache，降低长上下文场景的GPU显存占用与计算复杂度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;阅读不可读之物：文本感知图像超分辨率需要推理&lt;/strong&gt; (▲21 · 2611.15449) — 提出诊断工具证明文本感知超分辨率存在推理盲区，并用MLLM推理转移插件提升恢复效果。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Duopra:从全双工对话到全双工代理&lt;/strong&gt; (▲18 · 2611.25773) — 提出 Duopra 模型,将任务执行能力与全双工对话控制统一训练,显著提升语音交互代理的工具调用成功率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;迷失在走廊:跨多次重访的持久空间记忆基准测试&lt;/strong&gt; (▲10 · 2611.21485) — 提出 ReSpaceBench 基准,系统评估具身智能体在重复访问场景中维持空间记忆的能力,现有模型与人类差距显著。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
