@@ -3,17 +3,17 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-14T06:01:23Z</updated>
+  <updated>2026-12-15T01:06:44Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
   <entry>
-    <title>HF Papers · 2026-12-14 (15 篇)</title>
+    <title>HF Papers · 2026-12-14 (46 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-14" />
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-14</id>
-    <updated>2026-12-14T06:01:22Z</updated>
-    <content type="html">&lt;p&gt;本期共收录 15 篇论文（周一首批），具身机器人与实时多模态交互成为绝对主角：具身方向密集涌现系统级突破，包括以最小完备接口将真机延迟压至 0.89s 的 Lento 1.0（38 赞）、解决非受控伙伴长暂停失效的 Fermata（22 赞）、把动作条件视频世界模型做成可审计机器人数据平台的 Echo-RoboWorld（19 赞）、以及将技能与环境 MCP 解耦实现跨机免重训迁移的 OpenSauce（12 赞）；交互与后训练侧，双工主动视频框架 StreamJIT（20 赞）将及时响应率提至 38.96%，WaveRL（9 赞）以波形为桥用 GRPO 跨词表蒸馏富有表现力的语音，另有 Qwen-Image-2.1、AnyTool-Agent 与 VistaSpec 同步落地。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Lento 1.0：基于最小完备接口解锁实时通用机器人操作智能体&lt;/strong&gt; (▲38 · 2612.18627) — 提出最小完备接口与Lento 1.0，6.6k纯仿真SFT达0.89s实机延迟，快超10倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;非受控协作伙伴时序偏移下的机器人策略基准评测与改进&lt;/strong&gt; (▲22 · 2612.17541) — 揭示动作分块泄漏致协作等待失效，Fermata使π0.5长暂停成功率由10%升至27%-34%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StreamJIT：面向及时主动视频交互的双工推理框架&lt;/strong&gt; (▲20 · 2612.15490) — StreamJIT双工解耦答案预备与播报，主动视频RFR由15.58%升至38.96%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SuperArt：基于一致超二次曲面的铰接物体分解框架&lt;/strong&gt; (▲19 · 2612.10413) — 提出前馈框架SuperArt，交替状态内外注意力联合恢复多状态点云的共享超二次曲面与关节运动。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;将动作条件视频世界模型构建为通用机器人数据平台&lt;/strong&gt; (▲19 · 2612.18985) — Echo-RoboWorld用世界模型产审计数据，ERWBench 75.32，微调Elo+52。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;从我的机器人到你的机器人：将本地经验转化为可迁移机器人技能&lt;/strong&gt; (▲12 · 2612.17072) — OpenSauce解耦技能与环境MCP，免重训跨机迁移，实到实成功率94.4%且降本超百倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WaveRL：面向大音频语言模型富有表现力语音蒸馏的强化学习框架&lt;/strong&gt; (▲9 · 2612.18324) — WaveRL以波形为桥用GRPO跨词表蒸馏TTS表现力，两模型VStyle相对提8.4%与9.1%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vibrics：面向视频生成流水线的评测、诊断与迭代优化框架&lt;/strong&gt; (▲6 · 2612.12662) — Vibrics以冻结细则与裁判Agent诊断视频流水线，排序准度74.7%，优化首胜率54.4%。&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-15T01:06:44Z</updated>
+    <content type="html">&lt;p&gt;本期终盘共收录 46 篇论文，具身智能体（10 篇）、垂直领域专家模型与多智能体/自改进评测成为三大核心主线：医疗与芯片等垂直方向出现重磅开源模型，包括 560B/25B 激活的医疗推理 MoE LingSante-3.1-flash（114 赞）与 27B 半导体设计代码模型 SiliconCoder（15 赞）；具身方向持续高密产出，涵盖免重训跨机迁移技能的 OpenSauce（65 赞，实到实成功率 94.4%）、以最小完备接口将实机延迟压至 0.89s 的 Lento 1.0（51 赞）、化解伙伴长暂停失效的 Fermata（41 赞）以及动作条件视频世界模型数据平台 Echo-RoboWorld（37 赞）；交互、世界模型与自改进侧，双工主动视频推理 StreamJIT（23 赞）、联合训练智能体与世界模型的 CoWISE（20 赞）、静态 KV 复用提速 6.70 倍的 Qwen-Image-2.1（17 赞）及面向自主科研与 RSI 的无泄露评测框架 RSI-Compass（16 赞）同台发布。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;LingSante-3.1-flash：面向临床决策与智能体交互的开源医疗混合专家模型&lt;/strong&gt; (▲114 · 2612.16318) — 开源560B/25B激活医疗MoE，以三阶段训练与E-MOPD多教师蒸馏强化临床推理与交互。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;从我的机器人到你的机器人：将本地经验转化为可迁移机器人技能&lt;/strong&gt; (▲65 · 2612.17072) — OpenSauce解耦技能与环境MCP，免重训跨机迁移，实到实成功率94.4%且降本超百倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lento 1.0：基于最小完备接口解锁实时通用机器人操作智能体&lt;/strong&gt; (▲51 · 2612.18627) — 提出最小完备接口与Lento 1.0，6.6k纯仿真SFT达0.89s实机延迟，快超10倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;非受控协作伙伴时序偏移下的机器人策略基准评测与改进&lt;/strong&gt; (▲41 · 2612.17541) — 揭示动作分块泄漏致协作等待失效，Fermata使π0.5长暂停成功率由10%升至27%-34%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;将动作条件视频世界模型构建为通用机器人数据平台&lt;/strong&gt; (▲37 · 2612.18985) — Echo-RoboWorld用世界模型产审计数据，ERWBench 75.32，微调Elo+52。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SuperArt：基于一致超二次曲面的铰接物体分解框架&lt;/strong&gt; (▲28 · 2612.10413) — 提出前馈框架SuperArt，交替状态内外注意力联合恢复多状态点云的共享超二次曲面与关节运动。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StreamJIT：面向及时主动视频交互的双工推理框架&lt;/strong&gt; (▲23 · 2612.15490) — StreamJIT双工解耦答案预备与播报，主动视频RFR由15.58%升至38.96%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CoWISE：联合训练大语言模型智能体与世界模型以表达和利用世界信息&lt;/strong&gt; (▲20 · 2612.18226) — CoWISE以任务结果联合训练共享骨干智能体与世界模型，7B/9B在四项基准胜出。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>HF Papers · 2026-12-11 (50 篇)</title>
