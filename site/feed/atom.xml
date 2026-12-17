@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-16T01:07:29Z</updated>
+  <updated>2026-12-17T01:07:22Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-16 (38 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-16" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-16</id>
+    <updated>2026-12-17T01:07:21Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 38 篇论文，隐空间几何表征、交互式世界模型、开源自演化后训练与视触觉具身操作构成四大亮点：多模态与表征学习侧，360°-JEPA（223 赞）沿对齐物理射线预测动量教师特征，仅用 1.5 GPU 时令 DINOv3 深度涨超 10 点；AV-DuplexBench（41 赞）以 845 条片段评测全双工音视频交互动力学并暴露说话态视觉短板，TileStream（10 赞）按编码成本压缩视觉 token 2.5–3.5 倍；世界模型与科学发现侧，即时世界 JiT-World（64 赞）以代码智能体维护 3D 框驱动流式持久交互视频，InnovatorVL-v2（36 赞）融合自改进筛数与视觉信用 RL 将 9B 模型科学均分拉升 17.70，AI Science Navigator（22 赞）跨 24 学科分析 2.4 万科研问题定位高潜空白；自演化、架构与具身侧，开源黑盒动态观测自演化框架 Sage Evolve（35 赞）助 35B-A3B 模型在 RULER 128K 达 97.8，Delta-Softmax 注意力（11 赞）实现按需键擦除与 262K 状态 12.0 倍压缩，视触觉世界动作模型（28 赞，真机最高 79.75）、Edge-Expert VLA（17 赞）与 Anneal（12 赞）密集推进具身落地。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;360°-JEPA：仅靠隐空间预测掌握全景几何&lt;/strong&gt; (▲223 · 2612.22573) — 沿对齐物理射线预测动量教师特征，1.5 GPU时令DINOv3深度涨超10点&lt;/li&gt;&lt;li&gt;&lt;strong&gt;即时世界（JiT-World）：随探索动态生长的智能体世界模型&lt;/strong&gt; (▲64 · 2612.22951) — 代码智能体维护3D框与NPC逻辑，经2D投影框驱动流式视频生成持久交互世界&lt;/li&gt;&lt;li&gt;&lt;strong&gt;AV-DuplexBench：全双工音视频对话交互动力学基准&lt;/strong&gt; (▲41 · 2612.11004) — 845条音视频片段配2x2x2正交分类评测全双工交互，揭示说话态视觉感知短板&lt;/li&gt;&lt;li&gt;&lt;strong&gt;InnovatorVL-v2：面向科学发现与工业应用的多模态大语言模型&lt;/strong&gt; (▲36 · 2612.21257) — 9B科学多模态模型融合自改进筛数与视觉信用RL，22榜领先且科学均分涨17.70&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage Evolve：基于黑盒动态观测的开源自演化后训练框架&lt;/strong&gt; (▲35 · 2612.24800) — 双闭环黑盒动态观测驱动自演化后训练，35B-A3B模型RULER 128K达97.8&lt;/li&gt;&lt;li&gt;&lt;strong&gt;触觉入环：面向富接触操作的分层视触觉世界动作模型&lt;/strong&gt; (▲28 · 2612.13532) — 三尺度视触觉世界动作模型配3.2万轨迹库，真机73.75超基线23分预训练达79.75&lt;/li&gt;&lt;li&gt;&lt;strong&gt;发掘人工智能的科学研究机遇：AI Science Navigator&lt;/strong&gt; (▲22 · 2612.23625) — 跨24学科分析2.4万科研问题，定位AI就绪但进展有限的空白并提升方案评分&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Edge-Expert VLA：面向视觉-语言-动作模型的高效多视角融合&lt;/strong&gt; (▲17 · 2612.15996) — 轻量化边缘视觉专家单token直连动作头，五摄推理FLOPs增幅由214.5%降至25.0%&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-15 (48 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-15" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-26</id>
     <updated>2026-11-27T06:19:17Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于具身与机器人（12 篇）、数据 · 评测 · 综述（12 篇）、视觉与生成（11 篇）。高关注度工作包括：Real2SimLab：一个面向真实到仿真迁移的统一平台；Sage-Med: 医学多模态智能的规模化。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Real2SimLab：一个面向真实到仿真迁移的统一平台&lt;/strong&gt; (▲108 · 2611.34849) — 提出统一平台 Real2SimLab，解决 real-to-simulation 迁移评测碎片化问题，提供标准化评测、训练数据生成与奖励标注流水线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Med: 医学多模态智能的规模化&lt;/strong&gt; (▲89 · 2611.34575) — 提出总参数 35B、激活参数 3B 的 Sage-Med-Preview，通过阶段化数据筛选与渐进训练，在 31 个公开多模态基准的平均分上超过所比较的开源医学和通用科学模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mixture-of-Loops Transformer&lt;/strong&gt; (▲68 · 2611.34923) — 提出 MoLT,通过 KV 记忆跨深度和循环选择性复用,兼顾 Looped Transformer 的表达力与效率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DyLoMo-DiT:动态循环混合专家扩散 Transformer&lt;/strong&gt; (▲57 · 2611.30844) — 通过中间层循环共享参数替代新增参数,配合稀疏专家分配参数容量,实现参数与计算预算的高效利用。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VibeVideoAgent:为代码驱动的视频生成闭合感知回路&lt;/strong&gt; (▲55 · 2611.34237) — 提出一个无需训练的框架,让编写渲染程序的编码 agent 能在生成过程中通过多模态感知持续检查草稿,从而提升音视频整体质量。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;无视频条件下改进与扩展视频编辑能力&lt;/strong&gt; (▲44 · 2611.34941) — 提出Image-to-Video Transfer方法,仅用单张图像后训练视频编辑器,将图像编辑能力迁移到视频编辑,无需配对视频。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PyRUA-Dex：用编码智能体学习程序化策略实现双手灵巧操作&lt;/strong&gt; (▲44 · 2611.33144) — 提出用编码智能体并行探索并蒸馏生成程序化策略，无需演示数据即可完成双手灵巧操作任务。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DocSEAM：面向多页文档理解的双向跨页编码&lt;/strong&gt; (▲27 · 2611.34420) — 通过轻量级跨页编码模块插入视觉编码器与语言模型之间，为多页文档VLM融入局部跨页上下文，在多个多页文档VQA基准上取得领先结果。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-25 (59 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-25" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-25</id>
-    <updated>2026-11-26T03:34:50Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于多模态理解（15 篇）、数据 · 评测 · 综述（15 篇）、大语言模型（8 篇）。高关注度工作包括：Antom 3-in-1 Transformer：一个支付基础模型；不要沉睡，保持注视：面向计算机使用代理的主动感知。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Antom 3-in-1 Transformer：一个支付基础模型&lt;/strong&gt; (▲103 · 2611.25403) — 提出融合序列、表格和图表示的约7B参数支付基础模型，在支付风险检测中展现出跨业务迁移和少标签优势。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;不要沉睡，保持注视：面向计算机使用代理的主动感知&lt;/strong&gt; (▲97 · 2611.28947) — 提出 NightWatch 框架，用轻量 System-1 模型持续监控界面变化，让 VLM 代理在动态环境中基于当前状态做决策，缩小感知-行动时间差。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;惰性智能体会违背自身信念作答:基于可验证信念的强化学习教会它们按信念行动&lt;/strong&gt; (▲96 · 2611.32884) — 提出 RLVB,利用模拟器可计算的后验分布作为证据充分性信号来奖励智能体适时继续探索或做出回答,从而减少过早承诺。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Loom Attention:让Transformer电路能逐token动态重连&lt;/strong&gt; (▲86 · 2611.30634) — 提出 loom attention,在每token动态重连注意力电路,用低开销矩阵记忆做第二残差流,以2%额外FLOPs匹配3x计算量基线。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ACAP：异步编码智能体用于高效机器人控制&lt;/strong&gt; (▲62 · 2611.31205) — 将单个机器人组织为多个编码智能体团队,异步推理与执行独立部件,由超智能体协调依赖,降低整体时间成本。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;面向计算机使用智能体的自进化评测环境&lt;/strong&gt; (▲47 · 2611.30962) — 提出 CUA-SEE,一个让评测任务和可执行验证器随智能体 rollout 证据共同进化的闭环评测环境。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;S-Mind:为空间智能内化多视图几何&lt;/strong&gt; (▲41 · 2611.28649) — 通过紧凑空间 token 让 MLLM 在训练中内化多视图融合与视角变换能力,显著提升空间推理并保持推理高效。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PartAgent:基于专家集成与闭环细化的智能体式三维部件分割&lt;/strong&gt; (▲33 · 2611.32554) — 提出无需训练的三维部件分割智能体框架,融合3D与2D专家并闭环细化,在四个数据集上取得最优结果。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
