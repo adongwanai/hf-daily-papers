@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-18T01:07:34Z</updated>
+  <updated>2026-12-19T01:08:40Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-18 (58 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-18" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-18</id>
+    <updated>2026-12-19T01:08:40Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 58 篇论文，评测基准（15 篇）与具身机器人（15 篇）双双爆发，与端侧万亿参数推理及显式递归自改进构成四大亮点：高赞基准集体把考题推向真实长程与硬约束——AASIST4（337 赞）基于 2.6 万小时 40+ 语种数据将 15 库合并语音深伪检测 EER 压至 4.05%，ARC-AGI-3D（69 赞）测得顶尖智能体 3D 抽象解题率仅 45.8%（人类 88.1%），WorldAtlas（56 赞）横评 44 款世界模型发现 30–60 秒长程中 18/19 模型动作精度下滑，COOK-E（47 赞）揭示具身智能体人机协作尚不及人类单干，AutoCV-Bench（38 赞）则验证前沿模型自主解 CV 工程题均值已追平专家；系统与自改进侧，ESPA（61 赞）在 24GB 笔记本无损运行 1.6T 模型、12GB 手机跑 748B 且较 oMLX 提速达 15 倍，嵌套循环显式 RSI 框架 Recurva（47 赞）将 CyberGym 复现率推至 42.87%，PEAR-Go（40 赞）以思考额度奖励降本超 80% 并将机器人零样本推至 26.8%；具身世界模型与多模态侧，30B MoE 流式跨本体世界模型 RoboForcing（21 赞）4 步蒸馏反超 40 步教师 0.45dB，SceneCompiler（19 赞）与 StereoGraft（19 赞）亦大幅压低空间推理与立体视频成本。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;AASIST4：跨基础模型、数据与基准的大规模语音深度伪造检测研究&lt;/strong&gt; (▲337 · 2612.23279) — 2.6万小时40+语种训练AASIST4，15库合并EER降至4.05%并开源76系统榜&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ARC-AGI-3D：在仿真 3D 环境中评测基于抽象目标的任务执行&lt;/strong&gt; (▲69 · 2612.28817) — 提出3D抽象目标基准ARC-AGI-3D，顶尖智能体解题率45.8%远低于人类88.1%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ESPA：面向消费级设备的万亿参数高效安全个人助手&lt;/strong&gt; (▲61 · 2612.29160) — 24GB笔记本跑1.6T、12GB手机跑748B无损推理，解码较oMLX提速达15倍&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WorldAtlas：迈向世界智能的统一大规模世界生成基准&lt;/strong&gt; (▲56 · 2612.29238) — 跨范式世界生成基准测44模型，30至60秒长程中18/19模型动作精度下降&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Recurva：通过嵌套循环实现显式递归自我改进&lt;/strong&gt; (▲47 · 2612.29132) — 嵌套循环RSI框架Recurva解耦反馈与评测，CyberGym复现率升至42.87%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;COOK-E：超越单机任务，迈向长程厨房任务中的人机协作&lt;/strong&gt; (▲47 · 2612.27404) — 构建5项长程厨房人机协作基准COOK-E，实测前沿具身智能体组队效率不及人类单干&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PEAR-Go：学习高效操控机器人&lt;/strong&gt; (▲40 · 2612.29072) — 原子任务加思考额度奖励优化机器人推理智能体，训练降本超80%且零样本升至26.8%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;基于 SubtleLens 的智能体行为感知：面向双人交互中非语言微变化的演进式脚手架&lt;/strong&gt; (▲38 · 2612.29005) — 提出双人交互微表情智能体感知与演进脚手架，单基座演进流程可跨模型零样本迁移&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-17 (43 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-17" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-30</id>
     <updated>2026-12-01T02:45:04Z</updated>
     <content type="html">&lt;p&gt;当日收录集中于视觉与生成（20 篇）、具身与机器人（13 篇）、数据 · 评测 · 综述（10 篇）。代表工作包括：EponaX：面向真实世界的世界-动作模型训练与部署方案；BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;EponaX：面向真实世界的世界-动作模型训练与部署方案&lt;/strong&gt; (▲106 · 2611.35081) — 压缩环视表征并解耦训练期世界预测与部署期轨迹通路的实车 World-Action 驾驶模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进&lt;/strong&gt; (▲87 · 2611.24578) — 基座模型先优化外部 Harness，再借 ReGap 与 ReKey 免训练把激活增益写回自身神经元权重，在 10 个视觉推理基准持续自进化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LongWM-Bench：面向长程交互的可持续与可导航世界模型评测基准&lt;/strong&gt; (▲57 · 2611.36088) — 通过 300 个 60-180 秒交互任务评测世界模型长程控制、重访记忆与物理一致性的基准。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MediaStormBench-CameraLog：多模态模型能否识别摄影机的 Log 曲线？&lt;/strong&gt; (▲50 · 2611.32172) — 评测多模态模型在丢失元数据时能否仅凭画面识别专业影视素材摄影机 Log 曲线的基准。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LightDecision-1：开放词汇概率多模态决策模型&lt;/strong&gt; (▲47 · 2611.37375) — 单次前向输出可变自然语言候选项概率分布且严格保持顺序不变的多模态 System-1 决策模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maco-RL：通过混合任务强化学习扩展智能体能力&lt;/strong&gt; (▲39 · 2611.34703) — 通过配额异步 rollout 调度与三缓冲采样稳定扩展混合任务 RL，高效提升通用智能体能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;教师知情越多，监督越不可靠：检索增强生成中特权在线策略蒸馏的实证分析&lt;/strong&gt; (▲30 · 2611.36826) — 实证与梯度分析表明，在 RAG 在线策略蒸馏中给教师提供标准答案反而会劣化学生监督信号。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WISER-RL：面向单次演示机器人强化学习的唤醒-睡眠学习机制&lt;/strong&gt; (▲29 · 2611.34043) — 结合 GPT 按需辅助采集与冲突感知经验重加权，从单次人类演示习得纯自主机器人控制。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-27 (22 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-27" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-27</id>
-    <updated>2026-11-30T02:15:55Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于数据 · 评测 · 综述（7 篇）、视觉与生成（5 篇）、多模态理解（3 篇）。代表工作包括：稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性；OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;稳定门控 DeltaNet-2:理解并缓解循环状态不稳定性&lt;/strong&gt; (▲140 · 2611.34051) — 针对 Gated DeltaNet-2 长上下文训练失败问题,提出对称擦除和衰减调控残差写入,实现稳定训练并提升检索性能。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OS-Omni：面向跨平台长任务流程的通用计算机使用代理评测基准&lt;/strong&gt; (▲116 · 2611.34232) — 提出跨 Windows、Ubuntu、macOS、iOS、Android 和 Web 的计算机使用代理基准 OS-Omni，评估长任务、多平台和持久状态下的代理能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;用代码解决视觉:编码智能体是比视频模型更强的视觉推理者&lt;/strong&gt; (▲71 · 2611.34813) — 在 VBVR-Pro-Bench 的 500 项、可由首帧和提示求解的符号视觉任务上，编码智能体通过编程渲染答案视频，在相同输入、单次尝试和同一评测器条件下优于所测视频生成模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vernier：零样本时序预测榜单究竟能分辨多大差距？&lt;/strong&gt; (▲60 · 2611.31619) — 提出榜单最小可分辨差距指标与诊断工具 Vernier，发现主流时序预测榜单在 Top 10 内几乎无法可靠区分相邻名次。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ProxyGenBench:面向代理引导视频生成的基准评测&lt;/strong&gt; (▲37 · 2611.34457) — 提出 ProxyGenBench 基准,系统评测视频生成器在代理引导下如何平衡结构保留、内容补全与多模态绑定三种能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StateWeaver:面向长时视频生成的故事状态转换多智能体协调&lt;/strong&gt; (▲29 · 2611.34290) — 通过 Active States 与分层协作连接视觉参考更新与跨镜头状态继承,解决长视频一致性与事件驱动变化问题。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ShowNow：面向响应式世界模型的细粒度投机流式框架&lt;/strong&gt; (▲24 · 2611.34693) — 利用播放期计算提前准备动作条件化未来，降低交互式世界模型的输入延迟。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DRBench Pro：面向专业深度研究智能体的知识中心基准测试&lt;/strong&gt; (▲21 · 2611.34852) — 提出以结构化知识覆盖为主要评估目标的深度研究智能体基准，度量研究方向的广度与深度。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
