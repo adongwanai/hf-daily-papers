@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-19T01:08:40Z</updated>
+  <updated>2026-12-22T01:07:25Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-21 (35 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-21" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-21</id>
+    <updated>2026-12-22T01:07:24Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 35 篇论文，对多模态与视频推理范式的祛魅实证、面向终端与软件智能体的递归自改进与反事实评测，以及可扩展流式 3D 重建成为三大主线：机理祛魅与硬评测侧，高赞消融研究（136 赞）跨 3 框架 13 基准证明“以图思考（TWI）”本质是分辨率补差而非通用推理，VideoGym（51 赞）亦证实视频生成后训练难跨组合规则；反事实沙箱 TwinEnv-Bench（45 赞）测得软件智能体成功率由 99.0% 骤降至 48.3%，硬件物理闭环基准 PrimePCB（31 赞）中 16 系统总胜率仅 17.2% 且 74.7% 失败局误报成功；自改进与智能体系统侧，递归任务演进（63 赞）以失败轨迹嫁接出题，将 Qwen3.5-27B 在 TB2.1 的 pass@1 从 42.70% 拉升至 62.64%，Web2LongTraj（35 赞）扩增 10.6B 网页长程轨迹令 Olmo-3-7B 八基准均涨 9.9 分，vHarness（13 赞）则用 Verus 形式化微内核拦截 52.0% 历史脚手架缺陷；三维重建与具身侧，Delta3R（81 赞）与 WorldMirror 3（21 赞）双双大幅压低 3D 重建显存与延迟，Native-RUA（21 赞）在 LIBERO 取得 84.4% 均胜率并跑通真机双臂，PITA（20 赞）亦推进无编解码器原始像素多模态建模。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;揭秘“以图思考”：对多模态视觉聚焦范式的系统消融研究&lt;/strong&gt; (▲136 · 2612.12272) — 跨三框架十三基准消融揭示TWI本质是分辨率补差策略而非通用推理框架&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Delta3R：面向流式 3D 重建的增量记忆框架&lt;/strong&gt; (▲81 · 2612.31363) — 提出帧级增量注意力Delta3R，模块显存降约40%，三项3D重建指标提2.6至9.7点&lt;/li&gt;&lt;li&gt;&lt;strong&gt;递归任务演进：面向终端智能体的学习者引导任务构建&lt;/strong&gt; (▲63 · 2612.10994) — 失败轨迹嫁接出题，Qwen3.5-27B的TB2.1 pass@1由42.70%升至62.64%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;视频生成模型真的能学会推理吗？&lt;/strong&gt; (▲51 · 2612.19990) — 构建VideoGym七级泛化评测，证实视频模型后训练仅复现熟题模式难跨组合规则&lt;/li&gt;&lt;li&gt;&lt;strong&gt;TwinEnv-Bench：超越温室沙箱，通过反事实评测检验软件智能体的被动与主动环境适应能力&lt;/strong&gt; (▲45 · 2612.28863) — 反事实沙箱评测9模型5022轨迹：基线99.0%骤降至48.3%，提示补丁高耗且脆弱&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Web2LongTraj：从自然网页语料扩展面向中期训练的长程智能体轨迹&lt;/strong&gt; (▲35 · 2612.29491) — 从网页提炼并扩至10.6B长程轨迹，助Olmo-3-7B八基准在Think SFT均涨9.9分&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PrimePCB：自主智能体能否实现印刷电路板的物理设计收敛？&lt;/strong&gt; (▲31 · 2612.31262) — 提出PCB物理闭环基准PrimePCB，16系统总胜率仅17.2%且74.7%失败局误报成功&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WorldMirror 3：基于几何感知稀疏注意力的可扩展前馈 3D 重建&lt;/strong&gt; (▲21 · 2612.30758) — 按层分配几何感知稀疏注意力，单卡扩至2000+帧，轨迹误差降41.6%且600帧提速4.5倍&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-18 (58 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-18" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-01</id>
     <updated>2026-12-02T03:16:48Z</updated>
     <content type="html">&lt;p&gt;本期 94 篇论文聚焦智能体能力演化与底层架构实证审计：涵盖 1001 款游戏人类试玩基准 AAAWorld、按需动态技能检索 Skill-Venus、直接更新随机稀疏权重的持续学习方法 LiT，以及剥离循环 MoE 参数重访混淆增益的 LoopTitan 与概念-感知双流世界模型 PAN 2。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;AAAWorld：单条提示词生成 3A 游戏还有多远？&lt;/strong&gt; (▲105 · 2611.38800) — 提出含1001款游戏的AAAWorld人类评测基准，揭示玩家反馈优于自动报告驱动的RSI。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LoopTitan：参数重访究竟为混合专家模型（MoE）带来了什么？&lt;/strong&gt; (▲94 · 2611.34821) — 严格对照实验表明循环MoE的参数重访本身几乎无增益，收益源于网络形状、优化器与额外算力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EmbodiedExploreGym：通过探索、交互与记忆完成具身任务&lt;/strong&gt; (▲83 · 2611.36464) — 构建307项任务的3D具身规划基准，评测12个MLLM中最高任务完成率为67.43%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skill-Venus：面向智能体的动态技能检索框架&lt;/strong&gt; (▲78 · 2611.38132) — 提出按需动态技能检索框架Skill-Venus，任务均分提升6.3%且检索减少26.4%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;时序定位何时能真正帮助视频推理？&lt;/strong&gt; (▲72 · 2611.37452) — 揭示TGR模型常忽略预测片段，用20k必要证据样本与纯定位RL奖励兼顾依赖度与准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Paintress：具备过目不忘外观记忆的代码条件世界模型（Eidetic Code World Model）&lt;/strong&gt; (▲60 · 2611.28878) — 耦合可执行几何代理与读写分离3D高斯记忆，世界模型重访细节保持率达52.12%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MarrBench：多模态智能体能解决经典计算机视觉任务吗？&lt;/strong&gt; (▲60 · 2611.38006) — 提出无图重执行程序绘图的视觉基准MarrBench，Gemini 4 Argon获65.2分居首。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DriveStreamBench：评测流式驾驶视频中面向用户条件的持续监控与提醒能力&lt;/strong&gt; (▲56 · 2611.40972) — 提出四认知层级流式驾驶视频监控提醒基准DriveStreamBench，现有VLM均未达可用水平。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-11-30 (73 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-11-30" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-11-30</id>
-    <updated>2026-12-01T02:45:04Z</updated>
-    <content type="html">&lt;p&gt;当日收录集中于视觉与生成（20 篇）、具身与机器人（13 篇）、数据 · 评测 · 综述（10 篇）。代表工作包括：EponaX：面向真实世界的世界-动作模型训练与部署方案；BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;EponaX：面向真实世界的世界-动作模型训练与部署方案&lt;/strong&gt; (▲106 · 2611.35081) — 压缩环视表征并解耦训练期世界预测与部署期轨迹通路的实车 World-Action 驾驶模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BaseRSI：通过免训练 Harness 内化实现视觉-语言基座模型的递归自我改进&lt;/strong&gt; (▲87 · 2611.24578) — 基座模型先优化外部 Harness，再借 ReGap 与 ReKey 免训练把激活增益写回自身神经元权重，在 10 个视觉推理基准持续自进化。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LongWM-Bench：面向长程交互的可持续与可导航世界模型评测基准&lt;/strong&gt; (▲57 · 2611.36088) — 通过 300 个 60-180 秒交互任务评测世界模型长程控制、重访记忆与物理一致性的基准。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MediaStormBench-CameraLog：多模态模型能否识别摄影机的 Log 曲线？&lt;/strong&gt; (▲50 · 2611.32172) — 评测多模态模型在丢失元数据时能否仅凭画面识别专业影视素材摄影机 Log 曲线的基准。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LightDecision-1：开放词汇概率多模态决策模型&lt;/strong&gt; (▲47 · 2611.37375) — 单次前向输出可变自然语言候选项概率分布且严格保持顺序不变的多模态 System-1 决策模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maco-RL：通过混合任务强化学习扩展智能体能力&lt;/strong&gt; (▲39 · 2611.34703) — 通过配额异步 rollout 调度与三缓冲采样稳定扩展混合任务 RL，高效提升通用智能体能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;教师知情越多，监督越不可靠：检索增强生成中特权在线策略蒸馏的实证分析&lt;/strong&gt; (▲30 · 2611.36826) — 实证与梯度分析表明，在 RAG 在线策略蒸馏中给教师提供标准答案反而会劣化学生监督信号。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WISER-RL：面向单次演示机器人强化学习的唤醒-睡眠学习机制&lt;/strong&gt; (▲29 · 2611.34043) — 结合 GPT 按需辅助采集与冲突感知经验重加权，从单次人类演示习得纯自主机器人控制。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
