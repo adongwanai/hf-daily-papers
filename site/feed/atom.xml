@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-22T01:07:25Z</updated>
+  <updated>2026-12-23T01:10:49Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-22 (53 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-22" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-22</id>
+    <updated>2026-12-23T01:10:48Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 53 篇论文，呈现出“长程自治智能体与 RL 基建协同进化、全栈硬核基准系统性曝短板、实时具身世界-动作模型起跳”三条主线：智能体架构与后训练侧，高赞榜首 SMAT（176 赞，5 分）以全员平等自治与共享上下文在 ProgramBench 领先 32 智能体基线 8.9 分并降本 43%，INTELLECT-4（27 赞，5 分）以 284B MoE 联合异步 RL 与原生 RLM 执行框架在 14 项基准中 13 项胜出，《Clicking the Past》（5 分）揭示屏幕历史预填充串扰致电脑操控智能体误点旧位并借零训练解耦将 7 个主流模型准确率由 0–16% 拉升至 90–97%，Ichnia（45 赞）在 BrowseComp 达 88.1%，《RHE》与《CCF》则分别推进跨环境脚手架准则演化与闭式滤波修复 LoRA 漂移；硬评测与数据审计侧占 20 篇之多，CyberPlayground（166 赞）在 90 个开源库合成 501 个漏洞测得前沿模型最高召回仅 61.7%，Hidden Positives（75 赞）揭露代码检索基准漏标 58.9%–92.6% 正例，MiaodaBench（19 赞）、ProgramBench Pro（16 赞，最高 69.1 分）、SpaghettiCodeBench、LabAtlas（最强 57.8%）与 RealQ-Bench（均值 0.3109）全面检验从端到端应用、软件可维护性到量子与多学科物理实验的真实落地边界；具身智能与空间世界模型侧，SwiftWAM（33 赞，5 分）从零单步滚动去噪实现 0.85B 匹敌 12.4B 竞品且单卡 RTX 4090 达 15–30 Hz，AsyncRUA（40 赞）与 CoSiT（37 赞，真机动作段数降 62.0%、耗时降 39.7%）分别打通异步控制与 Real-to-Sim-to-Real 闭环，LLScenes（41 赞）、Hy-World 3、SyncStream（提速 24 倍）及《Spatial Intelligence》综述（29 赞）同步推进可编辑 3D/4D 世界构建。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;自管理智能体团队实现群体智能&lt;/strong&gt; (▲176 · 2612.34628) — SMAT令全员平等自治成员与上下文，ProgramBench胜32智能体8.9分降本43%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CyberPlayground：面向代码库级智能体漏洞发现的可控基准&lt;/strong&gt; (▲166 · 2612.18102) — CyberPlayground在90个开源库合成501个可验证漏洞，最强前沿模型召回率仅61.7%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;隐藏正例：为何代码检索基准会低估模型质量&lt;/strong&gt; (▲75 · 2612.33656) — 审计曝代码检索基准漏标58.9%-92.6%正例，1.93亿对MegaCode助0.5B超8B&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ichnia：从通用走向医学领域的深度研究智能体&lt;/strong&gt; (▲45 · 2612.34550) — 35B-A3B智能体Ichnia借可溯源状态在BrowseComp达88.1%，医学修订20.8分&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LLScenes：由智能体基于真实世界扫描构建的高保真 3D 场景数据集&lt;/strong&gt; (▲41 · 2612.34577) — LLScenes用编程智能体渲染对比重建1000室外与1000室内可编辑3D场景&lt;/li&gt;&lt;li&gt;&lt;strong&gt;动起来，机器人：面向原生视觉-语言机器人智能体的异步控制框架 AsyncRUA&lt;/strong&gt; (▲40 · 2612.35234) — AsyncRUA以推测预测、投机纠偏与动作融合将VLM机器人控制异步化，提升连续平滑性&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CoSiT：面向 Real-to-Sim-to-Real 机器人操作的构建、仿真与迁移框架&lt;/strong&gt; (▲37 · 2612.34071) — CoSiT借物理代理与视频扩散渲染闭环试错，真机动作段数降62.0%、耗时降39.7%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SwiftWAM：面向实时操作的从零训练滚动多视野潜空间世界-动作模型&lt;/strong&gt; (▲33 · 2612.29342) — SwiftWAM从零单步滚动去噪，0.85B匹敌12.4B竞品，单卡4090达15-30Hz&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-21 (35 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-21" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-02</id>
     <updated>2026-12-03T00:47:08Z</updated>
     <content type="html">&lt;p&gt;本期全量 87 篇论文高度聚焦 Agent Harness 极简化与数据/验证闭环自进化（RSI）：代表工作包括以‘Shell+自主记忆+计量表’在 11 项评测全胜官方框架且降本 49% 的 Freehand、围绕可追溯目标闭环演化可执行训练环境的 EnvOpt、结合人类反馈演化开放任务裁判的 EvalOpt、生成式视频渲染器万字综述，以及零外部数据自进化 OPSE 与零真机演示机器人策略 RoMA。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Freehand：智能体 Harness 迎来“苦涩的教训”&lt;/strong&gt; (▲140 · 2612.02442) — 极简智能体框架仅提供 Shell、记忆与计量器，在前沿模型上均分高 5.1 且成本降 49%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;作为生成式渲染器的视频模型：基础、接口、系统与展望&lt;/strong&gt; (▲118 · 2612.02428) — 提出“生成式渲染器”视角与四级条件规范阶梯，综述超 340 篇工作并对比 72 个视频生成系统。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EnvOpt：面向智能体后训练的闭环环境优化框架&lt;/strong&gt; (▲86 · 2611.41901) — 围绕可追踪训练目标构建闭环可执行环境演化机制，支撑工具调用智能体的持续自改进。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EvalOpt：利用人类反馈演化开放式任务评测器&lt;/strong&gt; (▲63 · 2612.02431) — 结合分歧偏好挖掘与深度优先演化优化开放任务评测器，19 个领域准确率达 69.6%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Interaction：具备智能体任务委派能力的全模态交互模型&lt;/strong&gt; (▲56 · 2612.02084) — 结合实时全双工音视频前端与异步智能体委派，FD-Bench V1.5 综合分达 80.73。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VideoRSI：面向代码生视频的可验证自改进框架&lt;/strong&gt; (▲49 · 2611.38151) — 通过执行三维场景程序校验统一四维时空状态，驱动代码生视频导演模型的权重与工作流自改进。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Med-Harness：依托共演化组件生态扩展医疗智能体&lt;/strong&gt; (▲49 · 2612.02356) — 用超万个标准化医疗组件与共演化编排器组装智能体，ViroBench 宏 F1 达 85.8%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CohereWorld：强化交互式世界模型的空间与长程一致性&lt;/strong&gt; (▲34 · 2612.02452) — 利用跨动作分支与闭环重访两类奖励对交互式视频世界模型做强化后训练，提升空间与长程一致性。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-12-01 (94 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-01" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-01</id>
-    <updated>2026-12-02T03:16:48Z</updated>
-    <content type="html">&lt;p&gt;本期 94 篇论文聚焦智能体能力演化与底层架构实证审计：涵盖 1001 款游戏人类试玩基准 AAAWorld、按需动态技能检索 Skill-Venus、直接更新随机稀疏权重的持续学习方法 LiT，以及剥离循环 MoE 参数重访混淆增益的 LoopTitan 与概念-感知双流世界模型 PAN 2。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;AAAWorld：单条提示词生成 3A 游戏还有多远？&lt;/strong&gt; (▲105 · 2611.38800) — 提出含1001款游戏的AAAWorld人类评测基准，揭示玩家反馈优于自动报告驱动的RSI。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;LoopTitan：参数重访究竟为混合专家模型（MoE）带来了什么？&lt;/strong&gt; (▲94 · 2611.34821) — 严格对照实验表明循环MoE的参数重访本身几乎无增益，收益源于网络形状、优化器与额外算力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EmbodiedExploreGym：通过探索、交互与记忆完成具身任务&lt;/strong&gt; (▲83 · 2611.36464) — 构建307项任务的3D具身规划基准，评测12个MLLM中最高任务完成率为67.43%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skill-Venus：面向智能体的动态技能检索框架&lt;/strong&gt; (▲78 · 2611.38132) — 提出按需动态技能检索框架Skill-Venus，任务均分提升6.3%且检索减少26.4%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;时序定位何时能真正帮助视频推理？&lt;/strong&gt; (▲72 · 2611.37452) — 揭示TGR模型常忽略预测片段，用20k必要证据样本与纯定位RL奖励兼顾依赖度与准确率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Paintress：具备过目不忘外观记忆的代码条件世界模型（Eidetic Code World Model）&lt;/strong&gt; (▲60 · 2611.28878) — 耦合可执行几何代理与读写分离3D高斯记忆，世界模型重访细节保持率达52.12%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MarrBench：多模态智能体能解决经典计算机视觉任务吗？&lt;/strong&gt; (▲60 · 2611.38006) — 提出无图重执行程序绘图的视觉基准MarrBench，Gemini 4 Argon获65.2分居首。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DriveStreamBench：评测流式驾驶视频中面向用户条件的持续监控与提醒能力&lt;/strong&gt; (▲56 · 2611.40972) — 提出四认知层级流式驾驶视频监控提醒基准DriveStreamBench，现有VLM均未达可用水平。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
