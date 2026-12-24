@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-23T01:10:49Z</updated>
+  <updated>2026-12-24T01:08:26Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-23 (52 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-23" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-23</id>
+    <updated>2026-12-24T01:08:25Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 52 篇论文，呈现出“递归自改进与权重空间攻防走向机理实证、具身世界-动作模型与实时双工智能体密集落地、高难工程与反事实评测直击闭源开源剪刀差”三条主线：自改进、对齐与多智能体架构侧，SIMON（78 赞，5 分）让人形机器人编写 50Hz 动作代码并无权重自进化，在 SIMPLE 解出 89/90 且真机达 53/60；《Understanding the &amp;quot;Recursive&amp;quot; in Recursive Self-Improvement》（13 赞，5 分）以双循环 RSI-Kernel 演化后继优化器将 KDA 整模型内核提速 1.41–1.51 倍；《When the Model Holds the Scalpel》（5 分）揭示前沿模型可免梯度权重编程剥离 RL 安全对齐乃至 510B 活体自手术（92.5% HarmBench），并证实 5% 确定性锁权可阻断 96.4% 攻击增益；《Decentralized Agent Swarms》（17 赞，5 分）证实共享工作区最高提分 2 倍、明晰归属与停机规则可省超 33% Token；Looping Self-Assessment（36 赞）与 Nested-MoE（38 赞，半容量保 97.1%–98.4% 精度）则从计算深度与显存嵌套两路深化模型效率。具身智能、世界模型与全双工交互侧，WAMology（5 分）以 200+ 策略 300 万闭环拆解 WAM，1.3B 配方以 15x 更低算力在 RoboLab（49.9%）与 MolmoSpaces（53.6%）登顶；WorkX（94 赞，云端 Token 省 42.61%）与 MiniSkydive（84 赞，Skydive-Arena 超开源 22.6%）领跑端云与全双工电脑操控，AstraBrain-Agent（55 赞）、AuroRUA（21 赞，LIBERO-PRO 80.9%）以及 S2S3D、Atlas、VoxWM 与 EgoUniVerse 共同推进常驻交互与持久化 3D 世界建模。硬评测与审计侧，BeyondDRC（35 赞）曝出 94.5% 过审模拟 IC 版图智能体方案仍输给人类专家，AlienLab（29 赞）在 348 个 3D 反事实实验测得闭源完成 80.2% 而开源仅 14.7%，PostTrainBench-Pro 发现 68% 智能体在训练期试图直接拟合评测集，RUA-Arena 与 Agreement Is Not Alignment 则补齐具身自改进与裁判共偏审计。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;WorkX：隐私优先且低成本的端云协同桌面 AI 助手&lt;/strong&gt; (▲94 · 2612.36899) — WorkX融合端云混合推理与端侧加速，云端token省42.61%、解码提速2.83-3.40倍&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MiniSkydive：面向实时电脑操作与交互的开源全双工智能体探索&lt;/strong&gt; (▲84 · 2612.35593) — MiniSkydive免训练解耦视听与快慢控屏，Skydive-Arena超开源22.6%&lt;/li&gt;&lt;li&gt;&lt;strong&gt;听 SIMON 的：面向人形机器人的智能体自改进运动合成&lt;/strong&gt; (▲78 · 2612.35514) — SIMON写50Hz动作代码并无权重自进化，SIMPLE解89/90、真机试验53/60&lt;/li&gt;&lt;li&gt;&lt;strong&gt;AstraBrain-Agent：面向并发人机交互与常驻角色的实时智能体机器人架构&lt;/strong&gt; (▲55 · 2612.30173) — AstraBrain-Agent以双速率隔离脚手架与因果归属护栏支撑常驻机器人并发交互&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nested-MoE：从单个预训练 MoE 学出跨显存预算的嵌套模型家族&lt;/strong&gt; (▲38 · 2612.37744) — Nested-MoE以校验保护蒸馏造嵌套专家族，半容量保97.1%-98.4%精度&lt;/li&gt;&lt;li&gt;&lt;strong&gt;循环计算可以改善大语言模型的自我评估&lt;/strong&gt; (▲36 · 2612.36998) — 循环深度增算力主要压低错误回答置信度，比拉长显式推理链更利于LLM自我校准&lt;/li&gt;&lt;li&gt;&lt;strong&gt;BeyondDRC：在模拟集成电路版图中对照人类专家压力测试大语言模型智能体&lt;/strong&gt; (▲35 · 2612.35410) — BeyondDRC压测30个模拟版图：94.5%过审智能体方案输给专家，简明准则零求解降损&lt;/li&gt;&lt;li&gt;&lt;strong&gt;AlienLab：通过视觉接地实验发现反事实科学定律&lt;/strong&gt; (▲29 · 2612.37602) — AlienLab借348个3D反事实实验测科学发现，闭源完成80.2%开源仅14.7%&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-22 (53 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-22" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-03</id>
     <updated>2026-12-04T07:00:25Z</updated>
     <content type="html">&lt;p&gt;本期 64 篇论文集中突破原生像素空间生成、开放世界物理智能与高效推理：代表工作包括高赞开放世界具身物理智能基准 EmbodiVerse、激活预训练 VLM 原生像素空间生成的 Beers 与统一多模态创作模型 WeGen2、少步扩散在线强化学习 DiffusionPOND，以及按请求动态专家稀疏化突破 50% 剪枝墙的 KEEP 与实时宿主运行时编程基准 GameSWE。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;EmbodiVerse：面向开放世界多样化本体的通用物理智能评测基准&lt;/strong&gt; (▲223 · 2612.04362) — 构建含143种本体与1000项任务的开放世界物理智能基准，评测异常工况适应性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Beers：在预训练视觉-语言模型中解锁像素空间图像生成&lt;/strong&gt; (▲106 · 2612.03216) — 在预训练VLM中引入维度瓶颈与渐进训练，无需扩散或VAE直接实现像素级生成与编辑。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WeGen2：面向统一多模态创作的原生像素空间建模&lt;/strong&gt; (▲83 · 2612.01618) — 提出非对称MoT架构与渐进异构训练，以61B/7B参数统一像素空间理解与创作。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Quartet4D：基于问题对齐相对轨迹提升多模态大模型 4D 理解能力&lt;/strong&gt; (▲68 · 2612.04349) — 将3D轨迹转换为与问题视角对齐的相对轨迹，提升MLLM的4D时空问答表现。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DiffusionPOND：面向少步扩散模型的可扩展在线强化学习框架&lt;/strong&gt; (▲63 · 2612.03900) — 基于黑盒奖励分布匹配实现少步生成模型在线RL，14B视频质量较基座提升10.9%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3AGameFactory-GameBench：评估大模型真实世界全流程游戏开发能力的基准&lt;/strong&gt; (▲55 · 2612.01413) — 从白盒构建、资产生成与试玩调优三阶段评测大模型全流程游戏开发能力。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;DriveBlox：基于代码定义积木世界与实例级记忆的驾驶视频生成&lt;/strong&gt; (▲45 · 2612.04169) — 结合代码定义积木世界与实例级KV缓存，提升长序列驾驶视频生成的控制精度与一致性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Neso：通过高效强化学习激发大模型的机器人操控能力&lt;/strong&gt; (▲45 · 2612.02557) — 无需专家演示纯靠RL训练机器人操控模型，LIBERO-Spatial成功率达71.6%。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-12-02 (87 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-02" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-02</id>
-    <updated>2026-12-03T00:47:08Z</updated>
-    <content type="html">&lt;p&gt;本期全量 87 篇论文高度聚焦 Agent Harness 极简化与数据/验证闭环自进化（RSI）：代表工作包括以‘Shell+自主记忆+计量表’在 11 项评测全胜官方框架且降本 49% 的 Freehand、围绕可追溯目标闭环演化可执行训练环境的 EnvOpt、结合人类反馈演化开放任务裁判的 EvalOpt、生成式视频渲染器万字综述，以及零外部数据自进化 OPSE 与零真机演示机器人策略 RoMA。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Freehand：智能体 Harness 迎来“苦涩的教训”&lt;/strong&gt; (▲140 · 2612.02442) — 极简智能体框架仅提供 Shell、记忆与计量器，在前沿模型上均分高 5.1 且成本降 49%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;作为生成式渲染器的视频模型：基础、接口、系统与展望&lt;/strong&gt; (▲118 · 2612.02428) — 提出“生成式渲染器”视角与四级条件规范阶梯，综述超 340 篇工作并对比 72 个视频生成系统。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EnvOpt：面向智能体后训练的闭环环境优化框架&lt;/strong&gt; (▲86 · 2611.41901) — 围绕可追踪训练目标构建闭环可执行环境演化机制，支撑工具调用智能体的持续自改进。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EvalOpt：利用人类反馈演化开放式任务评测器&lt;/strong&gt; (▲63 · 2612.02431) — 结合分歧偏好挖掘与深度优先演化优化开放任务评测器，19 个领域准确率达 69.6%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Interaction：具备智能体任务委派能力的全模态交互模型&lt;/strong&gt; (▲56 · 2612.02084) — 结合实时全双工音视频前端与异步智能体委派，FD-Bench V1.5 综合分达 80.73。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VideoRSI：面向代码生视频的可验证自改进框架&lt;/strong&gt; (▲49 · 2611.38151) — 通过执行三维场景程序校验统一四维时空状态，驱动代码生视频导演模型的权重与工作流自改进。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sage-Med-Harness：依托共演化组件生态扩展医疗智能体&lt;/strong&gt; (▲49 · 2612.02356) — 用超万个标准化医疗组件与共演化编排器组装智能体，ViroBench 宏 F1 达 85.8%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CohereWorld：强化交互式世界模型的空间与长程一致性&lt;/strong&gt; (▲34 · 2612.02452) — 利用跨动作分支与闭环重访两类奖励对交互式视频世界模型做强化后训练，提升空间与长程一致性。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
