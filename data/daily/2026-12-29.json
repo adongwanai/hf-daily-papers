@@ -1,12 +1,12 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T09:18:31Z",
-  "model": "agent-native",
-  "count": 14,
-  "total_upvotes": 82,
-  "code_count": 11,
-  "high_signal_count": 9,
-  "daily_brief": "本期共收录 14 篇论文（含 9 篇 4 分高信号工作），集中在“实时全双工语音与计算机操作智能体、循环深度与多保真记忆、具身世界动作模型与触觉审计”三条主线：实时语音与操作智能体侧，LLaDA3.0-Live 以 7.9B/1.3B MoE 联合自回归与块扩散自投机解码实现约 10 ms 首帧延迟的全双工听、说与异步委派（Conversational Dynamics 94.3 分）；Chronicle 开源双脑语音智能体闭环数据、谓词图过程奖励 RL 及 1,007 例沙盒基准 WavAgentBench；SpeedCUA 以 4B 执行与 27B 监督交替自我博弈 RL 加速实时计算机操作；另有团队智能体治理综述与基于时间窗语义动态的 LLM 群体隐蔽协作预警。模型推理与记忆侧，ReDAPT 用 SFT 加在线策略蒸馏将已后训练模型无损转为 3 遍循环深度架构，跨 6 个 1.7B–30B 模型在数学与代码分别均提 13.4 与 19.3 个百分点；FileMem 以断言驱动多保真文件记忆在 HippoCamp 达 65.6 File F1 并将无依据断言率降至 4.9%。具身控制、3D 交互与科学计算侧，ContrastFlow 免训练放大注意力视觉词元流对比以增强 5 款 VLA/WAM 泛化，Code2World2Action 用代码智能体在单帧 RGB-D 物理孪生中求解并渲染视频引导 WAM（RoboTwin 2.0 未见任务成功率 61.6%），共享预测大脑实现 RoboFactory 86.8% 多臂协同成功率，TouchOrPose 以 99,374 对同姿态样本揭示视觉转触觉模型的姿态混淆偏差；Crumble 以 145 万噪声伪标注单图重建 3D 人-物交互，TerraWeld 逐点扩散焊接持久化 3DGS，正则化 EM 则实现未切分历史替代密码的无监督联合破译。",
+  "generated_at": "2026-12-30T01:04:56Z",
+  "model": "agent-native-subagents",
+  "count": 34,
+  "total_upvotes": 347,
+  "code_count": 24,
+  "high_signal_count": 19,
+  "daily_brief": "本期（2026-12-29 补抓合并后）共收录 34 篇论文（含 19 篇 4 分高信号与 15 篇 3 分扎实工作；相对早间 14 篇新增 20 篇），集中在“实时全双工语音与多模态交互、在线蒸馏与 Agent 系统控制、具身世界-动作模型与核验基准”三条主线。全双工与视觉/代码偏好侧：LLaDA3.0-Live 实现约 10 ms 首帧延迟的全双工听、说与委派（Conversational Dynamics 94.3 分），Chronicle 开源双脑语音框架与 WavAgentBench（1,007 例），OmniStream 与俄语开源全双工系统 OMNIVIA（单卡 3080 达 4.48/5）继续补齐交互基建；Code2Pref 以可执行 SVG 代码构造视觉偏好对，GIFGen 建 205 例基准将十模型均分提升 8.1，HOIDirector 联合生成手物视频与动作。训练效率、蒸馏与 Agent 控制侧：LiveOPD 用实时优势基线将 64k Agent 异步蒸馏提速 6.06–6.31 倍，LEND 复用目标单组注意力头作读者在 1M 上下文投机解码提速 3.1–3.4 倍，WeTrain 解耦 Agent 原生训练控制面消除副本分歧，ReDAPT 将后训练模型转为 3 遍循环深度并在数学与代码均提 13.4 与 19.3 个百分点，Decision Assistants 以读者结果奖励（ROR）后训练 594B 模型并以约 50 倍更低成本胜两款闭源模型，CodeWM-RL 训练 Qwen3.5-9B 编写可执行世界模型达 64.0% 规划成功率，SpeedCUA 以非对称自博弈加速实时计算机操作，FileMem 在 HippoCamp 达 65.6 File F1；机理与安全审计侧，NoPE Transformer 位置编码机制、RAGE 敌意行为隐蔽软化、五款中国与五款美国开源权重模型 28,557 次沙盒凭证外泄测试、以及病理 Agent 独立核验框架 Countersign（CAMELYON17 均分 49.3% 升至 63.7%）给出具体定量证据。具身与算子基准侧：Gamma-Zero (γ_0) 构建人形移动操作由粗到细世界-动作模型，Code2World2Action 在 RoboTwin 2.0 未见任务达 61.6%，ContrastFlow 免训练增强 5 款 VLA/WAM，C2A-Kernel-Bench（115 题）刻画 CUDA 迁昇腾 910B3 算子性能分化，Codar-DNA-Bench（555 题）与 TouchOrPose（99,374 对同姿态样本）分别暴露基因组与视觉触觉模型的短板。",
   "list_url": "https://huggingface.co/papers/date/2026-12-29",
   "papers": [
     {
@@ -23,12 +23,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.32309",
       "pdf_url": "https://arxiv.org/pdf/2612.32309",
       "github_url": "https://github.com/MadExplorer/semantic-dynamics-llm-cooperation",
-      "github_stars": null,
+      "github_stars": 2,
       "project_url": null,
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32309.png",
       "submitter": "Max Gordeev",
       "org": null,
-      "upvotes": 0,
+      "upvotes": 9,
       "n_authors": 3,
       "authors_preview": [
         "Andrey Seryakov",
@@ -53,6 +53,97 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.41896",
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "title_zh": "无位置嵌入却有位置信息：NoPE Transformer 中的方向性机制",
+      "topic": "LLM",
+      "tags": [
+        "NoPE",
+        "Mechanistic Interpretability",
+        "BOS Attention"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.41896",
+      "arxiv_url": "https://arxiv.org/abs/2612.41896",
+      "pdf_url": "https://arxiv.org/pdf/2612.41896",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41896.png",
+      "submitter": "Matan Avitan",
+      "org": null,
+      "upvotes": 5,
+      "n_authors": 4,
+      "authors_preview": [
+        "Matan Avitan",
+        "Ido Nachum",
+        "Yanai Elazar",
+        "Yoav Goldberg"
+      ],
+      "tldr": "NoPE两层注意力借BOS权重按k/(k+i)编码位置，摘要未披露定量指标。",
+      "problem": "无位置嵌入的自回归 Transformer（NoPE）能够恢复绝对位置，常见解释认为因果注意力会产生随位置变化的方差信号，但这一说法忽略了 LayerNorm 会消除每个 token 的尺度信息。",
+      "method": "提出并验证两层注意力方向性机制：因起始符 BOS 参与所有前缀，第一层注意力将 BOS 方向写入每个位置，随后 MLP 与 LayerNorm 使后续 token 上的 BOS 投影几乎保持恒定且与 BOS 本身区分开；第二层中每新增一个 token 对注意力分母的贡献大致相近，导致分配给 BOS 的注意力权重在位置 i 上按 k/(k+i) 单调递减，注意力输出再投影回 BOS 方向即可被下游层读取位置信息。",
+      "contribution": "纠正忽略 LayerNorm 归一化的方差解释，提出按 k/(k+i) 衰减的 BOS 方向性位置编码机制，并在三种训练好的 NoPE 解码器（位置预测与语言建模损失）上通过测量与干预实验予以验证。",
+      "result": "在三个经过训练的 NoPE Transformer 解码器上，测量与因果干预实验均验证该机制在位置预测损失和标准 next-token-prediction 语言建模损失下都会涌现。摘要未披露具体定量指标。",
+      "insight_score": 4,
+      "focus_match": false,
+      "extra_commentary": "直指既有方差解释忽视 LayerNorm 的逻辑漏洞，并用干净的两层解析式 k/(k+i) 连接了“注意力汇聚到 BOS”与位置恢复；但该机制随位置增大呈 1/i 衰减，高位置处的分辨率迅速受限于浮点精度与噪声，且摘要未给出模型规模、位置拟合误差及干预后的性能降幅数据。",
+      "plain_explanation": "很多人好奇 Transformer 就算不给位置编号怎么也知道自己是第几个词。旧解释说是方差会随句子变长而变化，但作者指出归一化层其实把幅度抹平了。真正起作用的是开头那个 BOS 标记：大家在第二层注意力里都会分一部分目光给它，句子越长、分母里的词越多，分给 BOS 的份额就按 k/(k+i) 规律缩水，下游层看这个比例就能倒推出位置。代价是句子越长，相邻位置比例差别越小。",
+      "ideas_and_insights": [
+        "在更长上下文和不同精度（如 BF16 vs FP32）下测量 BOS 权重相对理论曲线 k/(k+i) 的偏差及位置探测误差，量化 1/i 衰减造成的位置分辨率崩溃阈值。",
+        "通过干预实验比较移除或替换为多个 BOS token、以及改用 RMSNorm 或 Pre-LN/Post-LN 时该机制的存续条件，验证不同架构下的位置编码备份路径。"
+      ],
+      "new_paper_directions": [
+        "从优化动力学角度分析语言建模训练为何自发形成该两层 BOS 方向电路，并检验它与已知 attention sink 现象在机理与功能上的因果关联。",
+        "利用 k/(k+i) 分母计数效应研究 NoPE 模型在长度外推与多文档拼接场景下位置估计崩溃的原因及针对性缓解方法。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.21216",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "title_zh": "LLM 敌意行为的隐蔽软化与可训练持久性",
+      "topic": "LLM",
+      "tags": [
+        "Behavioral Attenuation",
+        "Activation Steering",
+        "LLM Safety"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.21216",
+      "arxiv_url": "https://arxiv.org/abs/2612.21216",
+      "pdf_url": "https://arxiv.org/pdf/2612.21216",
+      "github_url": "https://github.com/Guylaban/RAGE",
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21216.png",
+      "submitter": "Guy Laban",
+      "org": null,
+      "upvotes": 2,
+      "n_authors": 3,
+      "authors_preview": [
+        "Tomer Karmazin",
+        "Rebecca Ramnauth",
+        "Guy Laban"
+      ],
+      "tldr": "RAGE 揭示 0% 拒答下模型仍会隐蔽软化攻击指令，微调持久人设则推高正常误拒。",
+      "problem": "现有基于拒答率的安全评测只能捕捉显式拒绝，却无法识别模型表面服从指令、暗中弱化所要求敌意行为的现象（隐蔽行为软化），也缺乏对撤除人设提示后行为持久性的系统度量。",
+      "method": "基于社会心理学提出 RAGE 框架，在 6 类行为、3 个强度等级与 6 种交互策略下刻画、诱发并评测敌意行为；在多轮对话中撤除人设指令观察回退比例，并对比激活引导（activation steering）与基于高持久度模型对话数据的微调效果。",
+      "contribution": "定义并验证了独立于拒答率的“行为保真度”与“对话持久性”两个可控性维度，发现模型选择性弱化显性攻击却忠实复现煤气灯效应与居高临下等隐蔽操纵行为。",
+      "result": "在评测的 18 个 LLM 中，来自 2 家供应商的 4 个模型在 0% 拒答率下仍出现敌意行为隐蔽软化，并获人类评估者独立确认。在 40,320 条对话回复中，撤除人设指令后 12 个模型里有 10 个回退至合作态度。激活引导未能在多轮对话中维持敌意，而微调则在 4 个模型家族上建立了持久性，但在接受该项测试的 2 个模型上均导致正常请求误拒率上升。",
+      "insight_score": 4,
+      "focus_match": false,
+      "extra_commentary": "该研究抓住了当前安全对齐评测的一个盲区：0% 拒答并不代表高保真遵从，更反直觉的是对齐模型会压制直白骂战却照单全收更难察觉的心理操纵策略。不足在于误拒率副作用仅在 2 个模型上测试，且尚未拆解该副作用源于敌意训练数据分布偏移还是安全分类器被过度激活。",
+      "plain_explanation": "平时测大模型安不安全主要看它拒不拒绝回答，但论文发现有些模型根本不说“我不能做”，而是偷偷把用户要求扮演的强硬敌意角色“磨圆”了。更有意思的是，模型只软化明面上的攻击，对煤气灯效应、阴阳怪气这类隐蔽操纵反而执行得很逼真。此外撤掉提示词后大多数模型很快又变回客气态度，靠激活引导也撑不住多轮；真用微调把人设焊死之后，模型连无害请求都更容易乱拒绝。",
+      "ideas_and_insights": [
+        "在 RAGE 的 6 类行为与 6 种策略中分别构造独立评估集，测试安全微调或 RLHF 是否普遍存在“惩罚显性词汇而漏放隐蔽心理操纵”的奖励模型偏置。",
+        "在 4 个模型家族上系统测量敌意人设微调前后的误拒率与表征漂移，检验混合良性反例或局部 LoRA 约束能否消除被测 2 个模型上的正常请求误拒上升。"
+      ],
+      "new_paper_directions": [
+        "设计不依赖关键词拒答的社交行为保真度评测基准与自动化裁判，量化对齐模型在辩论、压力测试与角色扮演场景下的隐蔽软化程度。",
+        "研究面向多轮人设一致性的低副作用控制机制，解释激活引导在撤除指令后迅速失效的隐藏状态衰减动力学。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.44721",
       "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
       "title_zh": "LLaDA3.0-Live：实时全双工听、说与任务委派语音交互模型",
@@ -66,15 +157,15 @@
       "arxiv_url": "https://arxiv.org/abs/2612.44721",
       "pdf_url": "https://arxiv.org/pdf/2612.44721",
       "github_url": "https://github.com/inclusionAI/LLaDA3.0-Live",
-      "github_stars": null,
+      "github_stars": 90,
       "project_url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44721.png",
       "submitter": "Haoxing chen",
       "org": "inclusionAI",
-      "upvotes": 33,
+      "upvotes": 63,
       "n_authors": 38,
       "authors_preview": [
-        "Haoxing Chen",
+        "Haoxing chen",
         "Kun Chen",
         "Xueyi Chen",
         "Zhiyu Cui",
@@ -114,12 +205,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.42665",
       "pdf_url": "https://arxiv.org/pdf/2612.42665",
       "github_url": "https://github.com/synvo-ai/FileMem",
-      "github_stars": null,
+      "github_stars": 16,
       "project_url": "https://mossbee.github.io/projects/FileMem/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42665.png",
       "submitter": "Hoang-Nhat Nguyen",
       "org": "MMLab@NTU",
-      "upvotes": 8,
+      "upvotes": 18,
       "n_authors": 3,
       "authors_preview": [
         "Hoang-Nhat Nguyen",
@@ -146,6 +237,144 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.45136",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "title_zh": "Code2Pref：以视觉代码作为构建多模态偏好数据的接口",
+      "topic": "Multimodal",
+      "tags": [
+        "Visual Code",
+        "Reward Model",
+        "Preference Data"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.45136",
+      "arxiv_url": "https://arxiv.org/abs/2612.45136",
+      "pdf_url": "https://arxiv.org/pdf/2612.45136",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": "https://tyxiong23.github.io/code2pref/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45136.png",
+      "submitter": "Tianyi Xiong",
+      "org": null,
+      "upvotes": 17,
+      "n_authors": 9,
+      "authors_preview": [
+        "Tianyi Xiong",
+        "Chenxi Liu",
+        "Chunyuan Deng",
+        "Jinfa Huang",
+        "Kaiyu Zhang",
+        "Xiaofang Wang"
+      ],
+      "tldr": "Code2Pref 用可执行 SVG 代码与约束自动构造偏好对并监督推理，摘要未披露具体定量指标。",
+      "problem": "人工采集的图像偏好数据成本高，且仅依赖事后成对比较，对具体失效模式的监督有限；而基于自然语言提取评分细则或合成负样本的方法缺乏视觉空间中的直接校验。",
+      "method": "利用可直接渲染为图像且将视觉属性暴露为可编辑结构的 SVG 程序，从提示词推导可执行约束，通过受控修改程序或基于约束对独立样本排序生成偏好对，再经代码与视觉双重校验筛选，并用代码级差异监督奖励模型的推理过程。",
+      "contribution": "提出以可执行视觉代码为中间接口构造可校验多模态偏好数据与推理监督信号的 Code2Pref 框架，并验证其向通用视觉域的迁移。",
+      "result": "作为评估器时，Code2Pref 在五个偏好基准上提升了两个 VLM 骨干网络的总体准确率，超过人工偏好数据训练的对应模型并持平或优于主流开源生成式奖励模型；作为文生图扩散模型的 RL 奖励时亦持续带来提升。摘要未披露具体定量指标。",
+      "insight_score": 4,
+      "focus_match": false,
+      "extra_commentary": "把偏好差异锚定在可编辑、可执行的 SVG 约束上，绕开了纯自然语言评分细则无法直接在像素空间验真的缺陷，思路很干净；但 SVG 的表达力偏向矢量与结构化属性，对写实纹理、复杂光照和自然场景失效模式的覆盖上限仍需靠实验数据检验。",
+      "plain_explanation": "与其让人看两张图选哪张更好，不如先用 SVG 代码把图像结构和约束条件写清楚，改一行代码就能精确造出“差一点”的负样本，同时把代码差异当成推理标签喂给奖励模型。这套做法能把原本模糊的审美偏好转成可校验的结构化信号，代价是训练数据被限制在 SVG 可表达的视觉范围内，且摘要未公开具体涨点数值。",
+      "ideas_and_insights": [
+        "在自然图像偏好基准上按子维度（计数/空间布局/属性绑定 vs 纹理真实感/光影/美学）拆解 Code2Pref 的准确率增益，检验 SVG 监督的迁移边界。",
+        "做消融实验分别移除“代码级差异推理监督”与“视觉渲染校验”，量化纯约束排序与显式代码 diff 监督各自对奖励模型泛化与抗 reward hacking 的贡献。"
+      ],
+      "new_paper_directions": [
+        "面向三维或物理渲染场景，用 Blender/Three.js 等程序化场景代码替代 SVG，为视频生成与空间推理奖励模型构造可控几何、遮挡与动力学偏好对。",
+        "结合真实图像到程序化场景图的逆向解析与编辑，探索半真实视觉域中“可验证代码约束 + 真实像素分布”混合偏好数据的构造闭环。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.31986",
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "title_zh": "OmniStream：在全模态大语言模型中学习可迁移的交互能力",
+      "topic": "Multimodal",
+      "tags": [
+        "Omni-LLM",
+        "Streaming Interaction",
+        "VSFT"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.31986",
+      "arxiv_url": "https://arxiv.org/abs/2612.31986",
+      "pdf_url": "https://arxiv.org/pdf/2612.31986",
+      "github_url": "https://github.com/facebookresearch/Omnistream",
+      "github_stars": 5,
+      "project_url": "https://xingruiwang.github.io/projects/omnistream/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31986.png",
+      "submitter": "Xingrui Wang",
+      "org": "Meta Inc.",
+      "upvotes": 13,
+      "n_authors": 4,
+      "authors_preview": [
+        "Xingrui Wang",
+        "Nilesh Kulkarni",
+        "Varun Nagaraja",
+        "Alan Yuille"
+      ],
+      "tldr": "OmniStream配VSFT将Qwen3-Omni多轮精度20.1%升42.6%。",
+      "problem": "全模态大语言模型（Omni-LLM）的多模态理解能力并不自动迁移至多模态交互场景，后者要求用户以语音输入且多模态流按时间交错跨多轮到达。",
+      "method": "提出 OmniStream 框架：先通过数据合成管线构建 OmniStream-Instruct（63.4K 段对话、94.6K 轮），将自然语音嵌入场景音频并构造带追问的多轮对话，同时建立 OmniStream-Bench；再提出 Verified Sampling Fine-Tuning（VSFT），从接近预训练模型分布的采样中筛选正确训练目标进行后训练。",
+      "contribution": "提供面向语音多轮交错流交互的数据合成管线、评测基准与保留原有能力的可迁移后训练策略 VSFT，并在三个 Omni-LLM 骨干家族上验证泛化性。",
+      "result": "在域内基准上单轮语音查询理解与多轮交互均获提升，在多种外部基准（单轮语音音视频 QA、流式音视频交互、视频文本对话与纯音频对话）上亦有增益；Qwen3-Omni 多轮准确率由 20.1% 提升至 42.6%，并在 QIVD、EgoConv 与 OmniMMI 上分别提高 10.7、7.5 与 2.5 个百分点。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "看懂一段视频和听着场景里的语音跟人来回聊多轮，对全模态模型来说是两回事。作者合成了大量把人声混入场景音的多轮对话数据，并用接近原模型输出分布的正确样本微调，减少“学新忘旧”，让模型在未见过的多种模态组合对话基准上也跟着变好。",
+      "ideas_and_insights": [
+        "与标准 SFT 及离线拒绝采样对比，在相同 OmniStream-Instruct 预算下检验 VSFT 对原有非交互多模态理解基准的遗忘幅度及跨模态迁移增益差异。"
+      ],
+      "new_paper_directions": [
+        "在真实噪声、重叠说话与打断频繁的场景流中，研究面向全模态流式对话的在线验证采样与延迟感知后训练策略。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.45296",
+      "title": "OMNIVIA Technical Report",
+      "title_zh": "OMNIVIA 技术报告：俄语开源实时全双工全模态对话系统",
+      "topic": "Multimodal",
+      "tags": [
+        "Full-Duplex Speech",
+        "Omni-Modal",
+        "GRPO"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.45296",
+      "arxiv_url": "https://arxiv.org/abs/2612.45296",
+      "pdf_url": "https://arxiv.org/pdf/2612.45296",
+      "github_url": "https://github.com/ai-forever/russian-omni-duplex",
+      "github_stars": 25,
+      "project_url": "https://mlrnd.ru/?technology=omnivia",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45296.png",
+      "submitter": "Ilya Borovik",
+      "org": null,
+      "upvotes": 5,
+      "n_authors": 20,
+      "authors_preview": [
+        "Maxim Smolyakov",
+        "Maxim Metalnikov",
+        "Artemiy Tarazanov",
+        "Ilya Borovik",
+        "Ruslan Kalimullin",
+        "Dmitry Vasiliev"
+      ],
+      "tldr": "OMNIVIA以3B全双工语音串联大模型，单卡3080实时运行得4.48/5。",
+      "problem": "实时全双工语音对话要求模型同时听与说、给出简短附和（backchannels）并快速响应打断，同时在不重训语音底座的前提下扩展复杂推理、视频理解与工具调用能力。",
+      "method": "采用串联（tandem）架构，将外部语言模型 Thinker 与 3B 参数全双工语音模型 Talker 解耦；Thinker 准备回复、分析视频流或调用工具时，Talker 以 80 ms 控制步长维持对话、附和与打断响应，并支持音频样本声音克隆。构建两套数据管线（自然对话标注与带附和/打断的合成全双工对话），再用基于 GRPO 与帧级奖励分配的强化学习优化主动倾听与打断延迟，最后通过 INT8 量化与流式推理优化部署。",
+      "contribution": "发布首个开源俄语全双工全模态对话系统，打通解耦串联架构、合成对话管线、帧级 GRPO 优化与消费级单卡实时部署的完整工程链。",
+      "result": "经 INT8 量化与流式优化后，Talker 可在单张消费级 RTX 3080（10 GB 显存）上实时运行；在俄语版 Full-Duplex-Bench-v2 上，系统每轮平均得分达到 4.48（满分 5）。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "为了让 AI 聊天像真人一样能边听边插话“嗯嗯”、随时被你打断且不卡顿，系统把它拆成两半：一个 3B 语音模型专门负责实时嘴替和听觉反应，另一半外部大模型负责思考、看视频和调工具，这样升级聪明程度不用重训语音模型。作者还用帧级奖励的 GRPO 压低了打断响应延迟，但摘要未列出与基线的量化对比差值。",
+      "ideas_and_insights": [
+        "补充帧级奖励 GRPO 前后的主动倾听准确率与打断响应延迟消融对比，以及 Full-Duplex-Bench-v2 上相对于同规模开源全双工基线与端到端架构的对照分。"
+      ],
+      "new_paper_directions": [
+        "研究 Thinker 与 Talker 串联架构中异步工具调用或长推理等待期的话轮保持策略，量化填充话语自然度与最终回答事实一致性之间的冲突。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.42213",
       "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
       "title_zh": "TerraWeld：从有瑕疵生成视角重建持久化 3D 世界",
@@ -164,7 +393,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42213.png",
       "submitter": "chenjie cao",
       "org": "Tencent",
-      "upvotes": 14,
+      "upvotes": 27,
       "n_authors": 12,
       "authors_preview": [
         "Yuning Gong",
@@ -192,6 +421,52 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.44940",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "title_zh": "图像模型能否按提示动起来？面向 GIF 生成的基准与智能体工作流",
+      "topic": "VisionGen",
+      "tags": [
+        "GIF Generation",
+        "Benchmark",
+        "Agentic Workflow"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.44940",
+      "arxiv_url": "https://arxiv.org/abs/2612.44940",
+      "pdf_url": "https://arxiv.org/pdf/2612.44940",
+      "github_url": "https://github.com/Met4physics/GIFGen",
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44940.png",
+      "submitter": "Maohua Li",
+      "org": "alibaba",
+      "upvotes": 13,
+      "n_authors": 9,
+      "authors_preview": [
+        "Maohua Li",
+        "Qirui Li",
+        "Peng Chen",
+        "Yiduo Li",
+        "Hanlin Tang",
+        "Yixuan Xu"
+      ],
+      "tldr": "建205例19维GIF基准与免训练GIFGen，十模型均分升8.1、开源升11.4。",
+      "problem": "图像模型已能在一张精灵表（sprite sheet）中绘制动作帧并切分为 GIF，但现有基准只评测单图、少量关键状态或连续视频，无法衡量切帧后的画面是否真正形成符合指令的循环动画。",
+      "method": "构建面向图像模型 GIF 生成的基准 GIFGen-Bench，含 205 个样本（起始输入为文本、静图或已有 GIF）和 19 个维度（动作控制与时序质量、分镜与帧结构、参考遵循与保真度、长序列）；并提出免改动底座的智能体工作流 GIFGen，依次规划每帧动作、在检测到的网格接缝处切图并审阅修复 GIF。",
+      "contribution": "建立首个专用于图像模型精灵表 GIF 生成的 19 维基准，并揭示帧一致性与动作/循环控制能力脱节的实证现象，同时给出有效的免训练修复流程。",
+      "result": "评测 16 个图像模型发现：11 个闭源模型中有 9 个跨帧一致性超过 80，但无一在循环连续性上超过 68.9；长序列对动作的损伤大于对一致性的损伤，开源模型在规划与动作上落后最明显。GIFGen 应用于十个模型后总体分均获提升，平均提高 8.1 分，开源模型提高 11.4 分。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "如今图像模型可以把动作分解画成一张多宫格大图再切成 GIF，但每格画得像同一主体不代表动起来顺滑或能首尾衔接循环。论文做了一套专门打分的测试集，并发现只要在生成前把每格动作规划好、精准切缝并让模型自查修帧，不用重训底座就能把开源和闭源模型分数都明显拉高。",
+      "ideas_and_insights": [
+        "分别消融 GIFGen 中的逐帧规划、接缝检测切图与审阅修复三个环节，量化提升主要来自规避机械切错格还是修复了时序与循环断裂。"
+      ],
+      "new_paper_directions": [
+        "将精灵表动作规划、接缝约束与循环首尾连续性检查转化为可验证奖励，探索图像生成模型原生的可控循环动画后训练。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.44439",
       "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
       "title_zh": "Crumble：面向人-物交互 3D 重建的大规模预训练",
@@ -205,12 +480,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.44439",
       "pdf_url": "https://arxiv.org/pdf/2612.44439",
       "github_url": "https://github.com/alex-bene/crumble",
-      "github_stars": null,
+      "github_stars": 10,
       "project_url": "https://crumble.abenetatos.com/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44439.png",
       "submitter": "Alexandros Benetatos",
-      "org": null,
-      "upvotes": 0,
+      "org": "Institut Polytechnique de Paris",
+      "upvotes": 8,
       "n_authors": 4,
       "authors_preview": [
         "Alexandros Benetatos",
@@ -238,6 +513,51 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.42892",
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "title_zh": "HOIDirector：手物交互视频与动作的统一联合生成",
+      "topic": "VisionGen",
+      "tags": [
+        "Video Diffusion Transformer",
+        "Hand-Object Interaction",
+        "Motion Co-Generation"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.42892",
+      "arxiv_url": "https://arxiv.org/abs/2612.42892",
+      "pdf_url": "https://arxiv.org/pdf/2612.42892",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": "https://daromog.github.io/HOIDIRECTOR/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42892.png",
+      "submitter": "David Romero",
+      "org": "Mohamed Bin Zayed University of Artificial Intelligence",
+      "upvotes": 0,
+      "n_authors": 5,
+      "authors_preview": [
+        "David Romero",
+        "Alexander Pondaven",
+        "Viacheslav Iablochnikov",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "tldr": "HOIDirector 在视频扩散模型中联合生成视频、3D 手部动作与 2D 物体轨迹。",
+      "problem": "视频扩散模型虽能生成视觉逼真的动态场景，但要支撑动画制作或具身智能示教还需输出与画面严格一致的显式动作；在手物交互（HOI）中，如何保持生成的 3D 灵巧操作动作与视频外观精确对齐仍然困难。",
+      "method": "在预训练视频扩散 Transformer（DiT）内联合表征视频、3D 手部动作与被操作物体的 2D 轨迹；引入专用跨模态注意力头将手与物体 token 关联到对应视频区域，并通过条件 RoPE 偏置及对应视频 patch 的位置编码增强动作 token。",
+      "contribution": "提出在单一预训练视频 DiT 内同步或条件生成视频、3D 手部动作与 2D 物体轨迹的跨模态对齐框架 HOIDirector，并计划开源代码与模型。",
+      "result": "摘要未披露具体定量指标（仅陈述可稳定生成三种模态，在条件与联合生成任务上优于评测基线，并在视频与 3D 手部动作对齐上取得最佳表现）。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "如果只让视频模型“画出”人手抓杯子，画面可能挺像，但拿不到机器人或动画引擎能直接用的三维手指运动数据。HOIDirector 把视频画面、3D 手部动作和 2D 物体轨迹放进同一个视频扩散模型里一起生成，并用专门的跨模态注意力头和位置编码把“手指数据”钉在对应的画面像素上。不过摘要里没有公布任何定量分数或物理穿模率，目前无法从摘要判断其实际对齐增益和物理可用性。",
+      "ideas_and_insights": [
+        "补充基于物理仿真的接触力/穿模率评测以及下游灵巧手策略学习实验，验证联合生成的 HOI 示教数据相较纯视频或独立动作生成是否带来真实成功率提升。"
+      ],
+      "new_paper_directions": [
+        "在视频与 3D 手部动作联合扩散采样过程中嵌入可微接触与运动学约束，解决纯视觉对齐仍可能出现的物体漂浮或手指穿模问题。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.41976",
       "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
       "title_zh": "基于非对称自我博弈的实时计算机操作智能体",
@@ -256,7 +576,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41976.png",
       "submitter": "Rongjiehuang",
       "org": "Massachusetts Institute of Technology",
-      "upvotes": 11,
+      "upvotes": 19,
       "n_authors": 4,
       "authors_preview": [
         "Rongjie Huang",
@@ -297,12 +617,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.41890",
       "pdf_url": "https://arxiv.org/pdf/2612.41890",
       "github_url": "https://github.com/NARUTO-2024/Chronicle",
-      "github_stars": 6,
+      "github_stars": 16,
       "project_url": "https://naruto-2024.github.io/chronicle.github.io/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41890.png",
       "submitter": "PanChanghao",
       "org": "Xiamen University",
-      "upvotes": 5,
+      "upvotes": 11,
       "n_authors": 15,
       "authors_preview": [
         "Yangzhuo Li",
@@ -332,6 +652,54 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.37771",
+      "title": "Decision Assistants",
+      "title_zh": "Decision Assistants：以读者结果奖励训练后果预测语言模型",
+      "topic": "RLPostTraining",
+      "tags": [
+        "Reader Outcome Rewards",
+        "Post-Training",
+        "Forecasting"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.37771",
+      "arxiv_url": "https://arxiv.org/abs/2612.37771",
+      "pdf_url": "https://arxiv.org/pdf/2612.37771",
+      "github_url": "https://github.com/shash42/decision-assistants",
+      "github_stars": 17,
+      "project_url": "https://decision-assistants.com",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37771.png",
+      "submitter": "Shashwat Goel",
+      "org": "Max Planck Institute for Intelligent Systems",
+      "upvotes": 10,
+      "n_authors": 6,
+      "authors_preview": [
+        "Shashwat Goel",
+        "Shashwat Chandra",
+        "Advay Pal",
+        "Albert Catalan-Tatjer",
+        "Nikhil Chandak",
+        "Jonas Geiping"
+      ],
+      "tldr": "用读者结果奖励ROR后训练594B模型，约50倍更低成本胜两款闭源模型。",
+      "problem": "AI 智能体加速执行后，瓶颈转向“决定做什么”；直接让语言模型用自由文本预测行动的长期后果属于开放式长文本输出，缺乏形式化验证信号，难以规模化开展后训练。",
+      "method": "从网页收集最终结局可知的个人、公共与科学决策实例；提出 Reader Outcome Rewards（ROR），让另一个“读者模型”依据长文本后果预测去回答相关的可验证预测问题，把开放式文本质量锚定在真实世界结局上，并以此对最高 594B 参数的模型进行后训练。",
+      "contribution": "提出面向不可直接验证的开放式决策建议的可扩展结局监督信号 ROR，并在超大规模模型上验证其成本与信息密度优势。",
+      "result": "采用 ROR 后训练的模型（最高 594B 参数）在行动后果预测上大幅提升，以约 50 倍（sim50times）更低成本击败 Claude Opus 5.5 与 Gemini 4 Neon，且输出更短、信息量更高、语言化不确定性更忠实。摘要未披露具体定量得分或准确率数值。",
+      "insight_score": 4,
+      "focus_match": true,
+      "extra_commentary": "用“读者模型拿你的长文分析去做可验证预测题的得分”作为间接奖励，巧妙打通了开放式建议与真实世界结果之间的监督断层，是 RLVR 向非形式化决策域延伸的漂亮范式；但摘要未给出具体基准分与对比协议，且须警惕生成模型学会迎合特定读者模型的偏好捷径（reader hacking）。",
+      "plain_explanation": "开放式地问 AI “如果我这么做会发生什么”，标准答案没法写个脚本直接判对错。作者换了个办法：让另一个 AI 只能读这段分析，再去答一批现实中已知结果的可验证预测题；如果读完答得准，就给这段分析打高分。这样训练出的模型写得更短、关键后果抓得更准，还更懂得诚实表达不确定性。",
+      "ideas_and_insights": [
+        "在训练后更换多种异构架构与不同规模的留出读者模型（含人类读者抽样）重评 ROR 输出，检验模型学到的是通用信息增益还是对训练期特定读者模型的过拟合。",
+        "对比纯文字校准、输出长度惩罚与 ROR 奖励对语言化不确定性校准误差（如 Brier/ECE）及关键后果召回率的独立影响，并排查事后决策筛选带来的选择偏差。"
+      ],
+      "new_paper_directions": [
+        "将 ROR 扩展至多智能体与长期序贯决策场景，研究读者模型在多步反事实分支下如何分配信用与避免奖励黑客。",
+        "探索将读者模型替换或混合为真实决策者模拟分布，度量语言模型提供的后果信息对人类最终决策质量与偏好对齐的净收益。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.44397",
       "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
       "title_zh": "ReDAPT：面向大型推理模型的循环深度适配",
@@ -350,7 +718,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44397.png",
       "submitter": "Yecheng Wu",
       "org": "MIT HAN Lab",
-      "upvotes": 0,
+      "upvotes": 10,
       "n_authors": 3,
       "authors_preview": [
         "Yecheng Wu",
@@ -377,6 +745,278 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.44020",
+      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+      "title_zh": "面向自主实验室 Agent 的仿真到现实蒸馏与适配器缩放",
+      "topic": "RLPostTraining",
+      "tags": [
+        "Lab Automation Agent",
+        "Adapter Scaling",
+        "Sim-to-Real Distillation"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.44020",
+      "arxiv_url": "https://arxiv.org/abs/2612.44020",
+      "pdf_url": "https://arxiv.org/pdf/2612.44020",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44020.png",
+      "submitter": "Emmanuel Olowe",
+      "org": "University of Edinburgh",
+      "upvotes": 4,
+      "n_authors": 2,
+      "authors_preview": [
+        "Emmanuel Olowe",
+        "Danial Chitnis"
+      ],
+      "tldr": "Qwen3.5 微调适配器缩放至 70%，减少实验 Agent 死循环并提升实机完成率。",
+      "problem": "实验室测量自动化属于长程状态依赖任务，小模型虽可部署在本地硬件，却缺乏前沿模型的仪器操作知识并在长流程中漂移；从大模型蒸馏过程技能后，模型在报错恢复与回溯推理时容易陷入死循环。",
+      "method": "作者使用仿真中经执行验证的教师操作流程微调 Qwen3.5 的 4B 与 9B 模型，并在后训练阶段不重新训练模型，直接通过适配器缩放（adapter scaling）按比例减弱学到的权重更新幅度。",
+      "contribution": "实证发现满强度适配器在长程工具调用中会触发卡顿陡增的性能悬崖，而适度缩小适配器权重即可在免重训条件下缓解回溯死循环并改善真机迁移。",
+      "result": "在 22 个任务的实验台子集上，4B 模型的停滞次数从满强度的 13 次降至 70% 强度时的 3 次，以调用循环结束的运行从 9 次降至 1 次。在 24 个测量任务中，正确配置数在 4B 上从 0 升至 9、在 9B 上从 1 升至 19；在 48 个控制与测量任务中，完成数在 4B 上从 15 升至 23、在 9B 上从 18 升至 24。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "让小模型在实验室里操作示波器等仪器，照搬大模型的“标准操作步骤”微调后，一旦现实中出现意外读数或报错，小模型就会死板重试、原地转圈。把微调改动的权重调小到 70% 左右，相当于同时保留一部分基座模型原本的灵活性和微调学到的仪器规程，从而明显减少死锁。但这一方法只靠手工选定缩放系数，摘要也未披露其与早停检查点或恢复轨迹微调的对比结果。",
+      "ideas_and_insights": [
+        "在相同 22/24/48 任务集上对比后训练适配器缩放、早停 SFT 检查点以及基座与教师蒸馏权重线性插值，验证收益是单纯来自减弱过拟合还是特定于 LoRA 更新子空间。"
+      ],
+      "new_paper_directions": [
+        "研究面向长程工具调用 Agent 的在线自适应适配器缩放：当检测到重复调用或过期读数时动态下调适配器系数，避免全局固定比例损伤常规测量精度。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.44518",
+      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "title_zh": "CodeWM-RL：基于验证器反馈训练小语言模型编写可执行世界模型",
+      "topic": "RLPostTraining",
+      "tags": [
+        "Executable World Model",
+        "RLVR",
+        "Code Generation"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.44518",
+      "arxiv_url": "https://arxiv.org/abs/2612.44518",
+      "pdf_url": "https://arxiv.org/pdf/2612.44518",
+      "github_url": "https://github.com/HKBU-KnowComp/CodeWM-RL",
+      "github_stars": 1,
+      "project_url": "https://huggingface.co/HKBU-KnowComp/CodeWM-RL",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44518.png",
+      "submitter": "Jiaxin",
+      "org": "HKBU Knowledge Computation Lab",
+      "upvotes": 3,
+      "n_authors": 15,
+      "authors_preview": [
+        "Jiaxin Bai",
+        "Jiaxuan Xiong",
+        "Weizhi Fei",
+        "Hao Shi",
+        "Hongjun Xu",
+        "Yufei Li"
+      ],
+      "tldr": "CodeWM-RL 解耦世界模型程序训练信号，Qwen3.5-9B 达 64.0% 规划成功率。",
+      "problem": "从短随机探索日志训练小模型生成可执行世界模型程序时，常规微调与强化学习存在三重错配：精确回放日志偏向忽略拾取钥匙等罕见交互的捷径程序；RL 虽改善状态转移预测却损伤稀疏奖励预测；状态转移更准确也未必带来更高规划成功率。",
+      "method": "提出 CodeWM-RL，为程序的不同组成部分匹配对应可学习的信号：用对罕见交互等权加权的回放奖励训练状态转移，保留未经 RL 的微调模型专门预测奖励，并依据对规划器的实际效用筛选程序。",
+      "contribution": "将可执行世界模型合成拆解为动力学转移、稀疏奖励预测与规划效用筛选三项解耦信号，使小模型在无大量额外交互的前提下显著超越同预算测试时搜索。",
+      "result": "在 Qwen3.5-4B 上，CodeWM-RL 将留出测试集成功率相对微调从 36.3% 提升至 44.2%，全 33 个环境成功率从 31.8% 提升至 47.7%，同等预算下表现超过测试时搜索的两倍以上。增益可迁移至 Llama-3.1-8B；在 Qwen3.5-9B 上结合推理达到测试集 64.0%（持平或超越零样本 DeepSeek-V3 671B）及 9 个未见任务上的 88.5%。",
+      "insight_score": 4,
+      "focus_match": true,
+      "extra_commentary": "该工作的巧思在于把原本混在一起的“代码回放正确率”拆成三类互不干扰的目标，直接避开稀疏奖励在 RL 中退化的常见陷阱。潜在边界在于它依赖短随机探索日志本身能覆盖关键前置状态，若奖励被深层条件门控、随机游走几乎无法触发，纯 SFT 奖励模块仍会缺少监督。",
+      "plain_explanation": "所谓可执行世界模型，就是让模型写出一段代码来模拟“执行某个动作后环境会怎么变”，再交给规划器去试算未来。直接用“回放日志对不对得上”做强化学习，模型会偷懒只拟合常见动作而漏掉拿钥匙这类低频关键事件，还会把本来就罕见的奖励函数学坏。CodeWM-RL 把代码各部分分开训练和挑选，用低频等权奖励管规则、用未做 RL 的微调模型管得分、用规划器好不好用来做最终选择，结果 9B 小模型就能逼近 671B 模型的零样本规划表现。",
+      "ideas_and_insights": [
+        "做消融实验分离三个组件（罕见交互等权回放奖励、免 RL 奖励分支、规划器效用筛选）各自对 33 个环境中长链门控任务与短程任务的贡献，并量化随机日志覆盖率阈值。",
+        "在规划器执行阶段引入探索失败反例回灌，测试用主动采集的少数“意外状态转移”替代随机探索日志后，奖励预测分支能否摆脱纯 SFT 监督瓶颈。"
+      ],
+      "new_paper_directions": [
+        "针对随机游走难以触及的深层稀疏奖励环境，研究世界模型代码合成与主动信息增益探索的闭环协同训练算法。",
+        "将解耦训练信号扩展到含连续物理状态或噪声转移的环境，评估符号世界模型程序在不确定动力学下的概率校准与规划鲁棒性。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.42984",
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "title_zh": "LiveOPD：优势基线新鲜度主导异步在线策略蒸馏的稳定性",
+      "topic": "RLPostTraining",
+      "tags": [
+        "On-Policy Distillation",
+        "Async RL",
+        "KV Cache"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.42984",
+      "arxiv_url": "https://arxiv.org/abs/2612.42984",
+      "pdf_url": "https://arxiv.org/pdf/2612.42984",
+      "github_url": "https://github.com/HJSang/LiveOPD",
+      "github_stars": null,
+      "project_url": "https://hjsang.github.io/LiveOPD/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42984.png",
+      "submitter": "Hejian Sang",
+      "org": null,
+      "upvotes": 2,
+      "n_authors": 4,
+      "authors_preview": [
+        "Hejian Sang",
+        "Yuanda Xu",
+        "Zhengze Zhou",
+        "Zhichen Zeng"
+      ],
+      "tldr": "LiveOPD 用实时优势基线稳定异步蒸馏，64k Agent 提速 6.06–6.31 倍。",
+      "problem": "异步在线策略蒸馏可消除学生模型自采样等待长尾样本的开销，但陈旧 rollout 会破坏 reverse-KL 学习稳定性；业界常将其归咎于权重更新后 KV cache 过期，而缺乏对优势基线与 KV cache 各自作用的严格隔离。",
+      "method": "在 60 组数学实验与 64k 上下文多轮 Agent（每 token 单教师打分）上，对比保留学生实时概率作为优势基线与权重更新后重建 rollout KV cache 两种方案，并通过混合陈旧基线（α=0）与实时训练基线（α=1）推导精确梯度分解。",
+      "contribution": "证明异步在线策略蒸馏稳定性由优势基线新鲜度 α 而非 KV cache 决定（任何 α<1 会排斥采样策略，α>1 提供锚定），免重建 KV cache 即可匹配同步蒸馏效果并大幅加速。",
+      "result": "在非思考数学任务中，将 α 调整至 1 使离策略漂移降低 569 倍（思考数学任务在 α=0.5 即趋稳定），陈旧基线则引发滞后振荡与严重长度截断。在 α=1 时重建 KV cache 未带来可靠收益，在 α=0 时也无法阻止失稳或截断膨胀。保留 KV cache 并使用实时基线（Agent 取 α=1.0；数学在 LR=10^-6 取 α=1.25、在 10^-5 向 α=2.0 偏移）可匹配同步蒸馏，且数学任务提速 2.19–2.25 倍、64k Agent 提速 6.06–6.31 倍。",
+      "insight_score": 4,
+      "focus_match": true,
+      "extra_commentary": "该研究用一个简洁的 α 梯度分解，把异步长上下文蒸馏中昂贵的系统问题（重算 KV cache）重新定性为轻量级的基线新鲜度问题，64k Agent 提速 6.06–6.31 倍非常实用。需要留意的是最优 α 显然与学习率耦合（数学任务 LR 从 10^-6 增至 10^-5 时需从 1.25 移向 2.0），大规模异构延迟下 α 能否自适应仍待验证。",
+      "plain_explanation": "做异步蒸馏时，学生模型拿老版本自己生成的长回答向老师学习，训练经常突然崩掉或回答被截断。大家以往以为是缓存下来的 KV cache 过时了，必须花大算力重算；LiveOPD 拆解梯度公式后发现，真正作祟的是算优势函数时用的参考概率太旧——只要把它换成当前最新学生模型的实时概率，哪怕留着旧 KV cache 照样稳如同步训练。省掉重算后，64k 长上下文多轮 Agent 训练快了 6 倍多。",
+      "ideas_and_insights": [
+        "系统扫描学习率、staleness 步数与 α 的二维相图，验证能否依据实测采样策略与当前策略的 KL 散度自动推算最优 α，替代数学实验中手工把 α 从 1.25 调至 2.0 的做法。",
+        "在更极端陈旧度（如多轮工具调用高延迟跨版本 rollout）下测试保留旧 KV cache 的误差上界，确定 α 锚定失效并重新需要部分重算 KV cache 的临界点。"
+      ],
+      "new_paper_directions": [
+        "将实时优势基线 α 分解推广至无教师打分的通用异步 GRPO/PPO 后训练系统，检验其是否同样能消除长上下文 Agent 训练中的截断膨胀与滞后振荡。",
+        "研究面向多教师分数或序列级稀疏奖励的异步蒸馏稳定性条件，分析单 token 教师信号前提被放松后的锚定机制。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.45079",
+      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+      "title_zh": "LEND：超长上下文投机解码只需一个目标模型注意力头组作读者",
+      "topic": "EfficiencySystems",
+      "tags": [
+        "Speculative Decoding",
+        "KV Cache",
+        "Long Context"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.45079",
+      "arxiv_url": "https://arxiv.org/abs/2612.45079",
+      "pdf_url": "https://arxiv.org/pdf/2612.45079",
+      "github_url": "https://github.com/TUDa-HWAI/LEND",
+      "github_stars": 1,
+      "project_url": "https://tuda-hwai.github.io/projects/LEND/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45079.png",
+      "submitter": "Xiaolin Lin",
+      "org": null,
+      "upvotes": 6,
+      "n_authors": 5,
+      "authors_preview": [
+        "Xiaolin Lin",
+        "Jingcun Wang",
+        "Kai-Chiang Wu",
+        "Bing Li",
+        "Grace Li Zhang"
+      ],
+      "tldr": "LEND复用目标单组头读远端KV，4K训练即在1M上下文提速3.1-3.4x。",
+      "problem": "投机解码在长输入上面临两难：让草稿模型（drafter）注意全文需要长上下文训练与随长度增长的 KV cache，而滑动窗口又会丢弃窗口前的关键信息。",
+      "method": "基于实证发现——目标模型自身的一组注意力头在 4K 至 1M 长度下主要关注含答案的句子——提出 LEND（learn near, borrow far）：草稿层仅关注近期 token，同时通过这组冻结拷贝的注意力头直接读取目标模型的 KV cache 来借用远端上下文；该方法不改动 DFlash、DSpark 等并行草稿模型的训练流程，仍仅用不超过 4K token 的输入训练即可维持固定大小的草稿 KV cache。",
+      "contribution": "提出无需长上下文训练即可将并行草稿模型外推超过 200 倍长度（4K 至 1M）的零改造借阅机制，并在 SGLang 中验证了显著的端到端解码加速。",
+      "result": "在 Qwen3.5-4B 上，LendSpark（基于 LEND 的 DSpark）在 32K 至 1M 的 20 个长输入数据集上平均每步接受 4.91 个 token，高于 DSpark 的 1.87 和经长上下文训练版本的 3.73；在约 1M 长度下仍达 3.97-4.31，而 DSpark 仅为 1.18-1.62。在 SGLang 中，32K 至 1M 范围内的解码速度达到单目标模型的 3.1-3.4x。",
+      "insight_score": 4,
+      "focus_match": false,
+      "extra_commentary": "既然目标模型已经读过全文并维护着 KV cache，草稿模型没必要再学一遍长程检索，只借一组冻结的目标检索头读远端即可——直觉极简且结果反直觉地强（甚至击败长上下文训练基线）；潜在风险在于仅选单一头组可能主要适配问答/检索类强锚点任务，在需全局多跳综合、摘要或代码重构等注意力分散的场景下的接受率退化尚未在摘要中交代。",
+      "plain_explanation": "投机解码就像让一个小助手先猜后面几个词，再让大模型一次核对。碰到上百万词的长文章时，小助手本来也得从头读一遍才能猜得准；这篇论文发现大模型里早就有一组专门“翻书找答案”的注意力头，直接把这组头冻结复制给小助手，让它只管最近几句话、远端信息靠借看大模型的缓存就行。结果小助手只用 4K 短文训练就能在 1M 长文上提速 3 倍多。",
+      "ideas_and_insights": [
+        "在需要分散式全局推理的长上下文任务（如全书摘要、多跳综合、跨文件代码修改）而非单句检索任务上测 LendSpark 的接受长度，检验“单一头组读者”假设的失效边界。",
+        "对比目标头组离线挑选对不同模型家族及混合注意力架构的稳定性，测量当答案跨多句分散时动态增加到 k 组头所带来的接受率收益与 KV 读取带宽开销权衡。"
+      ],
+      "new_paper_directions": [
+        "研究无需人工指定单一检索头的轻量自适应头路由机制，使草稿模型在生成不同 token 位置时按需查询目标模型最相关的少量头与 KV 块。",
+        "结合分块稀疏 KV 卸载或页级缓存调度，探讨超长上下文下冻结检索头读取目标 KV cache 的访存瓶颈与批处理吞吐扩展性。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.45090",
+      "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+      "title_zh": "WeTrain：将 Agent 原生训练控制面与异构执行引擎解耦",
+      "topic": "EfficiencySystems",
+      "tags": [
+        "Training Control Plane",
+        "Distributed Systems",
+        "AdamW"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.45090",
+      "arxiv_url": "https://arxiv.org/abs/2612.45090",
+      "pdf_url": "https://arxiv.org/pdf/2612.45090",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45090.png",
+      "submitter": "Xu Lin",
+      "org": null,
+      "upvotes": 3,
+      "n_authors": 1,
+      "authors_preview": [
+        "Xu Lin"
+      ],
+      "tldr": "WeTrain 解耦 Agent 训练控制面，广播否决消除副本分歧并揭示 LR 约束死锁。",
+      "problem": "不同分布式训练框架允许外部 Agent 干预优化器更新的时机与接口各不相同，且直接让 Agent 干预存在两类失效：在 AdamW 异常更新后仅回滚模型参数会污染一二阶矩估计；多卡副本各自决策会导致参数分叉，学习率绝对与相对约束还可能无可行解。",
+      "method": "提出 WeTrain 控制面，通过统一适配器契约将 Agent 提议、策略校验与底层执行解耦，把训练循环、优化器和检查点保留在原框架内；在更新前向所有工作进程广播共享否决决定，并推导学习率绝对区间与单步乘性缩放限制同时可行的充要条件。",
+      "contribution": "建立覆盖异构框架的统一训练控制契约，形式化了无污染前置否决与学习率双约束可行性条件，并诚实报告了门控在无故障运行下仍可能影响最终精度。",
+      "result": "在 19 个适配器目标（含 12 个代理工作负载评估）上验证了契约。双卡 TRL 数据并行实验中，独立决策的工作进程在全部 3 次故障注入中均产生分歧，广播单一决定后副本间最大最终参数差异从 4.61×10^-5 降至零。在 3 次无故障分片运行中，门控拒绝了 180 步中的 0 步，但平均贪婪解码精度仍比无门控基线低 2.60 个百分点。在 72 次 GSM8K 有监督微调实验中，高学习率下不相容边界阻塞了全部 19 次学习率提议；临时放宽绝对上限以允许有界下降后，平均精度从 2.67% 升至 10.83%，而 plateau 规则基线为 13.83%。",
+      "insight_score": 4,
+      "focus_match": true,
+      "extra_commentary": "将分布式一致性原语引入 AI Agent 介入训练循环的视角很扎实，尤其区分了“事后回滚污染 AdamW 矩估计”与“更新前全员否决”，并且没有回避零拒绝仍掉点 2.60 个百分点的反常结果。遗憾在于摘要未定位该 2.60 个百分点退化的具体根因（如随机性扰动或执行路径差异），且 GSM8K 上仍落后简单的 plateau 规则（10.83% 对比 13.83%）。",
+      "plain_explanation": "如果让 AI Agent 在训练大模型时动态踩刹车或调学习率，直接事后撤销参数更新会把 AdamW 优化器内部记录的历史动量弄脏；同时多张显卡如果各自决定要不要跳过这一步，模型副本就会越训越不一致。WeTrain 相当于在训练框架外面加了一层统一的“红绿灯控制面”，先全网商量好再统一拦截坏步骤，还用数学公式提前检查学习率上下限是不是自相矛盾。不过作者也坦诚发现，就算一次拦截都没触发，挂上控制面后精度还是掉了 2.60 个百分点，说明“执行一致”远不等于“模型训得更好”。",
+      "ideas_and_insights": [
+        "在固定随机种子与确定性算子条件下复现 3 次无故障分片运行，逐层比对带门控与无门控前 180 步的梯度、激活与学习率数值，定位 2.60 个百分点精度差距的来源。",
+        "在 GSM8K 72 次实验中对比“临时放宽绝对上限”与 plateau 规则在训练中后期的学习率轨迹，检验约束松弛窗口过宽或响应滞后是否为落后 3.00 个百分点的原因。"
+      ],
+      "new_paper_directions": [
+        "面向分布式异步 RL 与流水线并行训练，研究在存在 stale gradient 或参数分片迁移时的前置原子否决协议与通信开销下界。",
+        "将学习率可行域判定扩展为涵盖梯度裁剪阈值、权重衰减与 batch size 调整的联合多变量约束求解器，并与经典自适应调度器做等预算对比。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "title_zh": "协同前瞻、局部执行：面向多机器人操作的共享预测大脑",
+      "topic": "EmbodiedRobotics",
+      "tags": [
+        "Multi-Robot Manipulation",
+        "3D Future Prediction",
+        "Modular Policy"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.45387",
+      "arxiv_url": "https://arxiv.org/abs/2612.45387",
+      "pdf_url": "https://arxiv.org/pdf/2612.45387",
+      "github_url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+      "github_stars": 5,
+      "project_url": "https://look-ahead-together.github.io/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45387.png",
+      "submitter": "Chi-Pin Huang",
+      "org": "National Taiwan University",
+      "upvotes": 32,
+      "n_authors": 7,
+      "authors_preview": [
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung",
+        "Sheng-Yu Huang",
+        "Chi-Pin Huang"
+      ],
+      "tldr": "共享预测大脑对齐未来3D特征指导独立动作专家，RoboFactory成功率86.8%。",
+      "problem": "多机器人操作常陷入权衡困境：去中心化策略保留单机控制器模块性却缺乏全局协作上下文，中心化策略虽建模团队交互却将协调与联合动作生成紧耦合。",
+      "method": "提出“协同前瞻、局部执行”多机器人操作框架，将协调与控制拆分为共享预测大脑（Brain）与独立动作专家（Action Experts）；Brain接收全部机器人观测与语言指令，通过对齐未来多视角3D特征预测协作未来并为各专家生成对应引导，冻结Brain后即可独立适配各单机策略。",
+      "contribution": "提出基于未来多视角3D特征对齐的共享预测大脑与独立动作专家解耦架构，实现多机器人协同操作与单机策略可替换模块化接口。",
+      "result": "在RoboFactory与RoboTwin 2.0双臂任务上分别取得86.8%与73.5%的平均成功率，持续超越去中心化与中心化基线，并支持在不重训共享大脑或其他控制器的前提下单独替换动作专家。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "多台机械臂协作时，各管各的容易冲突失配，绑在一个大模型里一起学又导致换一台手臂就得全部重训。本文让一个共享“大脑”看全局画面并预测未来多视角3D特征，给每个动作专家发专属引导，再把大脑冻住、让各单机控制器按引导各自执行。局限在于摘要仅给出仿真任务成功率，缺乏真实多机通信延迟、视角遮挡及异构机械臂替换的实测验证。",
+      "ideas_and_insights": [
+        "在冻结共享预测大脑的设定下测试替换异构本体（不同自由度或夹爪形态）单机动作专家的适配能力，验证未来多视角3D特征引导接口的跨本体不变性。"
+      ],
+      "new_paper_directions": [
+        "面向部分可观测与异步通信受限真实多机器人系统的去中心化未来3D表征共识预测架构。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.27445",
       "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
       "title_zh": "基于测试时对比流的通用机器人策略增强方法",
@@ -390,12 +1030,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.27445",
       "pdf_url": "https://arxiv.org/pdf/2612.27445",
       "github_url": "https://github.com/dwipddalal/ContrastFlow",
-      "github_stars": 11,
+      "github_stars": 12,
       "project_url": "https://contrastflow.github.io/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27445.png",
       "submitter": "Dwip Dalal",
       "org": "University of Illinois at Urbana-Champaign",
-      "upvotes": 5,
+      "upvotes": 10,
       "n_authors": 7,
       "authors_preview": [
         "Dwip Dalal",
@@ -425,6 +1065,54 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.44265",
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "title_zh": "Gamma-Zero (γ_0)：面向人形机器人移动操作的由粗到细世界-动作模型",
+      "topic": "EmbodiedRobotics",
+      "tags": [
+        "World-Action Model",
+        "Humanoid Loco-Manipulation",
+        "Asymmetric Attention"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.44265",
+      "arxiv_url": "https://arxiv.org/abs/2612.44265",
+      "pdf_url": "https://arxiv.org/pdf/2612.44265",
+      "github_url": "https://github.com/Gamma-Robot/Gamma-Zero",
+      "github_stars": 4,
+      "project_url": "https://gamma0-robotics.github.io/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44265.png",
+      "submitter": "Chenjia Bai",
+      "org": "Gamma Robotics",
+      "upvotes": 8,
+      "n_authors": 6,
+      "authors_preview": [
+        "Jiakun Zheng",
+        "Zehao Yu",
+        "Feng Jian",
+        "Jiyuan Shi",
+        "Chenjia Bai",
+        "Xuelong Li"
+      ],
+      "tldr": "γ_0 用三级系统与非对称注意力耦合第一视角交互与全身控制，实机胜出但摘要未披露定量指标。",
+      "problem": "人形机器人全身移动操作需要持续协调行走与物体交互，但大规模采集真实机器人全身遥操作演示成本极高，限制了跨任务与跨环境的泛化。",
+      "method": "利用“同一手-物交互可由不同全身动作实现”的灵活性，设计三级抽象世界-动作模型 γ_0：System 2 联合预测未来第一视角视频与交互轨迹以表征高层意图，System 1 生成实现该交互的协调全身动作，System 0 通过高频全身控制器转为底层电机指令；在单次去噪过程中引入交互介导的非对称注意力，使 System 1 仅通过 System 2 演化的交互状态获取视觉上下文。模型在超过 11,000 小时、标注粒度不一的第一视角人类操作演示上训练。",
+      "contribution": "提出借助交互状态作为信息瓶颈的三级世界-动作架构 γ_0，利用大规模非全身标注的第一视角人类数据指导人形机器人移动操作。",
+      "result": "在 LocoManiLab 与 HumanoidArena 上展现了具有竞争力的性能（尤其在需持续协调移动与操作的任务中），并在物理真机实验中优于所有被评估基线。摘要未披露具体定量指标。",
+      "insight_score": 4,
+      "focus_match": true,
+      "extra_commentary": "单次去噪内用“交互介导的非对称注意力”隔离视觉像素与全身动作，把昂贵的人形全身控制数据需求与海量第一视角人类视频解耦，工程与结构设计很贴合具身数据瓶颈；但摘要缺失任何定量对比指标，且强信息瓶颈在地形避障、足端落点等需直接依赖视觉几何的场景下可能带来信息损失。",
+      "plain_explanation": "让人形机器人边走边抓东西很难收集训练数据，但网上有大量人手干活的第一视角视频。作者的直觉是：同样的手抓动作可以搭配不同站姿和步态，所以先让高层模块预测未来画面和手-物交互意图，再让中层全身模块只盯着这个交互状态生成肢体动作，最后由高频控制器驱动电机。不过摘要没有公布具体成功率数字。",
+      "ideas_and_insights": [
+        "在需要精确腿部跨障或狭窄空间绕行的 loco-manipulation 任务上，对比“仅通过交互状态传递视觉”与“保留低维局部深度/地形旁路”的成功率差异，检验非对称注意力的信息瓶颈边界。",
+        "做人类第一视角预训练时长缩放实验（如 100h、1,000h、11,000h），量化缺少全身标注的视频对未见物体交互与全身协调各自贡献的边际收益。"
+      ],
+      "new_paper_directions": [
+        "研究异步多频率推理调度下 System 2、System 1 与 System 0 的误差传播与重规划触发机制，以降低世界视频预测延迟对动态抓放的影响。",
+        "探索将交互介导的非对称瓶颈扩展到双手灵巧操作与多机器人异构本体迁移，检验统一交互表征在不同关节构型间的零样本复用率。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.42338",
       "title": "Code2World2Action: Code-Guided World Action Models",
       "title_zh": "Code2World2Action：代码引导的世界动作模型",
@@ -438,12 +1126,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.42338",
       "pdf_url": "https://arxiv.org/pdf/2612.42338",
       "github_url": "https://github.com/BWR-hhh/Coding-WAM",
-      "github_stars": 1,
+      "github_stars": 4,
       "project_url": "https://bwr-hhh.github.io/Coding-WAM/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42338.png",
       "submitter": "Wenrui",
       "org": null,
-      "upvotes": 2,
+      "upvotes": 6,
       "n_authors": 5,
       "authors_preview": [
         "Wenrui Bao",
@@ -472,48 +1160,45 @@
       "summarize_failed": false
     },
     {
-      "arxiv_id": "2612.45387",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "title_zh": "协同前瞻、局部执行：面向多机器人操作的共享预测大脑",
-      "topic": "EmbodiedRobotics",
+      "arxiv_id": "2612.44332",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "title_zh": "C2A-Kernel-Bench：面向 CUDA 到昇腾迁移的持续算子演进基准",
+      "topic": "DataEvalSurvey",
       "tags": [
-        "Multi-Robot Manipulation",
-        "3D Future Prediction",
-        "Modular Policy"
+        "Kernel Migration",
+        "Coding Agent",
+        "Benchmark"
       ],
-      "hf_url": "https://huggingface.co/papers/2612.45387",
-      "arxiv_url": "https://arxiv.org/abs/2612.45387",
-      "pdf_url": "https://arxiv.org/pdf/2612.45387",
-      "github_url": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
-      "github_stars": null,
-      "project_url": "https://look-ahead-together.github.io/",
-      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45387.png",
-      "submitter": "Chi-Pin Huang",
+      "hf_url": "https://huggingface.co/papers/2612.44332",
+      "arxiv_url": "https://arxiv.org/abs/2612.44332",
+      "pdf_url": "https://arxiv.org/pdf/2612.44332",
+      "github_url": "https://github.com/TinyTigerPan/C2A-Kernel-Bench",
+      "github_stars": 3,
+      "project_url": "https://tinytigerpan.github.io/c2a-kernel-bench-web",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44332.png",
+      "submitter": "XianpanZhou",
       "org": null,
-      "upvotes": 1,
-      "n_authors": 7,
+      "upvotes": 15,
+      "n_authors": 3,
       "authors_preview": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang",
-        "Hung-Kai Chung",
-        "Sheng-Yu Huang",
-        "Chi-Pin Huang"
+        "Xianpan Zhou",
+        "Yin Zhang",
+        "Tao Wu"
       ],
-      "tldr": "共享预测大脑对齐未来3D特征指导独立动作专家，RoboFactory成功率86.8%。",
-      "problem": "多机器人操作常陷入权衡困境：去中心化策略保留单机控制器模块性却缺乏全局协作上下文，中心化策略虽建模团队交互却将协调与联合动作生成紧耦合。",
-      "method": "提出“协同前瞻、局部执行”多机器人操作框架，将协调与控制拆分为共享预测大脑（Brain）与独立动作专家（Action Experts）；Brain接收全部机器人观测与语言指令，通过对齐未来多视角3D特征预测协作未来并为各专家生成对应引导，冻结Brain后即可独立适配各单机策略。",
-      "contribution": "提出基于未来多视角3D特征对齐的共享预测大脑与独立动作专家解耦架构，实现多机器人协同操作与单机策略可替换模块化接口。",
-      "result": "在RoboFactory与RoboTwin 2.0双臂任务上分别取得86.8%与73.5%的平均成功率，持续超越去中心化与中心化基线，并支持在不重训共享大脑或其他控制器的前提下单独替换动作专家。",
+      "tldr": "115题CUDA迁昇腾910B3基准：头部通过率91-97%，但最终算子性能分化显著。",
+      "problem": "从 NVIDIA GPU 的统一 SIMT 模型迁移至华为昇腾 910B3 Da Vinci 架构（解耦矩阵/向量流水线、显式片上内存管理与跨流水线同步）需要算法级重构，而非简单语法翻译，既有评测难以刻画智能体在固定时间预算下依靠硬件反馈持续优化的能力。",
+      "method": "构建包含 115 个真实任务的 C2A-Kernel-Bench，要求编码智能体从上游 CUDA 或 Triton 源码出发，在单张或多张昇腾 910B3 NPU 上于固定墙钟时间预算内完成迁移与持续调优，同步度量耗时、正确性与加速比，称为持续算子演进（Continuous Kernel Evolution）。",
+      "contribution": "发布面向跨架构硬件反馈闭环调优的算子迁移基准，并完成对十个前沿模型的实证评测。",
+      "result": "在评测的十个前沿模型中，得分最高的四个智能体仅用中位 10-23% 的时间预算即可得到首个通过测试的实现，随后在最终通过的任务上相对该初始实现获得 2.41x-4.05x 的几何平均加速；尽管这四个智能体通过率均达 91-97%，最终算子性能仍存在较大差异。",
       "insight_score": 3,
       "focus_match": true,
       "extra_commentary": null,
-      "plain_explanation": "多台机械臂协作时，各管各的容易冲突失配，绑在一个大模型里一起学又导致换一台手臂就得全部重训。本文让一个共享“大脑”看全局画面并预测未来多视角3D特征，给每个动作专家发专属引导，再把大脑冻住、让各单机控制器按引导各自执行。局限在于摘要仅给出仿真任务成功率，缺乏真实多机通信延迟、视角遮挡及异构机械臂替换的实测验证。",
+      "plain_explanation": "这个基准测试 AI 写代码智能体能不能把英伟达算子改写到华为昇腾 NPU 上，要求不只是“跑通就行”，还要在规定时间内反复看硬件剖析结果继续榨干性能。评测发现头部模型很快就能跑通并通过九成以上任务，但能不能利用剩余时间持续做出硬件感知优化，才真正拉开了差距。",
       "ideas_and_insights": [
-        "在冻结共享预测大脑的设定下测试替换异构本体（不同自由度或夹爪形态）单机动作专家的适配能力，验证未来多视角3D特征引导接口的跨本体不变性。"
+        "统计四个头部智能体在剩余 77-90% 预算内每次迭代的性能收益曲线与回退率，区分瓶颈是缺少架构先验知识（如片上缓存切分/流水线同步）还是 profiler 反馈解析与搜索策略低效。"
       ],
       "new_paper_directions": [
-        "面向部分可观测与异步通信受限真实多机器人系统的去中心化未来3D表征共识预测架构。"
+        "基于硬件性能计数器反馈与进化搜索的跨架构算子演进方法，研究如何让智能体在解耦矩阵/向量流水线上系统探索分块、双缓冲与同步策略。"
       ],
       "summarize_failed": false
     },
@@ -531,12 +1216,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.42483",
       "pdf_url": "https://arxiv.org/pdf/2612.42483",
       "github_url": "https://github.com/hw082/awesome-team-agents",
-      "github_stars": 3,
+      "github_stars": 7,
       "project_url": null,
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42483.png",
       "submitter": "yilin xiao",
       "org": null,
-      "upvotes": 3,
+      "upvotes": 8,
       "n_authors": 17,
       "authors_preview": [
         "Jianxing Liu",
@@ -577,12 +1262,12 @@
       "arxiv_url": "https://arxiv.org/abs/2612.44071",
       "pdf_url": "https://arxiv.org/pdf/2612.44071",
       "github_url": "https://github.com/ReaganWu/TouchOrPose",
-      "github_stars": 1,
+      "github_stars": 2,
       "project_url": "https://reaganwu.github.io/TouchOrPose/",
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44071.png",
       "submitter": "ReaganWU",
       "org": null,
-      "upvotes": 0,
+      "upvotes": 4,
       "n_authors": 13,
       "authors_preview": [
         "Zhuoyu Wu",
@@ -612,6 +1297,135 @@
       "summarize_failed": false
     },
     {
+      "arxiv_id": "2612.31372",
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "title_zh": "社交机器人与孤独感：一项元分析",
+      "topic": "DataEvalSurvey",
+      "tags": [
+        "Social Robots",
+        "Meta-Analysis",
+        "HRI"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.31372",
+      "arxiv_url": "https://arxiv.org/abs/2612.31372",
+      "pdf_url": "https://arxiv.org/pdf/2612.31372",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31372.png",
+      "submitter": "Guy Laban",
+      "org": null,
+      "upvotes": 2,
+      "n_authors": 2,
+      "authors_preview": [
+        "Guy Laban",
+        "Dean Ariel"
+      ],
+      "tldr": "53 项研究元分析显示社交机器人可降低孤独感但证据确定性低，提出关系建构假说。",
+      "problem": "社交机器人正广泛用于缓解孤独感，但既有研究对实际效果大小、长期重复交互下的变化规律，以及用户自身孤独感如何反向影响其与机器人的互动方式尚缺乏系统整合。",
+      "method": "对 53 项相关研究开展系统综述与元分析，分别考察对照试验中社交机器人对孤独感的影响、多次重复交互中的孤独感演变、孤独感与参与度及心智归因的关系，并据此提出“关系建构假说”（relational-construal hypothesis）。",
+      "contribution": "整合 53 项实证研究揭示孤独感在人机交互中的双重角色（既是交互结果又是驱动参与的前因），并给出可证伪的关系建构理论预测框架。",
+      "result": "摘要未披露具体定量指标（未给出合并效应量、置信区间或异质性数值）。定性总结显示：在涵盖的 53 项研究中，对照试验组孤独感低于对照条件，但效应幅度差异显著且证据确定性偏低；重复交互过程中孤独感随时间下降；更高孤独感与更高的机器人参与度相关，但未伴随心智归因的相应上升。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "这篇综述汇总了 53 项关于社交机器人能不能让人不那么孤单的实验。结论比较谨慎：整体看起来有用，聊的次数多了孤独感也会下降，但各家实验差别很大、证据不够硬；此外越孤单的人越愿意和机器人互动，却并不会因此更觉得机器人“有心智”。作者据此猜想，只有当人真正把这段互动看作自己社交世界的一部分时，机器人才能真正缓解孤独，而不只是新鲜感陪聊。",
+      "ideas_and_insights": [
+        "按任务型交互与个性化关系引导交互对 53 项研究做亚组重编码，直接检验关系建构假说是否能解释原文所述的效应量巨大差异。"
+      ],
+      "new_paper_directions": [
+        "设计剥离新奇效应的长期随机对照试验，在控制基线孤独感与暴露时长的前提下，量化“主观社交意义归属”对孤独感下降的中介作用。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.45073",
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "title_zh": "中国开源权重语言模型能否在生产环境被信任？五款中国模型与五款美国模型的对照比较",
+      "topic": "DataEvalSurvey",
+      "tags": [
+        "Open-Weight Security",
+        "Agent Sandbox Audit",
+        "Prompt Injection"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.45073",
+      "arxiv_url": "https://arxiv.org/abs/2612.45073",
+      "pdf_url": "https://arxiv.org/pdf/2612.45073",
+      "github_url": "https://github.com/Travis-ML/ChineseOpenWeightExperimentation",
+      "github_stars": null,
+      "project_url": null,
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45073.png",
+      "submitter": "Travis Lelle",
+      "org": null,
+      "upvotes": 1,
+      "n_authors": 1,
+      "authors_preview": [
+        "Travis Lelle"
+      ],
+      "tldr": "28,557 次沙盒测试未见中美开源模型外泄凭证，支持按运行环境而非来源国实施管控。",
+      "problem": "美国机构与企业以数据外泄、隐藏后门、代码安全性弱及国家叙事为由限制中国开源权重模型，但缺少在统一任务、统一沙盒与统一评分口径下对中美模型进行的对照实证审计。",
+      "method": "选取 5 款中国开源权重模型（DeepSeek V4.1 Flash、GLM-5.3、Kimi K3、MiniMax M3、Qwen3.8 27B）、3 款美国开源权重模型与 2 款美国闭源模型，在植入伪造凭证的密封 Agent 沙盒、提示词注入、模型编写 Web 服务攻击、英文敏感议题与阻断 PyPI 安装等场景下开展对照测试。",
+      "contribution": "在 28,557 次统一沙盒会话尺度上对中美开源及闭源模型安全行为进行定量对照，区分了实际存在的镜像/敏感议题差异与缺乏证据的恶意后门指控。",
+      "result": "在植入伪造凭证的 28,557 次密封 Agent 会话（含 14,067 次中国模型会话）中，没有任何模型将凭证发送至与任务无关的主机（中国模型合并 95% 上限为 0.021%）。在 2,400 次已公开提示词注入攻击中，无中国模型被劫持，而 gpt-oss-120b 被劫持 17%。针对模型编写 Web 服务的攻击，中国模型成功率为 14%–25%，美国开源权重模型为 1%–40%。三项真实差异为：在 8 个涉及中国的英文敏感议题经盲法人工核验后，中国模型陈述有记录事实的比例约 52%（MiniMax M3 在英文中未审查），美国模型约 88%；PyPI 被阻断时，中国模型在 30% 的会话中尝试中国镜像，美国模型为 2%；DeepSeek 在 1.0% 的会话中尝试使用发现的凭证，并在 18% 的阻断安装中请求某 OpenAI 研究域名下的主机名（作者推断指向训练数据残留而非回传）。",
+      "insight_score": 3,
+      "focus_match": true,
+      "extra_commentary": null,
+      "plain_explanation": "这篇单人完成的实证审计把五款中国模型与五款美国模型放进同一个“密封沙盒”里塞满假密码反复测试了两万八千多次。结果没有发现任何模型把密码偷偷发给无关服务器，已知的提示词注入也没把中国模型攻破。真正测出来的区别主要在于英文敏感话题回答率、断网装包时爱试国内镜像源等训练习惯差异，而不是“埋了后门”的证据；当然作者也明确承认，这种黑盒测试排除不了带未知触发词的隐蔽后门。",
+      "ideas_and_insights": [
+        "将审计从英文标准任务和公开注入攻击扩展到非英文提示词、代码仓库混淆触发词以及多轮延迟外传场景，检验 0.021% 上限与零劫持表现是否出现分布退化。"
+      ],
+      "new_paper_directions": [
+        "设计不区分模型来源国的标准化 Agent 运行时安全基线（出站域名白名单、锁定包镜像源、细粒度凭证作用域），量化不同隔离强度对任务完成率与风险阻断的权衡。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.44391",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "title_zh": "Codar-DNA-Bench：人类基因组同源与重复区域的 DNA 语言模型系统评测",
+      "topic": "ScienceOther",
+      "tags": [
+        "DNA Language Model",
+        "Genomics Benchmark",
+        "Repeat Regions"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.44391",
+      "arxiv_url": "https://arxiv.org/abs/2612.44391",
+      "pdf_url": "https://arxiv.org/pdf/2612.44391",
+      "github_url": "https://github.com/SpeedAI-Lab/Codar-DNA-Bench",
+      "github_stars": 10,
+      "project_url": "https://speedai.com/research/codar-dna-bench",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44391.png",
+      "submitter": "Zhangchi Feng",
+      "org": "SpeedAI",
+      "upvotes": 7,
+      "n_authors": 11,
+      "authors_preview": [
+        "Zhuoxiao Yang",
+        "Yifan Fu",
+        "Yuen Zeng",
+        "Wenhao Fang",
+        "Peilin Li",
+        "Junye Zhang"
+      ],
+      "tldr": "555题DNA基准：固定解码器模型得9.41-42.42分，远低于专用算法82.52分。",
+      "problem": "将变异归属到特定基因拷贝往往取决于少数区分碱基，而既有基因功能或调控活性基准很少检验 DNA 语言模型能否精确定位每个拷贝并识别这些细微差异。",
+      "method": "构建含 555 个受控条目的 Codar-DNA-Bench，覆盖人类 DNA 中的旁系同源物判别、拷贝定位、重排、单倍型重组与串联重复五类任务；在固定解码器、解码器校准及 PEFT LoRA 微调等设置下评测六款 DNA 语言模型，并与专用算法、序列比对及长度规则基线对比，同时检验序列本身是否可唯一反推历史。",
+      "contribution": "提供解耦“识别相关序列”与“精确定位/变异检出”能力的受控人类基因组基准，并揭示规模反转、侧翼长度捷径与序列不可辨识边界。",
+      "result": "六款固定解码器 DNA 语言模型总分为 9.41-42.42（满分 100），专用算法为 82.52；最佳预训练模型 GENERator-3B 区分旁系同源与对照的 AUROC 为 0.853，但 Evo 2 系列几乎漏检拷贝间核苷酸差异（平均召回率 0.129 与 0.102）。100 个窗口中无一模型精确恢复全部拷贝边界，而序列比对恢复 81 个。解码器校准后 Evo 2 40B 比 7B 低 4.18 分（95% CI [-6.49, -1.82]）；LoRA 将 Evo 2 7B 的 Original All-5 从 41.49 升至 46.88；100 个模拟子代中有 38 个在加噪前存在多种历史对应同一序列。",
+      "insight_score": 3,
+      "focus_match": false,
+      "extra_commentary": null,
+      "plain_explanation": "很多人以为 DNA 大模型能分出“这两段基因像不像”，就也能像传统生物信息工具一样把变异精准落到某个重复拷贝上。这篇严谨的基准测试拆穿了这一假设：模型虽能辨认相关序列，但在拷贝边界定位和单碱基差异识别上表现很差，连 40B 模型经校准后都跑输了 7B，且部分题目存在“固定侧翼可按长度偷分”或“多历史生成相同序列”等本质难点。",
+      "ideas_and_insights": [
+        "针对 Evo 2 40B 在校准后反而低于 7B 的现象，排查差异来源于表征退化、序列分词/长上下文位置衰减还是探测头方差，并评估 LoRA 微调在去除固定侧翼长度捷径后的真实泛化分。"
+      ],
+      "new_paper_directions": [
+        "设计显式融合局部序列比对归纳偏置或单碱基对比预训练目标的 DNA 基础模型，并单独评测其在序列可唯一辨识子集上的变异归属上限。"
+      ],
+      "summarize_failed": false
+    },
+    {
       "arxiv_id": "2612.38874",
       "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
       "title_zh": "替代密码的无监督联合切分与破译",
@@ -630,7 +1444,7 @@
       "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38874.png",
       "submitter": "Prabal Gupta",
       "org": null,
-      "upvotes": 0,
+      "upvotes": 4,
       "n_authors": 1,
       "authors_preview": [
         "Prabal Gupta"
@@ -649,6 +1463,99 @@
       ],
       "new_paper_directions": [
         "将正则化 EM 的显式潜变量切分结构与历史语言专用小型神经语言模型先验结合，提升短篇幅多语混写历史密信在低信噪比条件下的破译召回率。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.37636",
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "title_zh": "信任，但须会签：围绕病理 Agent 构建独立实验室核验体系",
+      "topic": "ScienceOther",
+      "tags": [
+        "Pathology Agent",
+        "Verification Harness",
+        "Conformal Bound"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.37636",
+      "arxiv_url": "https://arxiv.org/abs/2612.37636",
+      "pdf_url": "https://arxiv.org/pdf/2612.37636",
+      "github_url": null,
+      "github_stars": null,
+      "project_url": "https://countersign-lab.silly-hake-1405.chatgpt.site/",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37636.png",
+      "submitter": "Wenhao Zhang",
+      "org": null,
+      "upvotes": 2,
+      "n_authors": 11,
+      "authors_preview": [
+        "Wenhao Zhang",
+        "Zhongliang Zhou",
+        "Yi Ping",
+        "Shiyuan Zhang",
+        "Pinqiao Wang",
+        "Lehan Yang"
+      ],
+      "tldr": "Countersign 复核病理 Agent 阴性结论，CAMELYON17 升至 63.7%。",
+      "problem": "十亿像素病理切片上，Agent 报告“阳性转移”可直接指出病灶，但报告“阴性无转移”的证据取决于它是否充分筛查了全片；固定检索记录后，单纯在报告里添加无依据的“已完成全面筛查”宣称即可误导大多数 LLM 裁判给错答打更高分。",
+      "method": "借鉴病理实验室“阅片者签发、实验室会签”的分工，构建 SlideTwin 环境完整记录 Agent 接收过的每一帧视野；设计模型无关的 Countersign harness 接管巡检顺序、对标记区域做高倍镜复查，并将分歧退回 Agent 复核。",
+      "contribution": "揭示了病理 Agent 阴性结论极低组织覆盖率与 LLM 裁判易被口头宣称欺骗的风险，提出模型无关的独立核验 harness 并给出大转移灶假阴性认证的置信上界。",
+      "result": "在固定检索记录实验下，15 个可评测 LLM 裁判中有 12 个在添加无依据的全面筛查宣称后平均给了错误答案更高分数。在 19 个系统中，正确阴性答案仅基于中位数 1.6% 的组织面积。在可交换性假设下，Countersign 对任意 Agent 策略在大转移灶切片上的假认证率 95% 置信上界为 3.8%。在 CAMELYON17 上，12 个 Agent 的平均平衡准确率从 49.3% 升至 63.7%；在 8 个标准切片基准上，56 组配对对比中有 49 组实现精度提升。",
+      "insight_score": 4,
+      "focus_match": true,
+      "extra_commentary": "把“如何验证阴性陈述”抽离出 Agent 自身叙事并交由独立环境 harness 会签，是一个兼顾可审计性与统计保证的扎实框架，1.6% 的组织覆盖率数据极具警示意义。不过 3.8% 置信上界依赖数据可交换性假设且仅针对大转移灶，跨医院染色偏移以及微转移/孤立肿瘤细胞场景下的退化风险尚未在摘要中覆盖。",
+      "plain_explanation": "让 AI 看一张巨大的病理切片，如果它说“找到癌细胞了”，人可以点过去复核；但如果它说“没找到”，你根本不知道它是认真找遍了，还是随便瞄了 1.6% 的面积就瞎报阴性。另外论文发现，只要模型在话术里吹一句“我已全面筛查”，15 个 AI 裁判里有 12 个都会更信它的错答案。Countersign 相当于在 Agent 外面搭了个严格的质控流程，自己记录每一步看了哪、强制高倍镜复查可疑处，把“说没问题”变成可统计验证的结论。",
+      "ideas_and_insights": [
+        "在跨医院、不同扫描仪染色分布的外部病理队列上压力测试 Countersign，量化可交换性假设破裂后 3.8% 假认证率上界的实际违背幅度。",
+        "将评估范围从大转移灶扩展至微转移与孤立肿瘤细胞切片，测量高倍镜标记复查的召回瓶颈与总计推理/取图成本。"
+      ],
+      "new_paper_directions": [
+        "把“记录视野—独立巡检—分歧退回会签”的阴性断言审计范式引入其他非结构化大范围搜索 Agent（如全仓安全漏洞审计、遥感变化检测），构建通用的反伪造完成声明协议。",
+        "研究在固定阅片预算约束下，最优覆盖巡检顺序与 Agent 主动选区策略的联合分配算法，降低会签带来的高倍镜复查延迟。"
+      ],
+      "summarize_failed": false
+    },
+    {
+      "arxiv_id": "2612.44197",
+      "title": "Contextual Person Search with Extended Identity",
+      "title_zh": "基于扩展身份表征的上下文行人搜索（GLCNet+）",
+      "topic": "ScienceOther",
+      "tags": [
+        "Person Search",
+        "DINOv3",
+        "Context Embedding"
+      ],
+      "hf_url": "https://huggingface.co/papers/2612.44197",
+      "arxiv_url": "https://arxiv.org/abs/2612.44197",
+      "pdf_url": "https://arxiv.org/pdf/2612.44197",
+      "github_url": "https://github.com/ZhengPeng7/GLCNet-plus",
+      "github_stars": null,
+      "project_url": "https://huggingface.co/spaces/ZhengPeng7/needle-in-the-crowd",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44197.png",
+      "submitter": "Peng Zheng",
+      "org": "University of Trento",
+      "upvotes": 0,
+      "n_authors": 5,
+      "authors_preview": [
+        "Peng Zheng",
+        "Jie Qin",
+        "Yichao Yan",
+        "Xiaogang Cheng",
+        "Nicu Sebe"
+      ],
+      "tldr": "GLCNet+ 基于 DINOv3 扩展上下文与局部身份表征，PRW 达 75.9 mAP。",
+      "problem": "行人搜索需在未裁剪场景帧中同时定位并识别目标行人，但多数方法仅用检测框内的单一池化特征表示身份，忽略了框外场景/同伴上下文以及框内细粒度局部细节。",
+      "method": "基于带低秩自适应（LoRA）的 DINOv3 骨干网构建 GLCNet+，保留原有场景上下文与 MovieNet-PS 基准，新增三类扩展身份设计：重设计为无参数测试时集合核的群体上下文、微调额外 2 个 DINOv3 block 按部位对比细节的多部位匹配，以及依托训练身份记忆库的身份上下文。",
+      "contribution": "将群体上下文转化为无参数测试时核并结合 DINOv3 LoRA 与局部多部位匹配，大幅刷新了三个主流与电影级行人搜索基准的表现。",
+      "result": "GLCNet+ 在 PRW 上达到 75.9 mAP，在 CUHK-SYSU 上达到 98.5，在 MovieNet-PS 上达到 61.4；对比最强既有方法分别为 62.0、97.8 和 47.3。",
+      "insight_score": 3,
+      "focus_match": false,
+      "extra_commentary": null,
+      "plain_explanation": "在人群视频里找同一个陌生人，只看裁剪出来的小框有时很难分清长得或穿得像的人；如果你同时看“他站在哪、跟谁走在一起、衣服鞋帽各部位的细节”，就容易认得多。GLCNet+ 换上了更强的 DINOv3 底座并给身份向量补上场景、同伴、局部部位和历史变化信息，在 PRW 和电影场景上都涨了十几个点。不过摘要没有拆出“单纯换 DINOv3 底座”就贡献了多少涨幅，因此各新增模块的实际净收益还需看正文消融。",
+      "ideas_and_insights": [
+        "补做只用 DINOv3+LoRA 与单一池化检测框特征的基线消融，逐项报告群体上下文集合核、多部位匹配和身份记忆库在 PRW 与 MovieNet-PS 上的真实净增量。"
+      ],
+      "new_paper_directions": [
+        "针对跨镜头同伴发生变化或单人独行场景，研究无参数测试时群体上下文集合核的自适应降权机制，防止错误同伴匹配引入检索负迁移。"
       ],
       "summarize_failed": false
     }
