@@ -3,11 +3,18 @@
   <title>HF Papers · 每日论文账本</title>
   <link href="https://adongwanai.github.io/hf-daily-papers/" />
   <link href="https://adongwanai.github.io/hf-daily-papers/feed/atom.xml" rel="self" />
-  <updated>2026-12-31T01:04:38Z</updated>
+  <updated>2027-01-01T01:04:05Z</updated>
   <id>https://adongwanai.github.io/hf-daily-papers/</id>
   <author>
     <name>Adong / 阿东玩 AI</name>
   </author>
+  <entry>
+    <title>HF Papers · 2026-12-31 (51 篇)</title>
+    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-31" />
+    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-31</id>
+    <updated>2027-01-01T01:04:05Z</updated>
+    <content type="html">&lt;p&gt;本期共收录 51 篇 HF Daily Papers（30 篇命中重点方向关键词），主题集中在 VisionGen（14 篇）、DataEvalSurvey（10 篇）、EmbodiedRobotics（6 篇）与 Multimodal（6 篇），4 分论文共 15 篇（暂无 5 分）。三条主线最清晰：第一是具身与世界动作模型（WoRV-0、WeaveWAM、Kinvas、PanoExchange）聚焦低算力仿真记忆、公开人类视频迁移与显式 3D 空间锚定；第二是“循环深度”与“自我演化”同时出现在扩散和推理模型中（R-DiT、Dory2.0 4B、Reelvolve），而受控实验也提醒循环结构在对齐算力后未必缩短 CoT；第三是 Agent 后训练与评测走向真实结果接地（Multi-Turn FlowBalance、CIPS、Omni Agents&amp;#x27; Last Exam、澄清提问模拟偏差分析）。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;WoRV-0：基于仿真演示、兼具记忆与推理的原生机器人控制模型&lt;/strong&gt; (▲108 · 2612.47164) — 9B VLM用Adaptive Keypose和记忆推理监督，RoboMME达93.1%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Omni Agents&amp;#x27; Last Exam：面向专业音视频工作流的全模态智能体基准&lt;/strong&gt; (▲93 · 2612.48994) — 88任务专业音视频智能体基准，榜首模型均分62.34/100。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reelvolve：递归自演化的代码-视频协同智能体框架&lt;/strong&gt; (▲76 · 2612.45391) — 让代码承担受控实验并在分层空间演化，两款视频模型总分提升6.0%-7.1%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;学习住院期间临床轨迹动力学：LYNIC 医疗世界模型&lt;/strong&gt; (▲65 · 2612.47620) — 在506.4 million临床事件上预训练世界模型，预测下一事件时间与表征。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SkyCUA：面向实时计算机操作智能体的双速框架&lt;/strong&gt; (▲48 · 2612.48821) — 共享冻结骨干做快慢双速路由与隐藏态蒸馏，单次前向直接输出点击动作。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Youtu-VL-GUI：面向高性能桌面操作的紧凑型纯 GUI 智能体&lt;/strong&gt; (▲43 · 2612.48633) — 紧凑开源纯GUI智能体结合前缀树RL信用分配，跨三平台桌面基准逼近大模型。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PreciseGen：在统一多模态模型中实现精细图像生成与编辑&lt;/strong&gt; (▲37 · 2612.47191) — 无新增参数引入区域路由注意力与边界对齐RoPE，弥合UMM理解与生成断层。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;VisualFD-27k：基于流式因果视听推演构建 27k 小时全双工对话数据&lt;/strong&gt; (▲26 · 2612.46430) — 构建27.3K小时中英全双工视听对话数据，微调模型意图跟踪由70%升至81%。&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>HF Papers · 2026-12-30 (38 篇)</title>
     <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-30" />
@@ -105,12 +112,5 @@
     <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-11</id>
     <updated>2026-12-13T02:25:17Z</updated>
     <content type="html">&lt;p&gt;本期共收录 50 篇论文，焦点落在三维程序编码、实例中心可控视频生成渲染、基础模型潜知识机制解析、实时开放世界机器人编码智能体，以及超越权重更新的递归脚手架演化：代表工作包括三维编码全景综述 3D Coding（125 赞）、实例中心可扩展生成式视频渲染 Object Anchor（88 赞）、理解与驾驭基础模型潜知识 Understanding and Harnessing Latent Knowledge（86 赞）、实时开放世界 Robot-Use 智能体 PyRUA-Coder 1.0（50 赞）、纯代码统一视听语生成 Qwen-SVG（49 赞），以及通过递归脚手架演化改进搜索智能体的 Rethinking Search Agents Beyond Weights（33 赞）。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;3D Coding：基础、表征、方法、基准与应用&lt;/strong&gt; (▲125 · 2612.17181) — 综述3D Coding范式，梳理50数据集与71基准，提出反事实编辑协议检验设计意图保真度。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Object Anchor：可扩展的实例中心生成式视频渲染&lt;/strong&gt; (▲88 · 2612.14777) — 以实例ID与6-DoF锚点构建InstRoPE，增强视频重访一致，PROWBench开源SOTA。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;理解并利用大型基础模型中的潜知识&lt;/strong&gt; (▲86 · 2612.17246) — 界定基础模型潜知识概念，梳理探测、因果干预与复用归因框架，厘清激发与新学习边界。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;PyRUA-Coder 1.0：面向实时开放世界的机器人操控智能体&lt;/strong&gt; (▲50 · 2612.17172) — 代码加行级注释替代CoT，27B省18-45倍token，RoboTwin 2.0达57.1%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Qwen-SVG：基于纯代码表征的统一视觉-语言-音频生成&lt;/strong&gt; (▲49 · 2612.15631) — 提出Qwen-SVG，用纯可执行代码统一文本、SVG图像/视频及MDCT音频生成，覆盖9项任务。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;StruC：基于轮廓隐空间流的结构化 SVG 生成&lt;/strong&gt; (▲37 · 2612.15910) — 提出StruC，以分层轮廓占据与采样点隐流解耦几何与曲线参数，提升图像转SVG可编辑性。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;MiDiVLA：基于互联网视频多尺度解耦潜动作的视觉-语言-动作模型预训练&lt;/strong&gt; (▲35 · 2612.16918) — 以最粗尺度退化约束学视频潜动作，SimplerEnv升至64.6%、Franka达61.7%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;超越权重的搜索智能体反思：基于递归自我改进的框架演化&lt;/strong&gt; (▲33 · 2612.15230) — 提出SearchEvo七层框架演化方法，冻结权重下BrowseComp达88.3%且成本降57%。&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>HF Papers · 2026-12-10 (68 篇)</title>
-    <link href="https://adongwanai.github.io/hf-daily-papers/#daily/2026-12-10" />
-    <id>https://adongwanai.github.io/hf-daily-papers/daily/2026-12-10</id>
-    <updated>2026-12-13T02:25:17Z</updated>
-    <content type="html">&lt;p&gt;本期终盘共收录 68 篇论文（在首批 23 篇基础上补齐 45 篇），主线集中在“万事皆编码”程序范式、百万 Token 级因果视觉编码、全模态嵌入与多 LoRA 无同步训练，以及真实实验室/仓库工程智能体基准：代表工作包括七大领域程序化综述 Coding2Anything（188 赞）、百万 Token 因果视觉编码器 CausalViT（75 赞）、全模态检索嵌入 WeMM-Embedding-Omni（58 赞）、光学实验室智能体基准 OpticsLab（48 赞）、免设备同步多 LoRA 训练 Multi-LoRA Training（40 赞），以及软件规格到仓库生成基准 Spec2Repo（36 赞）。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Coding2Anything：以代码为生成与控制统一接口的综述&lt;/strong&gt; (▲188 · 2612.11844) — 综述七大领域的Coding2Anything范式，区分代码执行成功、任务完成与迭代保真。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;CausalViT：百万级Token规模的原生因果视觉编码器&lt;/strong&gt; (▲75 · 2612.11463) — CausalViT以恒定内存扩至百万视觉token，图像理解+3.40，预填充提速2.23x。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;WeMM-Embedding-Omni：跨模态、跨任务与跨规模推进通用嵌入模型前沿&lt;/strong&gt; (▲58 · 2612.15097) — 腾讯开源0.9B-35B-A3B全模态嵌入模型，MMEB-v3达65.4，音视频检索领先近10分。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OpticsLab：LLM Agent 能否真正操作光学实验室？&lt;/strong&gt; (▲48 · 2612.13082) — 构建含6类真实器件误差的光学实验基准OpticsLab，最强模型严格校准通过率仅约一半。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;多LoRA并发训练：跨设备同步并非必需&lt;/strong&gt; (▲40 · 2612.15016) — MintZero取消跨卡集合通信实现异步多LoRA训练，并发吞吐最高超FSDP2达5.58倍。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Spec2Repo：基于行为规格书的编程智能体软件仓库生成基准&lt;/strong&gt; (▲36 · 2612.13254) — Spec2Repo评测从规格书从零建库：最佳模型能力通过率73.2%，但整题解决率仅8.7%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;TWMI-Bench：面向多图主动视觉 Agent 的基准评测&lt;/strong&gt; (▲36 · 2612.13699) — 提出含1349题与61种视觉工具的多图主动视觉基准，最强模型准确率仅62.86%。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SAMTok-v2：面向大规模密集定位数据的灵活提示目标词元化器&lt;/strong&gt; (▲35 · 2612.14240) — 升级双词元目标编码器支持点框掩码并标注11.2M图，4B模型GRES达79.5 gIoU。&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
